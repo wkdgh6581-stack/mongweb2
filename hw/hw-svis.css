@@ -1,0 +1,229 @@
+/* ============================================================
+   기기 목업 .svis — 기존 몽웹(mongweb-base) sub.css 1189~1370 그대로 이식
+   (2026-09-03 세영 지시: 「휴대폰 목업 AI 가시성 디자인을 현재 몽웹에도」)
+   SEO = 검색 결과 폰 / AEO = 검색앱 + AI 답변 스니펫 / GEO = AI 챗 폰.
+   예시는 ○○정밀 등 가상 세계관. ⚠ 타사 로고 없이 중립 마크(돋보기·✦)만.
+   제목 파랑 #1a53d1, AI 그라데이션(블루→퍼플)은 「실제 화면」 재현용 고정색 —
+   우리 토큰 아님, 이 컴포넌트 밖으로 새지 말 것.
+   바꾼 것: 파나시아 토큰 직입(--brand #0000fa · --font-num 'Space Grotesk' ·
+   --font Pretendard 스택) + Space Grotesk @import(파나시아 main.css 14행과 동일).
+   타이핑 모션은 hw-svis.js(파나시아 sub.js initSvisMotion 그대로).
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap');
+
+/* upkeeping 템플릿의 `.upkeeping .sec{text-align:center}` 상속 차단 — 파나시아는 좌정렬.
+   특이도(0,1,1)를 이기도록 같은 계층으로 얹는다 */
+.upkeeping .sec.hw-svis, .hw-svis{ text-align:left; }
+/* 폰 아래 여백 — 파나시아 목업 섹션 pb 150px 실측값. 없으면 다음 섹션의 회색 배경
+   경계가 폰 홈바에 0px로 붙는다(seo 상세에서 발견, 2026-09-03) */
+.upkeeping .sec.hw-svis{ padding-bottom:150px; }
+
+.svis{ display:flex; align-items:center; justify-content:center;
+  margin-bottom:28px; color:#202124; }
+.invert .svis{ color:#202124; }
+.svis, .svis *{ letter-spacing:0; word-break:keep-all; }
+
+/* ── 공통 창(브라우저·챗) — 폰 통일 후 안 쓰는 문법이지만 fav·site 등 공유 규칙 포함 ── */
+.svis__win{ width:90%; background:#fff; border-radius:10px 10px 0 0;
+  box-shadow:0 12px 34px rgba(15,25,50,.13); }
+.svis__bar{ display:flex; align-items:center; gap:5px; padding:9px 12px;
+  background:#f6f7f9; border-bottom:1px solid #e8eaee; border-radius:10px 10px 0 0; }
+.svis__dot{ width:9px; height:9px; border-radius:50%; }
+.svis__dot:nth-child(1){ background:#f26d60; }
+.svis__dot:nth-child(2){ background:#f2bd4c; }
+.svis__dot:nth-child(3){ background:#59c26f; }
+.svis__nav{ display:flex; gap:8px; margin-left:8px; color:#9aa0a6; }
+.svis__nav svg{ width:11px; height:11px; stroke:currentColor; }
+.svis__url{ flex:1; display:flex; align-items:center; gap:6px; margin-left:6px;
+  background:#fff; border:1px solid #e3e6eb; border-radius:999px;
+  font-size:10.5px; color:#5f6368; padding:4px 12px;
+  font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif;
+  white-space:nowrap; overflow:hidden; }
+.svis__url svg{ width:9px; height:9px; flex:none; stroke:#9aa0a6; }
+
+/* ── 검색 결과 (SEO) ── */
+.svis__body{ padding:12px 16px 16px; text-align:left; }
+.svis__q{ display:flex; align-items:center; gap:8px; font-size:12.5px; font-weight:600;
+  color:#202124; border:1px solid #e3e6eb; border-radius:999px; padding:7px 14px;
+  box-shadow:0 1px 4px rgba(32,33,36,.08); }
+.svis__q svg{ width:12px; height:12px; flex:none; stroke:#9aa0a6; }
+.svis__meta{ font-size:10px; color:#9aa0a6; margin:10px 2px 2px; }
+.svis__hit{ padding:9px 2px; }
+.svis__site{ display:flex; align-items:center; gap:6px; }
+.svis__fav{ width:16px; height:16px; border-radius:50%; background:#eef1f6; color:#5f6368;
+  font-size:9px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+.svis__hit--top .svis__fav{ background:#0000fa; color:#fff; }
+.svis__sname{ font-size:10.5px; color:#202124; }
+.svis__u{ font-size:9.5px; color:#5f6368; font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif; }
+.svis__t{ font-size:13.5px; font-weight:600; color:#1a53d1; margin-top:3px; }
+.svis__d{ font-size:11.5px; color:#5f6368; line-height:1.5; margin-top:3px; }
+.svis__hit--dim .svis__t{ font-size:12.5px; }
+.svis__hit--dim{ border-top:1px solid #f1f3f6; }
+
+/* ── 폰 프레임 — 302px · 9:19 · 노치(::before)·홈바(::after) ── */
+.svis__phone{ width:min(302px, 80vw); aspect-ratio:9/19; display:flex; flex-direction:column;
+  background:#fff; border:8px solid #1c1c1e; border-radius:44px;
+  box-shadow:0 30px 80px rgba(10,15,30,.45); text-align:left; overflow:hidden; }
+.svis__phone::before{ content:''; flex:none; width:92px; height:22px;
+  margin:8px auto 0; background:#10162f; border-radius:999px; }
+.svis__phone::after{ content:''; flex:none; width:104px; height:4px;
+  margin:auto auto 12px; background:#d9dbe1; border-radius:999px; }
+.svis__status{ display:flex; align-items:center; justify-content:space-between;
+  padding:6px 22px 0; font-size:11px; font-weight:700; color:#1c1c1e;
+  font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif; }
+.svis__status svg{ width:38px; height:10px; }
+.svis__pbody{ padding:12px 16px 14px; text-align:left; }
+.svis__pill{ display:flex; align-items:center; gap:8px; background:#fff;
+  border:1px solid #e3e6eb; border-radius:999px; box-shadow:0 1px 5px rgba(32,33,36,.08);
+  font-size:13.5px; font-weight:600; color:#202124; padding:9px 14px; }
+.svis__pill svg{ width:13px; height:13px; flex:none; stroke:#9aa0a6; }
+.svis__pill i{ margin-left:auto; font-style:normal; color:#0000fa; display:flex; }
+.svis__pill i svg{ stroke:#0000fa; }
+.svis__tabs{ display:flex; gap:13px; font-size:11px; color:#5f6368;
+  border-bottom:1px solid #f1f3f6; margin-top:11px; }
+.svis__tabs b{ font-weight:600; color:#1a53d1; border-bottom:2px solid #1a53d1; padding-bottom:6px; }
+.svis__tabs span{ padding-bottom:6px; }
+.svis__snip{ margin-top:11px; border:1px solid #e8eaee; border-radius:12px; padding:12px 13px;
+  box-shadow:0 1px 5px rgba(32,33,36,.05); }
+.svis__snip-a{ font-size:12px; line-height:1.6; color:#202124; }
+.svis__snip-a b{ background:#f2f3ff; font-weight:700; }
+.svis__snip-src{ display:flex; align-items:center; gap:7px; margin-top:10px;
+  padding-top:9px; border-top:1px solid #f1f3f6; }
+.svis__snip-src .svis__fav{ background:#0000fa; color:#fff; width:14px; height:14px; font-size:8px; }
+.svis__snip-src span{ font-size:10px; color:#5f6368; font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif; }
+
+/* ── AI 챗 (GEO) ── */
+.svis__chat{ padding:12px 14px 16px; display:flex; flex-direction:column; gap:10px; text-align:left; }
+.svis__bub--me{ align-self:flex-end; max-width:80%; font-size:11.5px; line-height:1.5;
+  background:#f1f3f6; color:#202124; padding:8px 12px; border-radius:16px; border-bottom-right-radius:5px; }
+.svis__ai{ display:flex; gap:8px; align-items:flex-start; }
+.svis__ava{ width:20px; height:20px; flex:none; border-radius:50%; color:#fff;
+  background:linear-gradient(135deg,#6b7cff,#b36bff); display:flex; align-items:center; justify-content:center; }
+.svis__ava svg{ width:11px; height:11px; fill:#fff; }
+.svis__ans{ font-size:11.5px; line-height:1.6; color:#202124; }
+.svis__ans b{ color:#0000fa; }
+.svis__chips{ display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; }
+.svis__chip{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
+  border-radius:999px; padding:3px 9px; font-size:9.5px; color:#5f6368;
+  font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif; background:#fafbfc; }
+.svis__chip .svis__fav{ width:12px; height:12px; font-size:7px; background:#0000fa; color:#fff; }
+.svis__input{ display:flex; align-items:center; gap:8px; margin-top:2px;
+  border:1px solid #e3e6eb; border-radius:999px; padding:8px 8px 8px 14px; background:#fafbfc; }
+.svis__input span:first-child{ flex:1; font-size:11px; color:#9aa0a6; } /* ⚠ span 전체로 잡으면 전송 버튼까지 flex:1 로 늘어난다 */
+.svis__send{ width:24px; height:24px; flex:none; border-radius:50%; background:#10162f;
+  display:flex; align-items:center; justify-content:center; }
+.svis__send svg{ width:11px; height:11px; stroke:#fff; }
+
+/* 라벨 강조 — 영문 약어는 Space Grotesk+브랜드, 전체 28px */
+.svis-label{ font-size:28px; font-weight:800; letter-spacing:-.01em; margin-bottom:14px; }
+.svis-label b{ font-family:'Space Grotesk', 'Pretendard Variable', Pretendard, sans-serif; font-weight:700; color:#0000fa; }
+
+/* 업종 페이지 mockrow(좌 텍스트/우 폰 2단, --rev 는 순서 반전) */
+.mockrow{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+.mockrow--rev .mockrow__txt{ order:2; }
+.mockrow .svis{ margin-bottom:0; }
+.mockrow .svis__win{ max-width:500px; }
+@media screen and (max-width:1024px){
+  .mockrow{ grid-template-columns:1fr; gap:32px; }
+  .mockrow--rev .mockrow__txt{ order:0; }
+}
+
+/* seo/aeo/geo 상세 — 단독 배치용 */
+.svis--solo{ max-width:640px; margin:24px auto 0; }
+.svis--solo .svis__win{ max-width:500px; }
+
+/* AI 강조 — AI 시그니처 그라데이션(블루→퍼플). 목업 속 「AI 화면」 재현용, 사이트 UI 로 새지 말 것 */
+.svis__spark{ font-style:normal; font-weight:700;
+  background:linear-gradient(120deg,#5b6cff,#b36bff);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.svis__ailabel{ display:flex; align-items:center; gap:5px; font-size:10px; font-weight:800;
+  letter-spacing:.04em; margin-bottom:7px; }
+.svis__ailabel b{ background:linear-gradient(120deg,#5b6cff,#b36bff);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.svis__snip--ai{ border:1px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box, linear-gradient(120deg,#8a96ff,#c9a0ff) border-box; }
+.svis__bar--ai{ border-bottom:2px solid transparent;
+  background:linear-gradient(#f6f7f9,#f6f7f9) padding-box, linear-gradient(90deg,#8a96ff,#c9a0ff) border-box; }
+
+/* ── 폰 화면 내부(검색앱·챗 공용) ── */
+.svis__pmeta{ font-size:10.5px; color:#9aa0a6; margin:11px 2px 1px; }
+.svis__phit{ padding:10px 2px; }
+.svis__phit + .svis__phit{ border-top:1px solid #f1f3f6; }
+.svis__phit .svis__fav{ width:17px; height:17px; font-size:9px; }
+.svis__phit--top .svis__fav{ background:#0000fa; color:#fff; }
+.svis__pt{ font-size:14px; font-weight:600; color:#1a53d1; margin-top:4px; line-height:1.4; }
+.svis__pd{ font-size:11.5px; color:#5f6368; line-height:1.55; margin-top:4px; }
+.svis__phead{ display:flex; align-items:center; justify-content:center; gap:6px;
+  font-size:12px; font-weight:700; color:#202124; padding:9px 0 8px; margin:6px 16px 0;
+  border-bottom:2px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box, linear-gradient(90deg,#8a96ff,#c9a0ff) border-box; }
+.svis__pchat{ padding:12px 16px 4px; display:flex; flex-direction:column; gap:10px;
+  text-align:left; flex:1; }
+.svis__pchat .svis__input{ margin-top:auto; }   /* 입력줄은 바닥 고정 */
+.svis__pchat .svis__bub--me{ font-size:12px; padding:8px 13px; }
+.svis__pchat .svis__ans{ font-size:12px; }
+.svis__pchat .svis__chips{ margin-top:8px; }
+.svis__pchat .svis__ava{ width:21px; height:21px; }
+.svis__pchat .svis__ava svg{ width:11px; height:11px; }
+
+/* 관련 검색(검색형 폰 하단 채움) */
+.svis__rel{ margin-top:12px; padding-top:11px; border-top:1px solid #f1f3f6; }
+.svis__rel-t{ font-size:10.5px; font-weight:700; color:#9aa0a6; }
+.svis__rel-chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.svis__rel-chips span{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
+  border-radius:999px; padding:5px 11px; font-size:11px; color:#3c4043; background:#fafbfc; white-space:nowrap; }
+.svis__rel-chips svg{ width:11px; height:11px; flex:none; stroke:#9aa0a6; }
+
+/* ── search-ai 3열(.cols>.col — 흰 카드+그림자+호버 리프트, 파나시아 sub.css 원문) ── */
+.cols{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; }
+.col{ border-top:1px solid #d9d9d9; padding-top:24px; }
+.cols:not(.zig):not(.cols--2):not(.cols--lines) > .col{
+  border-top:0; padding:30px 28px; background:#fff; border-radius:12px;
+  box-shadow:0 0 20px 0 rgba(0,0,0,.08);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.cols:not(.zig):not(.cols--2):not(.cols--lines) > .col:hover{
+  transform:translateY(-6px); box-shadow:0 14px 30px 0 rgba(0,0,0,.16);
+}
+.rule{ height:1px; background:#d9d9d9; border:0; }
+.col .rule{ display:none; }
+@media screen and (max-width:1024px){
+  .cols{ grid-template-columns:1fr; }
+}
+
+/* ── mockrow 좌측 텍스트(파나시아 sub.css 원문 — fivepro CSS와 충돌 0 확인) ── */
+.eyebrow{ font-size:19px; font-weight:700; color:#0000fa; display:block; margin-bottom:14px; }
+.sechead__title{ font-size:50px; font-weight:800; line-height:130%; max-width:900px; margin:0; }
+.col__body{ font-size:16px; color:#606060; line-height:150%; }
+.deflist{ margin:0; }
+.deflist div{ border-bottom:1px solid #d9d9d9; padding:20px 0; }
+.deflist dt{ font-size:18px; font-weight:700; }
+.deflist dt b{ color:#0000fa; font-weight:700; margin-right:14px; }
+.deflist dd{ margin:6px 0 0; font-size:16px; color:#606060; line-height:150%; }
+.col__label{ font-size:20px; font-weight:700; margin-bottom:13px; }
+@media screen and (max-width:1024px){
+  .sechead__title{ font-size:34px; }
+}
+@media screen and (max-width:560px){
+  .sechead__title{ font-size:26px !important; }
+}
+
+/* ── 홈 B1_6 사진 슬롯 → 폰 목업(2026-09-03) — 위젯 CSS(560×420 고정·overflow hidden·
+   radius 20)를 목업용으로 해제. 위젯 원본 파일은 무수정, 슬롯 클래스로만 스코프 ── */
+.main_B1_6 .img_container.hw-svis-slot{
+  height:auto; overflow:visible; border-radius:0; background:transparent;
+  display:flex; justify-content:center;
+}
+.main_B1_6 .img_container.hw-svis-slot .svis{ margin-bottom:0; }
+
+/* 타이핑 모션(hw-svis.js 가 클래스를 부여 — 마크업 무수정) */
+.svis-caret{ display:inline-block; width:2px; height:1em; margin-left:2px; vertical-align:-2px;
+  background:#202124; opacity:0; }
+.typing-live .svis-caret{ opacity:1; animation:svisCaret .8s steps(1) infinite; }
+@keyframes svisCaret{ 50%{ opacity:0; } }
+.svis-step{ opacity:0; transform:translateY(8px);
+  transition:opacity .45s cubic-bezier(.22,1,.36,1), transform .45s cubic-bezier(.22,1,.36,1); }
+.svis-step.in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion: reduce){
+  .svis-step{ opacity:1 !important; transform:none !important; }
+}

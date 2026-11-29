@@ -1,0 +1,45 @@
+/* 몽웹 이식 조정 — 파이브프로 원본 CSS는 무수정, 이 파일만 얹는다.
+   사유: 몽웹 GNB 확정 9그룹 라벨 총폭이 파이브프로 헤더 기본값에서 1440 뷰포트를 넘겨
+   우측 버튼이 잘림. 파이브프로가 쓰는 같은 속성(폰트·좌우 패딩)만 줄여 맞춘다. */
+.header20 .pc-menu .nav-top .menu-ul .menu-li > a.menu-a{font-size: 15px; padding: 9px 7px;}
+.header20 .pc-menu .nav-top .menu_ul_01 .menu-a{font-size: 15px;}
+
+/* 2026-09-02 세영 지시: 전체 문장 단어별 줄바꿈(몽웹 전 제작 확립 디폴트) —
+   한글 단어 중간 끊김 금지 + 긴 영문·URL은 넘칠 때만 예외적으로 꺾음 */
+/* 그누보드 기본 CSS(default/mobile.css의 p·td, 스킨 list.css의 .item-subject 등)가
+   break-all을 요소별로 깔아둬 body 상속이 밀림 — !important 전역으로 덮는다 */
+body, body *{ word-break: keep-all !important; }
+body{ overflow-wrap: break-word; }
+
+/* 히어로·데모 video: 소스 제거(몽웹은 정지 이미지) 후 모바일에서 고유 높이가 0이 되는 문제 —
+   포스터 비율만 부여(파이브프로 원본 영상 16:9와 동일 비율, 모바일 한정) */
+@media (max-width: 991px){
+  .mb6_video{width: 100%; height: auto !important; aspect-ratio: 16 / 9; object-fit: cover;}
+}
+
+/* ⭐2026-09-07 QA: 모바일 헤더가 스크롤 후 왼쪽으로 195px 밀려 로고가 화면 밖으로 사라졌다.
+   골격(파이브프로) 인라인 스크립트가 스크롤마다 «.m_header { transform: translate(-50%,0) }» 를
+   넣는데, 원본과 달리 우리 .m_header 는 left:50% 가 아니라 width:100% 기준이라
+   -50% 가 그대로 이동량이 된다. 스크립트는 골격 공유 코드라 건드리지 않고 결과만 무력화한다. */
+@media (max-width:1024px){
+  .m_header{ transform:none !important; left:0 !important; }
+}
+
+/* ⭐2026-09-07 QA: 홈 하단에 골격(파이브프로)의 «자주묻는 질문» 게시판 위젯(LB14)이 남아
+   제목과 «고객센터 바로가기»만 뜨고 목록은 0건인 빈 섹션이 노출됐다. 몽웹 원문에 없는
+   섹션이라 감춘다. HTML 을 잘라내지 않는 이유 — 이 위젯은 원본 마크업의 div 중첩이 깨져 있어
+   («닫는 div» 부족) 텍스트로 잘라내면 뒤따르는 CTA 위젯까지 함께 지워진다(실제로 겪음). */
+.main_lb14{ display:none !important; }
+
+/* ⭐2026-09-07 홈 정합: 실적 표기를 원문대로 «412건 이상»으로 되돌리자 가운데 항목
+   «4,500건 이상»만 305px 칸에서 2줄로 접혔다(다른 둘은 1줄). 숫자 칸은 한 줄이어야
+   카운트업이 자연스럽다 — 줄바꿈만 막고 폰트 크기는 그대로 둔다. */
+.main_b1_8 .item_title h4, .main_b1_8 .item_title .widget_froala{ white-space:nowrap; }
+
+/* ⭐2026-09-07 홈 정합: 원문 실적 섹션의 리드 문장을 B1_8 에 붙였다(위젯에 슬롯이 없어
+   h2 뒤에 직접 넣는다). 원문 색 #606060 은 흰 배경 기준 — 여기는 레드 밴드 위라 흰 계열로. */
+.main_b1_8 .hw-perflead{ margin:14px 0 0; font-size:18px; line-height:1.45;
+  color:rgba(255,255,255,.88); text-align:center; }   /* 제목이 가운데라 리드도 가운데 */
+@media screen and (max-width:1024px){
+  .main_b1_8 .hw-perflead{ font-size:15px; }
+}

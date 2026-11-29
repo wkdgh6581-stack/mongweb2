@@ -1,0 +1,295 @@
+/* ============================================================
+   디자인·촬영·마케팅 그룹(1뎁스) — 105 Towards 이식 1차 시안 (2026-09-04)
+   근거: docs/ref_spec_105.md 실측 — 구성·치수·모션만 이식.
+   컬러 화이트·블랙·레드(#0000fa 채움 / #0000c4 글자), 폰트·크기 몽웹 토큰.
+   스코프 .hwgD (Design). Towards 문법: 문서 스크롤 정적 배치 + 타이포 배치 교대
+   (좌→좌→좌→우반→우반→좌) + 시간 모션(타이핑 캐럿) + 호버 3종(블랙 필·줌·크로스헤어).
+   스크롤 리빌(fade-up)·핀·스크럽 없음 — 원본 실측 0개.
+   ============================================================ */
+.hwgD{
+  /* 토큰: primitive → semantic (design-system 3층 축약) */
+  --gd-ink:#111;            /* 몽웹 블랙(잉크·헤어라인) */
+  --gd-deep:#0c0c0c;        /* 다크 배경·블랙 필 */
+  --gd-paper:#fff;          /* 몽웹 화이트(웜페이퍼 비이식) */
+  --gd-red:#0000fa;         /* 채움 레드: 캐럿·크로스헤어·토글 active·CTA */
+  --gd-red-t:#0000c4;       /* 글자 레드: 아이브로우·강조 */
+  --gd-gray:#606060;        /* 본문 그레이 */
+  --gd-gray2:#767676;       /* 태그·보조(대비 4.5:1 유지) */
+  --gd-sep:rgba(17,17,17,.15);   /* LIST 구분선(원본 블랙 15%) */
+  --gd-gut:80px;            /* 105 그리드: 1440 − 80×2 = 1280 */
+  --gd-r-pill:999px;        /* 몽웹 라운드 토큰(버튼) */
+  --gd-r-thumb:8px;         /* 몽웹 라운드 토큰(소형 썸네일) */
+  --gd-fill-ease:cubic-bezier(.65,0,.35,1);  /* 블랙 필 실측 이징 */
+  background:var(--gd-paper); color:var(--gd-ink); text-align:left;
+  font-family:'Pretendard','SUIT',-apple-system,'Malgun Gothic',sans-serif;
+  word-break:keep-all;
+}
+.hwgD *{ box-sizing:border-box; }
+.hwgD img{ display:block; max-width:100%; }
+.hwgD .gut{ padding-inline:var(--gd-gut); }
+.hwgD a{ color:inherit; }
+.hwgD button{ font-family:inherit; background:none; border:0; padding:0; cursor:pointer; color:inherit; }
+.hwgD :focus-visible{ outline:2px solid var(--gd-red); outline-offset:3px; }
+
+/* ── 타이포 규격: 대문장(원본 56px 단일 규격 3회 반복 — 페이지의 뼈대) ── */
+.hwgD .gd-big{ font-size:clamp(32px, 3.9vw, 56px); font-weight:700; line-height:1.3;
+  letter-spacing:-.036em; margin:0; }
+.hwgD .gd-eb{ font-size:16px; font-weight:700; color:var(--gd-red-t); margin:0 0 24px;
+  letter-spacing:.02em; }
+.hwgD .gd-lead{ font-size:18px; line-height:1.65; color:var(--gd-gray); margin:24px 0 0;
+  max-width:720px; }
+
+/* 타이핑: textContent 슬라이스(원본 방식). is-pre = 최종 레이아웃 자리 선점(비가시).
+   글자 span 분해는 헤드리스·폰트 스왑에서 폴백 글리프 페인트(단어 겹침) 함정 — 금지 */
+.hwgD .is-pre{ visibility:hidden; }
+.hwgD .gd-caret{ display:inline-block; width:4px; height:.72em; margin-left:3px;
+  vertical-align:-.04em; background:var(--gd-red);
+  animation:gdBlink 1.6s step-end infinite; pointer-events:none; }
+@keyframes gdBlink{ 0%,100%{ opacity:1; } 50%{ opacity:0; } }
+
+/* ── 필형 링크(몽웹 라운드 토큰 — Towards 필 태그의 기능형) ── */
+.hwgD .gd-pill{ display:inline-flex; align-items:center; justify-content:center; height:52px;
+  padding:0 30px; border-radius:var(--gd-r-pill); border:1px solid var(--gd-ink);
+  color:var(--gd-ink); font-size:15.5px; font-weight:600; text-decoration:none;
+  transition:background .3s, color .3s, border-color .3s; }
+.hwgD .gd-pill:hover{ background:var(--gd-deep); color:#fff; }
+.hwgD .gd-pill--red{ background:var(--gd-red); border-color:var(--gd-red); color:#fff; }
+.hwgD .gd-pill--red:hover{ background:var(--gd-red-t); border-color:var(--gd-red-t); }
+.hwgD .gd-pillrow{ display:flex; gap:12px; flex-wrap:wrap; }
+
+/* ── S0 다크 히어로(원본: 다크는 이 한 곳뿐) + 소개 대문장 ── */
+.hwgD .gd-hero{ background:var(--gd-deep); color:#fff;
+  padding:186px var(--gd-gut) 150px; }
+.hwgD .gd-hero .chip{ font-size:18px; font-weight:700; color:var(--gd-red);
+  letter-spacing:.04em; margin:0 0 26px; }
+.hwgD .gd-hero h1{ position:relative; font-size:clamp(48px, 6.4vw, 92px); font-weight:800;
+  line-height:.95; letter-spacing:-.03em; margin:0; }
+.hwgD .gd-hero .lead-en{ max-width:660px; font-size:17.5px; line-height:1.7;
+  color:rgba(255,255,255,.8); margin:36px 0 0; }
+/* 소개 대문장: 첫 줄 1/3 들여쓰기(원본 시그니처), 1회 타이핑 후 캐럿 잔류.
+   원본의 justify 는 한글 keep-all + 글자 span 분해와 충돌(단어 붙음) → left 로 완화 */
+.hwgD .gd-hero .gd-about{ position:relative; margin:128px 0 0; color:#fff;
+  text-indent:33.333%; }
+
+/* ── 스페이서(의도된 빈 띠 — 원본 50+200) ── */
+.hwgD .gd-space{ height:200px; background:var(--gd-paper); }
+
+/* ── S1 만듭니다: 대문장 + svc 행 8개(블랙 필 호버 — 원본 M11) ── */
+.hwgD .gd-make{ padding:0 var(--gd-gut) 150px; }
+.hwgD .gd-rows{ margin-top:72px; border-top:1px solid var(--gd-ink); }
+.hwgD .gd-row{ position:relative; display:flex; align-items:flex-start; gap:80px;
+  padding:46px 40px; border-bottom:1px solid var(--gd-ink); overflow:hidden; }
+.hwgD .gd-row .fill{ position:absolute; left:0; right:0; bottom:0; height:0;
+  background:var(--gd-deep); transition:height .45s var(--gd-fill-ease); }
+.hwgD .gd-row h3{ position:relative; min-width:300px; margin:0;
+  font-size:clamp(24px, 2.36vw, 34px); font-weight:700; line-height:1.2;
+  letter-spacing:-.02em; transition:color .45s var(--gd-fill-ease); }
+.hwgD .gd-row p{ position:relative; flex:1; margin:6px 0 0; font-size:16.5px;
+  line-height:1.7; color:var(--gd-gray); transition:color .45s var(--gd-fill-ease); }
+@media (hover:hover) and (pointer:fine){
+  .hwgD .gd-row:hover .fill{ height:100%; }
+  .hwgD .gd-row:hover h3{ color:#fff; }
+  .hwgD .gd-row:hover p{ color:rgba(255,255,255,.85); }
+}
+
+/* ── S2 Featured Work 문법: 타이틀 좌 + GRID/LIST 토글 우 + 필터 + 드래그 트랙 ── */
+.hwgD .gd-fw{ padding:0 0 150px; }
+.hwgD .gd-fwhead{ display:flex; align-items:flex-end; justify-content:space-between;
+  gap:40px; padding-inline:var(--gd-gut); }
+.hwgD .gd-toggle{ display:flex; gap:26px; flex:none; padding-bottom:10px; }
+.hwgD .gd-toggle button{ display:inline-flex; align-items:center; gap:8px;
+  font-size:15px; font-weight:500; letter-spacing:.04em; transition:opacity .2s, color .2s; }
+.hwgD .gd-toggle button svg{ width:18px; height:18px; }
+.hwgD .gd-toggle button:hover{ opacity:.6; }
+.hwgD .gd-toggle button[aria-pressed="true"]{ color:var(--gd-red); font-weight:700; opacity:1; }
+.hwgD .gd-filters{ display:flex; gap:10px 26px; flex-wrap:wrap; padding-inline:var(--gd-gut);
+  margin-top:52px; }
+.hwgD .gd-filters button{ font-size:15px; font-weight:500; color:var(--gd-gray2);
+  transition:color .2s; padding:4px 0; }
+.hwgD .gd-filters button:hover{ color:var(--gd-ink); }
+.hwgD .gd-filters button[aria-pressed="true"]{ color:var(--gd-red-t); font-weight:700; }
+.hwgD .gd-pane{ display:none; }
+.hwgD .gd-pane.on{ display:block; }
+/* GRID: 가로 드래그 트랙 — 첫 장 대형 438, 나머지 318 정방형, 상단 정렬, gap 0(실측) */
+.hwgD .gd-view{ margin-left:var(--gd-gut); margin-top:44px; overflow:hidden;
+  cursor:grab; touch-action:pan-y; user-select:none; -webkit-user-select:none; }
+.hwgD .gd-view.grabbing{ cursor:grabbing; }
+.hwgD .gd-view img{ -webkit-user-drag:none; user-drag:none; }
+.hwgD .gd-track{ display:flex; align-items:flex-start; will-change:transform; }
+.hwgD .gd-card{ flex:none; width:318px; }
+.hwgD .gd-card--big{ width:438px; }
+.hwgD .gd-card .im{ height:318px; overflow:hidden; background:#f2f2f2; }
+.hwgD .gd-card--big .im{ height:438px; }
+.hwgD .gd-card .im img{ width:100%; height:100%; object-fit:cover;
+  transition:transform .5s ease; }
+@media (hover:hover) and (pointer:fine){
+  .hwgD .gd-card:hover .im img{ transform:scale(1.04); }
+}
+.hwgD .gd-card .cap{ margin:0; padding:8px 12px 0 8px; font-size:16px; font-weight:500;
+  line-height:1.5; color:var(--gd-ink); }
+.hwgD .gd-card .cap .c{ color:var(--gd-gray2); }
+/* LIST: 80 썸 + 타이틀/태그 + → 화살표, 호버 pad-left +8(실측 M10) */
+.hwgD .gd-list{ margin-top:44px; padding-inline:var(--gd-gut); }
+.hwgD .gd-fw[data-mode="grid"] .gd-list{ display:none; }
+.hwgD .gd-fw[data-mode="list"] .gd-view{ display:none; }
+.hwgD .gd-list .lrow{ display:flex; align-items:center; gap:26px; padding:20px 0;
+  border-bottom:1px solid var(--gd-sep); transition:padding-left .15s ease; }
+.hwgD .gd-list .lrow:first-child{ border-top:1px solid var(--gd-sep); }
+.hwgD .gd-list .th{ flex:none; width:80px; height:80px; border-radius:var(--gd-r-thumb);
+  overflow:hidden; background:#f2f2f2; }
+.hwgD .gd-list .th img{ width:100%; height:100%; object-fit:cover; }
+.hwgD .gd-list .tt{ flex:1; min-width:0; }
+.hwgD .gd-list .tt b{ display:block; font-size:20px; font-weight:600; line-height:1.35; }
+.hwgD .gd-list .tt span{ display:block; margin-top:4px; font-size:14.5px;
+  color:var(--gd-gray2); }
+.hwgD .gd-list .arr{ flex:none; width:20px; height:20px; opacity:.4;
+  transition:opacity .15s ease, transform .15s ease; }
+@media (hover:hover) and (pointer:fine){
+  .hwgD .gd-list .lrow:hover{ padding-left:8px; }
+  .hwgD .gd-list .lrow:hover .arr{ opacity:1; transform:translateX(4px); }
+}
+
+/* ── S3·S4 우측 반 컬럼(원본 Process 문법 — 좌측 절반은 의도된 공백) ── */
+.hwgD .gd-half{ padding:150px var(--gd-gut); }
+.hwgD .gd-half .col{ margin-left:50%; }        /* 1440에서 x720 — 실측 그대로 */
+.hwgD .gd-half + .gd-half{ padding-top:0; }
+.hwgD .gd-mini{ margin-top:24px; }
+.hwgD .gd-mini .it{ margin-top:64px; }
+.hwgD .gd-mini .no{ font-size:16px; font-weight:700; margin:0; }
+.hwgD .gd-mini h3{ margin:10px 0 10px; font-size:clamp(24px, 2.5vw, 36px);
+  font-weight:700; line-height:1.25; letter-spacing:-.02em; }
+.hwgD .gd-mini p{ margin:0; font-size:16.5px; line-height:1.7; color:var(--gd-gray);
+  max-width:560px; }
+.hwgD .gd-step{ margin-top:110px; }
+.hwgD .gd-step .no{ font-size:16px; font-weight:700; margin:0; }
+.hwgD .gd-step h3{ margin:12px 0 18px; font-size:clamp(32px, 3.9vw, 56px);
+  font-weight:700; line-height:1.1; letter-spacing:-.03em; }
+.hwgD .gd-step p{ margin:0; font-size:17px; line-height:1.75; color:var(--gd-gray);
+  max-width:560px; }
+.hwgD .gd-half .gd-pillrow{ margin-top:96px; }
+/* 블랙 룰: 프로세스를 «닫는» 브루탈 마침표(실측 480×14 — 컬럼 2/3폭) */
+.hwgD .gd-rule{ width:66.666%; max-width:480px; height:14px; background:var(--gd-deep);
+  margin-top:110px; }
+
+/* ── oneline(몽웹 고유 마감) — 헤어라인으로 연결 ── */
+.hwgD .gd-oneline{ padding:140px var(--gd-gut) 170px; border-top:1px solid var(--gd-ink); }
+.hwgD .gd-oneline .gd-pillrow{ margin-top:56px; }
+
+/* ── 전역: 크로스헤어 커서(원본 M12 — 십자 즉시 + VIEW 라벨 lerp .28) ── */
+.hwgD-cross{ position:fixed; inset:0; z-index:99990; pointer-events:none; display:none; }
+.hwgD-cross .xh, .hwgD-cross .xv{ position:absolute; background:#0000fa; }
+.hwgD-cross .xh{ left:0; right:0; height:1px; top:-9px; }
+.hwgD-cross .xv{ top:0; bottom:0; width:1px; left:-9px; }
+.hwgD-cross .vw{ position:absolute; left:0; top:0; font-size:11.5px; font-weight:700;
+  letter-spacing:.06em; color:#fff; background:#0000fa; padding:3px 9px;
+  border-radius:999px; opacity:0; transform:translate(18px,14px);
+  transition:opacity .25s cubic-bezier(.22,1,.36,1);
+  font-family:'Pretendard','SUIT',sans-serif; }
+.hwgD-cross.is-click .vw{ opacity:1; }
+@media (hover:hover) and (pointer:fine){ .hwgD-cross.armed{ display:block; } }
+
+/* ── 모션 축소 ── */
+@media (prefers-reduced-motion: reduce){
+  .hwgD .gd-caret{ display:none !important; }
+  .hwgD .is-pre{ visibility:visible !important; }
+  .hwgD .gd-row .fill, .hwgD .gd-row h3, .hwgD .gd-row p,
+  .hwgD .gd-card .im img, .hwgD .gd-list .lrow, .hwgD .gd-list .arr{ transition:none !important; }
+  .hwgD-cross{ display:none !important; }
+}
+
+/* ── 반응형(1024 — 우측 반 컬럼은 풀폭 스택, 트랙은 축소 카드 유지) ── */
+@media (max-width:1024px){
+  .hwgD{ --gd-gut:20px; }
+  .hwgD .gd-hero{ padding-top:140px; padding-bottom:100px; }
+  .hwgD .gd-hero h1{ font-size:clamp(30px, 8.6vw, 64px); }
+  .hwgD .gd-hero .gd-about{ margin-top:80px; text-align:left; text-indent:0;
+    font-size:clamp(24px, 5vw, 32px); }
+  .hwgD .gd-space{ height:90px; }
+  .hwgD .gd-make{ padding-bottom:100px; }
+  .hwgD .gd-row{ flex-direction:column; gap:10px; padding:30px 14px; }
+  .hwgD .gd-row h3{ min-width:0; }
+  .hwgD .gd-fw{ padding-bottom:100px; }
+  .hwgD .gd-fwhead{ flex-direction:column; align-items:flex-start; gap:24px; }
+  .hwgD .gd-card{ width:240px; }
+  .hwgD .gd-card .im{ height:240px; }
+  .hwgD .gd-card--big{ width:300px; }
+  .hwgD .gd-card--big .im{ height:300px; }
+  .hwgD .gd-half{ padding:100px var(--gd-gut); }
+  .hwgD .gd-half .col{ margin-left:0; }
+  .hwgD .gd-step{ margin-top:72px; }
+  .hwgD .gd-step h3{ line-height:1.2; }
+  .hwgD .gd-rule{ margin-top:72px; height:10px; }
+  .hwgD .gd-oneline{ padding:100px var(--gd-gut) 120px; }
+}
+
+/* ============================================================
+   105 그룹 정식 확산(studio·marketing) 추가 어휘 — 2026-09-04
+   원칙: 기존 규칙 무수정(graphic-design-new 렌더 불변), 신규 클래스만 추가.
+   ============================================================ */
+/* 공통 섹션 껍데기(만듭니다와 같은 피치의 범용 라이트 섹션) */
+.hwgD .gd-secP{ padding:0 var(--gd-gut) 150px; }
+
+/* 히어로 필 버튼(다크 위 — marketing S0)·고스트 필(다크 섹션 링크) */
+.hwgD .gd-hbtns{ margin-top:44px; }
+.hwgD .gd-pill--ghost{ border-color:rgba(255,255,255,.55); color:#fff; }
+.hwgD .gd-pill--ghost:hover{ background:#fff; border-color:#fff; color:var(--gd-ink); }
+
+/* ASCII 히어로(studio 1순위 — 명세 §2.4: 120×45 램프 정적 렌더, lh 88%) */
+.hwgD .gd-ascii{ margin:96px 0 0; }
+.hwgD .gd-ascii pre{ margin:0; overflow:hidden; user-select:none; -webkit-user-select:none;
+  font-family:'Cascadia Mono','Consolas','Courier New',monospace;
+  font-size:11.67px; line-height:.88; letter-spacing:.02em;
+  color:rgba(255,255,255,.85);
+  /* ⭐2026-09-07 QA: 골격(파이브프로) 공통 CSS 가 pre 에 #f5f5f5 배경을 깔아
+     다크 히어로 위에서 흰 글자가 사라졌다(대비 1.05 — 빈 박스로 보임).
+     배경·테두리·패딩을 이 스코프에서 명시적으로 걱어낸다 */
+  background:transparent; border:0; padding:0; border-radius:0; }
+.hwgD .gd-ascii pre.m{ display:none; font-size:6.8px; }
+
+/* FW 하단 필 링크(studio Portfolio btns)·행 리스트 하단 필 */
+.hwgD .gd-fwbtns{ margin-top:72px; padding-inline:var(--gd-gut); }
+.hwgD .gd-rowbtns{ margin-top:64px; }
+
+/* 다크 본문 섹션(marketing «함께할 때» — 히어로 다크 문법을 본문 1곳에 재사용).
+   행 리스트는 필 색만 화이트로 반전(명세 «invert 유지 시 필 색만 뒤집기»), 대비 .7+ */
+.hwgD .gd-dark{ background:var(--gd-deep); color:#fff; padding:140px var(--gd-gut); }
+.hwgD .gd-dark .gd-eb{ color:var(--gd-red); }
+.hwgD .gd-dark .gd-lead{ color:rgba(255,255,255,.8); }
+.hwgD .gd-dark .gd-rows{ border-top-color:rgba(255,255,255,.45); }
+.hwgD .gd-dark .gd-row{ border-bottom-color:rgba(255,255,255,.45); }
+.hwgD .gd-dark .gd-row .fill{ background:var(--gd-paper); }
+.hwgD .gd-dark .gd-row p{ color:rgba(255,255,255,.78); }
+@media (hover:hover) and (pointer:fine){
+  .hwgD .gd-dark .gd-row:hover h3{ color:var(--gd-ink); }
+  .hwgD .gd-dark .gd-row:hover p{ color:var(--gd-gray); }
+}
+/* note = 룰 위 요약 자리(명세 «요약 2줄 → 갭 ~13 → 블랙 룰» — 다크라 페이퍼 룰) */
+.hwgD .gd-sum{ margin:96px 0 0; max-width:640px; font-size:17px; line-height:1.75;
+  color:rgba(255,255,255,.85); }
+.hwgD .gd-rule--paper{ background:var(--gd-paper); }
+.hwgD .gd-dark .gd-rule{ margin-top:14px; }
+
+/* 차별점 2열 dl 행(marketing — 행 4개×2열, 몽웹 열만 레드 «글자» 포인트) */
+.hwgD .gd-vs{ display:grid; grid-template-columns:1fr 1fr; gap:0 80px; margin-top:72px; }
+.hwgD .gd-vs .cmp h3{ margin:0; padding-bottom:24px; border-bottom:1px solid var(--gd-ink);
+  font-size:clamp(24px, 2.36vw, 34px); font-weight:700; line-height:1.2;
+  letter-spacing:-.02em; }
+.hwgD .gd-vs .cmp--red h3{ color:var(--gd-red-t); }
+.hwgD .gd-vs .vrow{ padding:24px 0 22px; border-bottom:1px solid var(--gd-sep); }
+.hwgD .gd-vs .vrow b{ display:block; font-size:19px; font-weight:600; line-height:1.4; }
+.hwgD .gd-vs .vrow span{ display:block; margin-top:6px; font-size:15px; line-height:1.55;
+  color:var(--gd-gray2); }
+
+@media (max-width:1024px){
+  .hwgD .gd-secP{ padding-bottom:100px; }
+  .hwgD .gd-ascii{ margin-top:64px; }
+  .hwgD .gd-ascii pre.d{ display:none; }
+  .hwgD .gd-ascii pre.m{ display:block; }
+  .hwgD .gd-hbtns{ margin-top:36px; }
+  .hwgD .gd-dark{ padding:100px var(--gd-gut); }
+  .hwgD .gd-sum{ margin-top:64px; }
+  .hwgD .gd-fwbtns{ margin-top:48px; }
+  .hwgD .gd-rowbtns{ margin-top:48px; }
+  .hwgD .gd-vs{ grid-template-columns:1fr; gap:0; margin-top:48px; }
+  .hwgD .gd-vs .cmp + .cmp{ margin-top:64px; }
+}

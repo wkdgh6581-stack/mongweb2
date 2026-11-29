@@ -1,0 +1,116 @@
+/* ============================================================
+   서브 시안 A — Soroweb(soroweb.co.kr) 단일 마스터 «화이트 에디토리얼 임팩트»
+   2026-09-03 라이브 실측: 초대형 타이포 180px/350/ls-7.2/lh0.95 · 잉크 #0a0a0a ·
+   오프화이트 #f0efeb · 리스트 행 h29/1px 보더/13px/pad 3 · 폰트 Pretendard(동일) ·
+   산포 목업 배치 · 하단 상태바(©·SCROLL DOWN·시계 SEOUL).
+   컬러는 몽웹 3색(화이트·블랙·레드#0000fa — 포인트만 레드).
+   스코프 .hwa ============================================================ */
+.hwa{ background:#f0efeb; color:#0a0a0a; text-align:left; }
+.hwa *{ box-sizing:border-box; }
+.hwa img{ display:block; max-width:100%; }
+.hwa .wrap{ max-width:1400px; margin-inline:auto; padding-inline:40px; }
+.hwa .secA{ padding:140px 0; }
+
+/* 초대형 타이포(실측 180/350/-0.04em) — 뷰포트 스케일 */
+.hwa .giant{ font-size:clamp(64px, 12vw, 180px); font-weight:350; line-height:.95;
+  letter-spacing:-.04em; margin:0; white-space:nowrap; }
+.hwa .giant--fit{ white-space:normal; }
+.hwa .h2a{ font-size:clamp(30px, 3vw, 44px); font-weight:600; line-height:1.25;
+  letter-spacing:-.02em; margin:0; }
+.hwa .lead{ font-size:17px; color:#5c5a55; line-height:1.7; margin:16px 0 0; }
+.hwa .kick{ font-size:13px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+  margin:0 0 18px; }
+.hwa .kick i{ font-style:normal; color:#0000fa; }
+
+.hwa .btnA{ display:inline-flex; align-items:center; gap:10px; padding:16px 34px;
+  border:1px solid #0a0a0a; border-radius:999px; color:#0a0a0a; font-size:15px; font-weight:600;
+  text-decoration:none; transition:background .3s, color .3s, border-color .3s; }
+.hwa .btnA:hover{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hwa .btnA--fill{ background:#080c1f; color:#fff; border-color:#0a0a0a; }
+.hwa .btnA--fill:hover{ background:#0000fa; border-color:#0000fa; }
+
+/* ── S0 히어로: 중앙 이미지 + 풀폭 초대형 + 상태바(Soroweb 히어로 문법) ── */
+.hwa .heroA{ min-height:96vh; display:flex; flex-direction:column; justify-content:space-between;
+  padding-top:110px; overflow:hidden; }
+.hwa .heroA .pic{ width:min(576px, 60%); margin:26px auto 0; }
+.hwa .heroA .pic img{ width:100%; aspect-ratio:576/450; object-fit:cover; object-position:top; }
+.hwa .heroA .chipline{ text-align:center; font-size:13px; font-weight:700; letter-spacing:.16em;
+  text-transform:uppercase; }
+.hwa .heroA .chipline i{ font-style:normal; color:#0000fa; }
+.hwa .heroA .giantwrap{ text-align:center; padding:0 8px 6px; }
+.hwa .statusA{ display:flex; justify-content:space-between; align-items:center;
+  padding:14px 40px; font-size:12.5px; color:#5c5a55; border-top:1px solid rgba(10,10,10,.16); }
+.hwa .statusA b{ font-weight:600; color:#0a0a0a; }
+
+/* ── S1 대형 문장 + 3항(카드 없음 — 에디토리얼) ── */
+.hwa .edit3{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:60px; margin-top:80px; }
+.hwa .edit3 h4{ font-size:18px; font-weight:700; margin:0 0 10px; padding-top:16px;
+  border-top:1px solid #0a0a0a; }
+.hwa .edit3 p{ font-size:15.5px; color:#5c5a55; line-height:1.7; margin:0; }
+
+/* ── S2 산포 목업(Soroweb 작품 배치: 크고 작게 흩어짐+라벨 바) ── */
+.hwa .scatter{ position:relative; }
+.hwa .scatter .row1{ display:grid; grid-template-columns:47% 1fr 20%; gap:40px; align-items:start; }
+.hwa .scatter .row2{ display:grid; grid-template-columns:22% 1fr 34%; gap:40px; align-items:end;
+  margin-top:90px; }
+.hwa .shot{ display:block; text-decoration:none; color:inherit; }
+.hwa .shot .im{ overflow:hidden; background:#e5e3de; }
+.hwa .shot img{ width:100%; aspect-ratio:4/3; object-fit:cover; object-position:top;
+  transition:transform .8s cubic-bezier(.22,1,.36,1); }
+.hwa .shot:hover img{ transform:scale(1.05); }
+.hwa .shot .bar{ display:flex; justify-content:space-between; align-items:center;
+  background:#080c1f; color:#fff; font-size:12.5px; font-weight:700; padding:8px 12px; }
+.hwa .shot .bar span:last-child{ color:#b8b5ae; font-weight:500; }
+.hwa .shot--tall img{ aspect-ratio:3/4; }
+.hwa .scatter .cap{ align-self:center; font-size:15.5px; color:#5c5a55; line-height:1.75; }
+
+/* ── S3 라인 리스트(실측: 행 h~29 · 1px #0a0a0a · 13px — 좌 헤더/우 리스트) ── */
+.hwa .ledger{ display:grid; grid-template-columns:340px 1fr; gap:40px; }
+.hwa .ledger + .ledger{ margin-top:70px; }
+.hwa .ledger .lh{ font-size:17px; font-weight:800; letter-spacing:.02em; }
+.hwa .ledger .lh i{ font-style:normal; font-size:12px; color:#5c5a55; font-weight:500;
+  margin-left:8px; letter-spacing:0; }
+.hwa .lrow{ display:flex; align-items:center; gap:18px; border-top:1px solid #0a0a0a;
+  padding:6px 2px; font-size:13.5px; text-decoration:none; color:inherit;
+  transition:background .25s ease, padding-left .25s ease; }
+.hwa .lrow:last-child{ border-bottom:1px solid #0a0a0a; }
+.hwa a.lrow:hover{ background:#fff; padding-left:10px; }
+.hwa .lrow b{ font-weight:700; min-width:200px; }
+.hwa .lrow span{ color:#5c5a55; }
+.hwa .lrow .r{ margin-left:auto; color:#0000fa; font-weight:700; }
+.hwa .lrow--big{ padding:14px 2px; font-size:15px; }
+
+/* ── S4 대형 타이포 겹침 밴드(Featured Brand Works 문법) ── */
+.hwa .bigband{ position:relative; padding:120px 0 40px; overflow:hidden; }
+.hwa .bigband .giant{ position:relative; z-index:2; }
+.hwa .bigband .float-img{ position:absolute; z-index:1; width:220px; }
+.hwa .bigband .float-img img{ width:100%; aspect-ratio:16/10; object-fit:cover; }
+
+/* ── S6 플랜(라인 리스트 확장형) ── */
+.hwa .planline .lrow{ padding:20px 2px; align-items:baseline; }
+.hwa .planline .lrow b{ font-size:22px; font-weight:800; min-width:220px; color:#0a0a0a; }
+.hwa .planline .lrow b i{ font-style:normal; color:#0000fa; }
+.hwa .planline .lrow span{ flex:1; line-height:1.65; font-size:15px; }
+
+/* ── S7 CTA + 하단 상태바 ── */
+.hwa .ctaA{ padding:150px 0 0; text-align:center; }
+.hwa .ctaA .btns{ display:flex; gap:12px; justify-content:center; margin:44px 0 120px; flex-wrap:wrap; }
+
+/* 상시 미동(細) — 시계는 JS, SCROLL DOWN 점멸 */
+.hwa .blink{ animation:hwaBlink 2.2s ease-in-out infinite; }
+@keyframes hwaBlink{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+
+@media (prefers-reduced-motion: reduce){
+  .hwa .blink{ animation:none; }
+}
+@media (max-width:1024px){
+  .hwa .wrap{ padding-inline:28px; }
+  .hwa .secA{ padding:90px 0; }
+  .hwa .edit3{ grid-template-columns:1fr; gap:34px; margin-top:48px; }
+  .hwa .scatter .row1, .hwa .scatter .row2{ grid-template-columns:1fr; gap:30px; margin-top:30px; }
+  .hwa .ledger{ grid-template-columns:1fr; gap:20px; }
+  .hwa .lrow b{ min-width:120px; }
+  .hwa .planline .lrow{ flex-wrap:wrap; }
+  .hwa .statusA{ padding:12px 20px; }
+  .hwa .bigband .float-img{ display:none; }
+}

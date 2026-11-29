@@ -1,0 +1,113 @@
+/* ============================================================
+   포트폴리오 그룹(1뎁스) — 010 Jordandrobson 이식 (1뎁스별 차별화 1차 배치)
+   근거: docs/ref_spec_010.md — «스크롤 제로 TV 방송국» 구조를 100vh 스테이지로.
+   구성·치수·모션만 이식(E1 이징·345ms·4×4 그리드·스트립 45→90·패널 드롭·재핑 밴드),
+   컬러 화이트·블랙·레드, 타이포는 몽웹 최소 라벨 토큰 1종 + 색 2단(원본 문법).
+   스코프 .hwgP
+   ============================================================ */
+.hwgP{ --e1:cubic-bezier(.86,0,.14,1); --dim:rgba(0,0,0,.37); --hh:81px;
+  background:#fff; color:#111; text-align:left;
+  font-size:13px; font-weight:700; letter-spacing:.02em; line-height:1.25; }
+.hwgP *{ box-sizing:border-box; }
+.hwgP img{ display:block; max-width:100%; }
+.hwgP a{ color:#111; text-decoration:none; transition:color .234s; }
+.hwgP a:hover{ color:#0000fa; }
+.hwgP .dim{ color:var(--dim); }
+
+/* ── 스테이지(100vh − 사이트 GNB) ── */
+.hwgP .stage{ position:relative; height:calc(100vh - var(--gnb, 83px)); min-height:560px;
+  overflow:hidden; background:#fff; user-select:none; }
+
+/* ── S 필름스트립(h45 → hover 90, 썸네일 폭 가변·gap 0) ── */
+.hwgP .strip{ position:relative; height:45px; overflow:hidden; white-space:nowrap;
+  transition:height .345s var(--e1); cursor:pointer; background:#fff; z-index:5; }
+.hwgP .strip:hover{ height:90px; }
+.hwgP .strip .rail{ display:flex; height:100%; width:max-content; }
+.hwgP .strip .grp{ display:flex; height:100%; opacity:.4; transition:opacity .345s var(--e1); }
+.hwgP .strip .grp.on{ opacity:1; }
+.hwgP .strip img{ height:100%; width:auto; object-fit:cover; }
+
+/* ── T 타이틀 바(h36 · 좌 1칼럼 / 중앙 자유 / 우 1칼럼) ── */
+.hwgP .tbar{ position:relative; display:grid; grid-template-columns:25% 1fr 25%;
+  height:36px; align-items:center; background:#fff; z-index:6;
+  border-bottom:1px solid rgba(0,0,0,.06); }
+.hwgP .tbar .tl{ display:flex; align-items:center; gap:12px; padding:0 12px; }
+.hwgP .tbar .tl .cno{ color:var(--dim); }
+.hwgP .tbar .tc{ text-align:center; color:var(--dim); font-weight:600; overflow:hidden;
+  text-overflow:ellipsis; white-space:nowrap; padding:0 12px; }
+.hwgP .tbar .tr{ display:flex; align-items:center; gap:12px; justify-content:flex-end;
+  padding:0 6px 0 12px; text-transform:uppercase; }
+.hwgP .tbar button{ font:inherit; letter-spacing:inherit; border:0; background:none;
+  padding:6px; cursor:pointer; color:var(--dim); transition:color .234s;
+  text-transform:uppercase; }
+.hwgP .tbar button:hover, .hwgP .tbar button.on{ color:#111; }
+.hwgP .tbar .nav a.off{ color:var(--dim); }
+.hwgP .tbar .nav a.off:hover{ color:#111; }
+.hwgP .tbar .brand{ color:#0000fa; }
+
+/* ── 패널(크레딧 좌 360 / 어바웃 우 348) — 드롭 다운 ── */
+.hwgP .panel{ position:absolute; top:var(--hh); z-index:6; width:360px; max-height:0;
+  overflow:hidden; background:#fff; transition:max-height .345s var(--e1); }
+.hwgP .panel .pin{ opacity:0; transition:opacity .345s var(--e1); padding:12px; }
+.hwgP .panel.open{ max-height:450px; overflow-y:auto; }
+.hwgP .panel.open .pin{ opacity:1; transition-delay:.123s; }
+.hwgP .panel--credits{ left:0; border-right:1px solid rgba(0,0,0,.06);
+  border-bottom:1px solid rgba(0,0,0,.06); }
+.hwgP .panel--about{ right:6px; width:348px; border-left:1px solid rgba(0,0,0,.06);
+  border-bottom:1px solid rgba(0,0,0,.06); }
+.hwgP .panel p{ margin:0 0 12px; font-weight:600; line-height:1.55; }
+.hwgP .panel .rowlist{ display:grid; grid-template-columns:103px 1fr; gap:6px 12px; }
+.hwgP .panel .rowlist dt{ color:var(--dim); }
+.hwgP .panel .rowlist dd{ margin:0; font-weight:600; }
+.hwgP .panel .cta{ display:inline-flex; margin-top:12px; padding:10px 18px;
+  background:#0000fa; color:#fff; border-radius:999px; }
+.hwgP .panel .cta:hover{ background:#0000c4; color:#fff; }
+
+/* ── G 그리드 스테이지(4×4 · gap 0 · 행높이 JS 재계산) ── */
+.hwgP .grid{ position:absolute; inset:var(--hh) 0 0; display:grid;
+  grid-template-columns:repeat(4, 1fr); z-index:1; cursor:grab;
+  transition:top .345s var(--e1); }
+.hwgP .grid.dragging{ cursor:grabbing; }
+.hwgP .cell{ position:relative; overflow:hidden; border:0; }
+.hwgP .cell a{ position:absolute; inset:0; display:block; }
+.hwgP .cell img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  object-position:top; opacity:0; transition:opacity .456s ease-in; }
+.hwgP .cell img.ld{ opacity:1; }
+.hwgP .cell .no{ position:absolute; left:0; bottom:0; z-index:2; background:#fff;
+  padding:12px; min-width:34px; min-height:34px; display:flex; align-items:center;
+  color:#111; }
+.hwgP .cell.off .no{ background:none; color:var(--dim); gap:6px; }
+.hwgP .cell.off .no svg{ width:15px; height:12px; }
+
+/* ── 재핑 밴드(M8 — 드래그 1:1 추종, difference 룩) ── */
+.hwgP .zap{ position:fixed; inset:0; z-index:9999; pointer-events:none; opacity:0;
+  background:linear-gradient(270deg, transparent, #fff 35%, #000 65%, transparent);
+  mix-blend-mode:difference; transform:translateX(-100%); }
+.hwgP .zap.drag{ opacity:.9; }
+.hwgP .zap.fly{ transition:transform .345s var(--e1), opacity .3s ease .2s; }
+
+/* ── 스테이지 아래 CTA(원문 oneline) ── */
+.hwgP .after{ padding:150px 50px; text-align:center; }
+.hwgP .after h2{ font-size:44px; font-weight:800; letter-spacing:-.02em; margin:0; }
+.hwgP .after .btns{ display:flex; gap:12px; justify-content:center; margin-top:40px; }
+.hwgP .after .pill{ display:inline-flex; align-items:center; height:50px; padding:0 32px;
+  border-radius:50px; border:1px solid #d9d9d9; font-size:15px; font-weight:600; }
+.hwgP .after .pill--red{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hwgP .after .pill--red:hover{ background:#0000c4; color:#fff; }
+
+@media (prefers-reduced-motion: reduce){
+  .hwgP .strip, .hwgP .panel, .hwgP .grid, .hwgP .zap{ transition:none !important; }
+}
+@media (max-width:1024px){
+  .hwgP .grid{ grid-template-columns:repeat(3, 1fr); }
+  .hwgP .tbar{ grid-template-columns:auto 1fr; }
+  .hwgP .tbar .tc{ display:none; }
+  /* ⭐2026-09-05 QA(390): 우측 내비 4항목이 화면을 넘겨 잘림 — 브랜드 워드마크는 숨기고
+     내비·ABOUT만 남긴다(정보 손실 없음: 브랜드는 GNB 로고로 이미 노출) */
+  .hwgP .tbar .brand{ display:none; }
+  .hwgP .tbar .tr{ gap:8px; padding-right:8px; font-size:12px; }
+  .hwgP .tbar .tl{ gap:8px; padding-inline:8px; font-size:12px; }
+  .hwgP .panel{ width:min(360px, 92vw); }
+  .hwgP .after{ padding:90px 20px; }
+  .hwgP .after h2{ font-size:30px; }
+}

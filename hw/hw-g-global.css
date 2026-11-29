@@ -1,0 +1,273 @@
+/* ============================================================
+   글로벌 그룹(1뎁스) — 058 Wolverine Worldwide 이식 (2차 배치)
+   근거: docs/ref_spec_058.md — 12칼럼(좌6/우6 or 풀블리드)·거터 20·패딩 48 ·
+   라운드 8/10/12/16/20 · 마스크 리빌(1s expo-out, 0.1s 스태거) · 헤어라인 그리기 ·
+   형제 딤 · 화살표 스왑 필 버튼 · 갤럭시 2D 패럴랙스 · push 0.84x.
+   컬러 화이트·블랙·레드 치환, 폰트·크기 몽웹 토큰(원본 px 비복제). 스코프 .hwgG
+   ============================================================ */
+.hwgG{ --pad:48px; --gut:20px; --exo:cubic-bezier(.19,1,.22,1); --pw2:cubic-bezier(.215,.61,.355,1);
+  background:#fff; color:#0a0a0a; text-align:left; }
+.hwgG *{ box-sizing:border-box; }
+.hwgG img{ display:block; max-width:100%; }
+.hwgG .pad{ padding-inline:var(--pad); }
+.hwgG .cols{ display:grid; grid-template-columns:1fr 1fr; gap:var(--gut); }
+.hwgG .secG{ padding-block:150px 0; }
+.hwgG .eb{ font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
+  color:#6a6a6a; margin:0 0 14px; }
+.hwgG .t33{ font-size:clamp(24px, 2.3vw, 33px); font-weight:700; line-height:1.15;
+  letter-spacing:-.03em; margin:0; }
+.hwgG .lead{ font-size:17px; color:#555; line-height:1.65; margin:16px 0 0; }
+.hwgG .hairline{ height:1px; background:#ccc; transform:scaleX(0); transform-origin:left; }
+.hwgG .is-in .hairline, .hwgG .hairline.is-in{ transition:transform .8s var(--exo);
+  transform:scaleX(1); }
+
+/* 마스크 리빌(M1): .rvl(clip) > .rvl-in(110%→0) — data-d 스태거 */
+.hwgG .rvl{ overflow:clip; }
+.hwgG .rvl .rvl-in{ display:block; transform:translateY(110%); }
+.hwgG .rvl.is-in .rvl-in{ transition:transform 1s var(--exo); transition-delay:var(--d, 0s);
+  transform:translateY(0); }
+/* 업+스케일(M2) / 업(M5) */
+.hwgG [data-ups]{ opacity:0; transform:translateY(12%) scale(.94); }
+.hwgG [data-ups].is-in{ transition:opacity .8s var(--exo), transform .8s var(--exo);
+  transition-delay:var(--d, 0s); opacity:1; transform:none; }
+.hwgG [data-up]{ opacity:0; transform:translateY(20%); }
+.hwgG [data-up].is-in{ transition:opacity .8s var(--exo), transform .8s var(--exo);
+  transition-delay:var(--d, 0s); opacity:1; transform:none; }
+
+/* ── 필 버튼(M9 화살표 스왑 — 시그니처) ── */
+.hwgG .gbtn{ position:relative; display:inline-flex; align-items:center; gap:10px;
+  padding:15px 22px; border-radius:12px; background:rgba(10,10,10,.08); color:#0a0a0a;
+  font-size:15px; font-weight:600; text-decoration:none; overflow:hidden;
+  transition:background .6s var(--pw2); }
+.hwgG .gbtn .lb{ transition:transform .6s var(--pw2); }
+.hwgG .gbtn .ar{ display:inline-flex; transition:transform .6s var(--pw2), opacity .4s; }
+.hwgG .gbtn .ar svg{ width:15px; height:15px; }
+.hwgG .gbtn .ar--l{ position:absolute; left:14px; transform:translateX(-260%); opacity:0;
+  transition-delay:75ms; }
+.hwgG .gbtn:hover{ background:rgba(10,10,10,.16); }
+.hwgG .gbtn:hover .lb{ transform:translateX(23px); }
+.hwgG .gbtn:hover .ar--r{ transform:translateX(320%); opacity:0; }
+.hwgG .gbtn:hover .ar--l{ transform:translateX(0); opacity:1; }
+.hwgG .gbtn--red{ background:#0000fa; color:#fff; }
+.hwgG .gbtn--red:hover{ background:#0000c4; }
+.hwgG .gbtn--glass{ background:rgba(255,255,255,.12); color:#fff;
+  backdrop-filter:blur(18px); border-radius:16px; }
+.hwgG .gbtn--glass:hover{ background:rgba(255,255,255,.22); }
+
+/* ── H 히어로(8px 프레임 + 라운드 20 + 좌하단 타이포 + 글래스 미니카드) ── */
+.hwgG .g-hero{ padding:8px 8px 0; }
+.hwgG .g-hero .frame{ position:relative; height:calc(100vh - 99px); min-height:600px;
+  border-radius:20px; overflow:hidden; background:#0b1026; }
+.hwgG .g-hero .frame > img{ width:100%; height:100%; object-fit:cover;
+  animation:hwgGZoom 6s var(--exo) forwards; }
+@keyframes hwgGZoom{ from{ transform:scale(1.06); } to{ transform:scale(1); } }
+.hwgG .g-hero .frame::after{ content:''; position:absolute; inset:0;
+  background:linear-gradient(200deg, rgba(5,5,5,.12), rgba(5,5,5,.58)); }
+.hwgG .g-hero .htxt{ position:absolute; left:40px; bottom:44px; z-index:2; color:#fff; }
+.hwgG .g-hero .cap{ font-size:13px; font-weight:600; letter-spacing:.06em;
+  text-transform:uppercase; margin:0 0 16px; color:rgba(255,255,255,.8); }
+.hwgG .g-hero h1{ font-size:clamp(44px, 5.55vw, 80px); font-weight:800; line-height:.96;
+  letter-spacing:-.05em; margin:0; }
+.hwgG .g-hero .sub{ max-width:640px; font-size:16.5px; line-height:1.65;
+  color:rgba(255,255,255,.85); margin:22px 0 0; }
+.hwgG .g-hero .btns{ display:flex; gap:10px; margin-top:28px; }
+.hwgG .g-hero .mini{ position:absolute; right:40px; bottom:44px; z-index:2; width:280px;
+  border-radius:12px; background:rgba(255,255,255,.1); backdrop-filter:blur(18px);
+  padding:4px; color:#fff; text-decoration:none; transition:background .3s; }
+.hwgG .g-hero .mini:hover{ background:rgba(255,255,255,.18); }
+.hwgG .g-hero .mini img{ width:100%; height:150px; object-fit:cover; border-radius:9px; }
+.hwgG .g-hero .mini .mlb{ font-size:11px; letter-spacing:.06em; text-transform:uppercase;
+  color:rgba(255,255,255,.7); margin:12px 10px 4px; }
+.hwgG .g-hero .mini .mtt{ display:flex; justify-content:space-between; gap:8px;
+  font-size:19px; font-weight:700; margin:0 10px 12px; }
+
+/* ── 카드 3열(제작방식 3국 — M14 아웃라인 호버) ── */
+.hwgG .g-cards3{ display:grid; grid-template-columns:repeat(3, 1fr); gap:var(--gut); }
+.hwgG .gcard{ display:block; color:inherit; text-decoration:none; }
+.hwgG .gcard .im{ position:relative; border-radius:12px; overflow:hidden; background:#eee; }
+.hwgG .gcard .im img{ width:100%; aspect-ratio:4/3; object-fit:cover;
+  transition:outline .2s; }
+.hwgG .gcard:hover .im{ outline:2px solid #0a0a0a; outline-offset:2px; }
+.hwgG .gcard .ceb{ font-size:12px; font-weight:600; letter-spacing:.06em;
+  text-transform:uppercase; color:#0000fa; margin:16px 0 6px; }
+.hwgG .gcard h3{ font-size:19px; font-weight:700; line-height:1.35; margin:0; }
+.hwgG .gcard p{ font-size:15.5px; color:#555; line-height:1.6; margin:8px 0 0; }
+
+/* ── two-columns(좌6 비움/우6 선언문 + DL) ── */
+.hwgG .g-two .txt{ grid-column:2; }
+.hwgG .g-two .txt .big{ font-size:clamp(22px, 2.3vw, 33px); font-weight:700; line-height:1.3;
+  letter-spacing:-.03em; margin:0 0 26px; }
+.hwgG .g-dl{ border-top:1px solid #ccc; }
+.hwgG .g-dl .dlrow{ display:grid; grid-template-columns:180px 1fr; gap:var(--gut);
+  padding:14px 0; border-bottom:1px solid #ccc; }
+.hwgG .g-dl dt{ font-size:12px; font-weight:600; letter-spacing:.06em;
+  text-transform:uppercase; color:#6a6a6a; }
+.hwgG .g-dl dd{ margin:0; font-size:15.5px; line-height:1.6; }
+
+/* ── 갤럭시(지그재그 타이포 + 산개 이미지 2D 패럴랙스) ── */
+.hwgG .g-galaxy{ padding:170px var(--pad) 60px; overflow:clip; }
+.hwgG .g-galaxy .gstage{ position:relative; min-height:600px; display:flex;
+  flex-direction:column; justify-content:center; }
+.hwgG .g-galaxy .gimgs{ position:absolute; inset:-14% 0; pointer-events:none; }
+.hwgG .g-galaxy .gimgs img{ position:absolute; width:var(--w, 104px); aspect-ratio:1;
+  object-fit:cover; border-radius:0; will-change:transform; }
+.hwgG .g-galaxy .gtxt{ position:relative; z-index:2; font-size:clamp(40px, 6.2vw, 96px);
+  font-weight:800; line-height:1.06; letter-spacing:-.05em; }
+.hwgG .g-galaxy .gtxt .w{ display:block; }
+.hwgG .g-galaxy .gcta{ position:relative; z-index:2; margin-top:44px; }
+/* 국가 5행 리스트(푸터 메뉴 문법 — 헤어라인·형제 딤·화살표 클립 인) */
+.hwgG .g-rows{ margin-top:70px; }
+.hwgG .g-rows a{ position:relative; display:flex; align-items:center; gap:18px;
+  padding:18px 4px; font-size:clamp(20px, 2vw, 28px); font-weight:700; letter-spacing:-.02em;
+  color:#0a0a0a; text-decoration:none; transition:opacity .2s; }
+.hwgG .g-rows a .no{ font-size:12px; font-weight:600; color:#6a6a6a; width:28px; }
+.hwgG .g-rows a small{ font-size:14px; font-weight:500; color:#6a6a6a; margin-left:auto; }
+.hwgG .g-rows a .ra{ width:20px; height:20px; color:#0000fa;
+  clip-path:inset(0 0 0 100%); transform:translateX(-60%); transition:clip-path .4s var(--pw2),
+  transform .4s var(--pw2); }
+.hwgG .g-rows a:hover .ra{ clip-path:inset(0); transform:none; }
+.hwgG .g-rows:has(a:hover) a{ opacity:.45; }
+.hwgG .g-rows:has(a:hover) a:hover{ opacity:1; }
+
+/* ── 스냅 캐러셀(pcard 5) ── */
+.hwgG .g-carhead{ display:flex; align-items:baseline; justify-content:space-between;
+  gap:20px; margin-bottom:34px; }
+.hwgG .g-carnav{ display:flex; gap:18px; font-size:15px; font-weight:600; }
+.hwgG .g-carnav button{ font:inherit; border:0; background:none; cursor:pointer;
+  color:#0a0a0a; padding:4px 2px; transition:opacity .2s; }
+.hwgG .g-carnav button:hover{ opacity:.55; }
+.hwgG .g-car{ display:flex; gap:var(--gut); overflow-x:auto; scroll-snap-type:x mandatory;
+  scroll-padding-left:var(--pad); padding:4px var(--pad) 10px; cursor:grab;
+  scrollbar-width:none; }
+.hwgG .g-car::-webkit-scrollbar{ display:none; }
+.hwgG .g-car > *{ flex:0 0 435px; scroll-snap-align:start; }
+.hwgG .g-car .gcard .im img{ aspect-ratio:4/3; }
+
+/* ── 다크 대형 카드(diag — 좌 사진 / 우 타이틀 + 글래스 카드) ── */
+.hwgG .g-dark{ margin-inline:var(--pad); border-radius:20px; background:#080c1f;
+  color:#fff; padding:4px; display:grid; grid-template-columns:1fr 1fr; gap:var(--gut); }
+.hwgG .g-dark .dphoto{ border-radius:16px; overflow:hidden; }
+.hwgG .g-dark .dphoto img{ width:100%; height:100%; min-height:520px; object-fit:cover; }
+.hwgG .g-dark .dbody{ display:flex; flex-direction:column; padding:44px 44px 40px 24px; }
+.hwgG .g-dark h2{ font-size:clamp(30px, 3.9vw, 56px); font-weight:800; line-height:1.02;
+  letter-spacing:-.04em; margin:0 0 12px; }
+.hwgG .g-dark .dlead{ font-size:15px; color:rgba(255,255,255,.72); line-height:1.65;
+  max-width:420px; margin:10px 0 auto; }
+.hwgG .g-glasses{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:34px 0 0; }
+.hwgG .g-glass{ border-radius:16px; background:rgba(255,255,255,.1);
+  backdrop-filter:blur(18px); padding:18px; min-height:150px; display:flex;
+  flex-direction:column; }
+.hwgG .g-glass .glb{ font-size:11px; letter-spacing:.06em; text-transform:uppercase;
+  color:rgba(255,255,255,.65); margin:0 0 auto; }
+.hwgG .g-glass h3{ font-size:19px; font-weight:700; line-height:1.35; margin:14px 0 6px; }
+.hwgG .g-glass p{ font-size:13.5px; color:rgba(255,255,255,.72); line-height:1.55; margin:0; }
+.hwgG .g-dark .dbtn{ margin-top:16px; }
+
+/* ── 대비 2패널(화이트 vs 블랙) ── */
+.hwgG .g-vs{ display:grid; grid-template-columns:1fr 1fr; gap:var(--gut); }
+.hwgG .g-vs .p{ border-radius:20px; padding:40px; border:1px solid #ccc; }
+.hwgG .g-vs .p.on{ background:#080c1f; color:#fff; border-color:#0a0a0a; }
+.hwgG .g-vs h3{ font-size:22px; font-weight:800; margin:0 0 14px; }
+.hwgG .g-vs p{ font-size:16px; line-height:1.7; color:#555; margin:0; }
+.hwgG .g-vs .p.on p{ color:rgba(255,255,255,.78); }
+.hwgG .g-vs .p.on h3 i{ font-style:normal; color:#0000fa; }
+
+/* ── two-columns ②(panel 2 + deflist) ── */
+.hwgG .g-two2{ display:grid; grid-template-columns:1fr 1fr; gap:var(--gut); }
+.hwgG .g-two2 .col h3{ font-size:clamp(20px, 2.3vw, 28px); font-weight:700;
+  letter-spacing:-.03em; margin:0 0 18px; }
+
+/* ── push(풀블리드 CTA — 0.84x 패럴랙스) ── */
+.hwgG .g-push{ position:relative; margin-top:150px; min-height:720px; overflow:clip;
+  display:grid; place-items:center; text-align:center; color:#fff; padding:120px var(--pad); }
+.hwgG .g-push .pbg{ position:absolute; inset:-18% 0; z-index:0; }
+.hwgG .g-push .pbg img{ width:100%; height:100%; object-fit:cover; will-change:transform; }
+.hwgG .g-push .pbg::after{ content:''; position:absolute; inset:0; background:rgba(5,5,5,.55); }
+.hwgG .g-push .pin{ position:relative; z-index:1; }
+.hwgG .g-push h2{ font-size:clamp(36px, 5vw, 76px); font-weight:800; line-height:1.02;
+  letter-spacing:-.045em; margin:0; }
+.hwgG .g-push .plead{ font-size:15.5px; color:rgba(255,255,255,.85); max-width:560px;
+  margin:26px auto 0; }
+.hwgG .g-push .btns{ display:flex; gap:10px; justify-content:center; margin-top:34px; }
+.hwgG .g-push .gbtn{ background:#fff; color:#0a0a0a; }
+.hwgG .g-push .gbtn:hover{ background:#e6e6e6; }
+.hwgG .g-push .gbtn--red{ background:#0000fa; color:#fff; }
+.hwgG .g-push .gbtn--red:hover{ background:#0000c4; }
+
+/* ============================================================
+   국가 페이지 5장(global-vn/cn/th/jp/en) — ref_spec_058
+   «국가 페이지 5장 공통 슬롯 매핑». 허브 규칙은 무수정, 추가만.
+   ============================================================ */
+/* H 축약: 70vh 프레임(908 풀 히어로의 축약안) */
+.hwgG .g-hero--c .frame{ height:70vh; min-height:540px; }
+/* 시장차이: 주가 스냅샷 골격 — 상하 헤어라인 + 2분할 헤더 + DL 4열(텍스트만) */
+.hwgG .g-snap .srow2{ display:grid; grid-template-columns:1fr 1fr; gap:var(--gut);
+  align-items:end; padding:30px 0 40px; }
+.hwgG .g-snap .srow2 .lead{ margin:0 0 4px; }
+.hwgG .g-sdl{ display:grid; grid-template-columns:repeat(4, 1fr); gap:var(--gut);
+  margin:0; padding:0 0 48px; }
+.hwgG .g-sdl .sit dt{ font-size:12px; font-weight:600; letter-spacing:.06em;
+  text-transform:uppercase; color:#6a6a6a; margin:0 0 10px; }
+.hwgG .g-sdl .sit dd{ margin:0; font-size:15.5px; line-height:1.6; color:#333; }
+/* 직접연결: 아이콘+텍스트 카드 변주(M14 아웃라인 호버) */
+.hwgG .gcard--ic{ border:1px solid #ccc; border-radius:12px; padding:30px 28px 34px;
+  cursor:default; }
+.hwgG .gcard--ic:hover{ outline:2px solid #0a0a0a; outline-offset:2px; }
+.hwgG .gcard--ic .ic img{ width:54px; height:54px; }
+.hwgG .gcard--ic .ceb{ margin-top:24px; }
+/* 이럴 때: 헤어라인 행 리스트(M4 그리기 + M5 업, 원문 2열 3+2) */
+.hwgG .g-when{ display:grid; grid-template-columns:1fr 1fr; gap:0 var(--gut);
+  align-items:start; }
+.hwgG .g-when .wit p{ margin:0; padding:16px 4px 24px; font-size:18px; font-weight:600;
+  letter-spacing:-.01em; line-height:1.5; }
+/* Decide Together: 볼드 5행(좌 번호 / 볼드 타이틀 / 우 설명 — 형제 딤 M15) */
+.hwgG .g-strows .sline{ display:flex; align-items:baseline; gap:18px; padding:20px 4px;
+  transition:opacity .2s; }
+.hwgG .g-strows .sline .no{ font-size:12px; font-weight:600; color:#6a6a6a; width:28px;
+  flex:none; }
+.hwgG .g-strows .sline b{ font-size:clamp(20px, 2vw, 28px); font-weight:700;
+  letter-spacing:-.02em; }
+.hwgG .g-strows .sline small{ font-size:15px; color:#6a6a6a; line-height:1.6;
+  margin-left:auto; max-width:520px; }
+.hwgG .g-strows:has(.sline:hover) .sline{ opacity:.45; }
+.hwgG .g-strows:has(.sline:hover) .sline:hover{ opacity:1; }
+/* 진단 글래스 카드 칩(원문 chips 전량 — 화이트 .82 대비) */
+.hwgG .g-glass .chps{ display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.hwgG .g-glass .chps span{ font-size:11.5px; padding:4px 10px; border-radius:8px;
+  background:rgba(255,255,255,.12); color:rgba(255,255,255,.82); }
+/* 다른 국가: 필 버튼 행(M9 화살표 스왑) */
+.hwgG .g-cbtns{ display:flex; flex-wrap:wrap; gap:10px; margin-top:40px; }
+/* push 축약(~700px) */
+.hwgG .g-push--sm{ min-height:700px; padding-block:150px; }
+
+@media (prefers-reduced-motion: reduce){
+  .hwgG .rvl .rvl-in, .hwgG [data-ups], .hwgG [data-up]{ transform:none !important;
+    opacity:1 !important; transition:none !important; }
+  .hwgG .hairline{ transform:none !important; }
+  .hwgG .g-hero .frame > img{ animation:none; }
+}
+@media (max-width:1024px){
+  .hwgG{ --pad:20px; }
+  .hwgG .secG{ padding-block:90px 0; }
+  .hwgG .cols, .hwgG .g-two2, .hwgG .g-vs, .hwgG .g-dark{ grid-template-columns:1fr; }
+  .hwgG .g-two .txt{ grid-column:1; }
+  .hwgG .g-cards3{ grid-template-columns:1fr; }
+  .hwgG .g-hero .frame{ height:72vh; }
+  .hwgG .g-hero .htxt{ left:20px; right:20px; bottom:24px; }
+  .hwgG .g-hero .mini{ display:none; }
+  .hwgG .g-galaxy{ min-height:0; padding-block:110px; }
+  .hwgG .g-galaxy .gimgs img{ --w:56px; }
+  .hwgG .g-car > *{ flex-basis:78vw; }
+  .hwgG .g-dark .dphoto img{ min-height:280px; }
+  .hwgG .g-dark .dbody{ padding:24px 20px; }
+  .hwgG .g-glasses{ grid-template-columns:1fr; }
+  .hwgG .g-dl .dlrow{ grid-template-columns:1fr; gap:4px; }
+  .hwgG .g-push{ min-height:520px; }
+  /* 국가 페이지 */
+  .hwgG .g-hero--c .frame{ height:62vh; min-height:440px; }
+  .hwgG .g-snap .srow2, .hwgG .g-when{ grid-template-columns:1fr; }
+  .hwgG .g-sdl{ grid-template-columns:1fr; }
+  .hwgG .g-strows .sline{ flex-wrap:wrap; }
+  .hwgG .g-strows .sline small{ margin-left:46px; flex-basis:100%; max-width:none; }
+  .hwgG .g-push--sm{ padding-block:100px; }
+}

@@ -1,0 +1,253 @@
+/* ============================================================
+   서브 시안 D — A·B·C 조합판(2026-09-03 세영: 「3가지 안을 섞어보자. 히어로는 B」)
+   조합표:
+     S0 히어로      B(Dorco 실측: 80px/500/ls-3.84 좌정렬 + 우측 레드보더 캡션)
+     S0b 상태바     A(Soroweb: © · SCROLL DOWN 점멸 · 실시간 시계 SEOUL)
+     S0c 틱커       C(확립 마퀴 × 실적 원문)
+     S1 블랙 스토리 B(Dorco: 레드 eyebrow + 레드라인 리스트 + MONGWEB 워드마크 패럴럭스)
+     S2 Centers     C(잇다웹 갤러리 + 4.2s 오토 전환)
+     S3 범위 궤도   C(Primora — 상시 공전)
+     S4 타임라인    C(파나시아 확립 — 선 차오름·번호 팝·도달점 맥동)
+     S5 가격 밴드   C(182gram — 다크 풀블리드 + 250/600 대형)
+     S6 CTA         C(아웃라인 마퀴) + B(레드 버튼) + 브이웹 상담 바
+   흑백 교차 리듬(B) 유지: 흰 히어로 → 검 스토리 → 흰 갤러리·궤도 → 회 타임라인 →
+   검 가격 → 흰 CTA. 컬러 화이트·블랙·레드 고정. 스코프 .hwd
+   ============================================================ */
+.hwd{ background:#fff; color:#111; text-align:left; }
+.hwd *{ box-sizing:border-box; }
+.hwd img{ display:block; max-width:100%; }
+.hwd .wrap{ max-width:1400px; margin-inline:auto; padding-inline:40px; }
+.hwd .secD{ padding:150px 0; }
+.hwd .dark{ background:#080c1f; color:#fff; }
+.hwd .on-gray{ background:#f7f8fa; }
+.hwd .eb{ font-size:18px; font-weight:600; color:#0000fa; margin:0 0 22px; }
+.hwd .t44{ font-size:44px; font-weight:800; line-height:1.3; letter-spacing:-.02em; margin:0; }
+.hwd .h34{ font-size:clamp(24px, 2.4vw, 34px); font-weight:700; line-height:1.45;
+  letter-spacing:-.01em; margin:0; }
+.hwd .lead{ font-size:18px; color:#606060; line-height:1.6; margin:18px 0 0; }
+.hwd .dark .lead{ color:rgba(255,255,255,.66); }
+.hwd .center{ text-align:center; }
+.hwd .center .lead{ margin-inline:auto; max-width:760px; }
+.hwd .btnD{ display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:18px 36px; font-size:15px; font-weight:600; line-height:1.5;
+  border:1px solid #d9d9d9; border-radius:999px; color:#111; background:none; cursor:pointer;
+  text-decoration:none; transition:background .3s, color .3s, border-color .3s, transform .22s cubic-bezier(.22,1,.36,1); }
+.hwd .btnD:hover{ background:#0000fa; color:#fff; border-color:#0000fa; transform:translateY(-2px); }
+.hwd .btnD--red{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hwd .btnD--red:hover{ background:#0000c4; border-color:#0000c4; }
+.hwd .dark .btnD{ border-color:rgba(255,255,255,.4); color:#fff; }
+.hwd .dark .btnD:hover{ background:#0000fa; border-color:#0000fa; }
+
+/* ── S0 히어로(B — Dorco 실측) ── */
+.hwd .heroD{ padding:160px 0 90px; }
+.hwd .heroD .grid{ display:grid; grid-template-columns:1fr 300px; gap:60px; align-items:end; }
+.hwd .heroD h1{ font-size:clamp(40px, 5.55vw, 80px); font-weight:500; letter-spacing:-.048em;
+  line-height:1.12; margin:0; }
+.hwd .heroD .en{ font-size:16px; color:#666; margin:24px 0 0; }
+.hwd .heroD .cap{ font-size:15px; color:#606060; line-height:1.7; margin:0;
+  padding-left:18px; border-left:2px solid #0000fa; }
+
+/* ── S0b 상태바(A — Soroweb) ── */
+.hwd .statusD{ display:flex; justify-content:space-between; align-items:center;
+  padding:14px 40px; font-size:12.5px; color:#5c5a55; border-top:1px solid rgba(10,10,10,.14); }
+.hwd .statusD b{ font-weight:600; color:#111; }
+.hwd .blink{ animation:hwdBlink 2.2s ease-in-out infinite; }
+@keyframes hwdBlink{ 0%,100%{ opacity:1; } 50%{ opacity:.35; } }
+
+/* ── S0c 틱커(C) ── */
+.hwd .ticker{ border-bottom:1px solid rgba(23,21,15,.12); overflow:hidden; }
+.hwd .ticker .tk{ display:flex; width:max-content; animation:hwdMq 92s linear infinite; }
+.hwd .ticker .tk:hover{ animation-play-state:paused; }
+.hwd .ticker span{ display:inline-flex; align-items:center; gap:26px; white-space:nowrap;
+  padding:18px 26px 18px 0; font-size:16px; font-weight:600; }
+.hwd .ticker b{ font-weight:800; color:#0000fa; font-size:19px; }
+.hwd .ticker i{ font-style:normal; width:6px; height:6px; border-radius:50%; background:#0000fa; }
+@keyframes hwdMq{ to{ transform:translateX(-50%); } }
+
+/* ── S1 블랙 스토리(B — 레드라인 리스트 + 워드마크) ── */
+.hwd .storyD{ position:relative; overflow:hidden; padding:170px 0 0; }
+.hwd .redlinks{ display:grid; grid-template-columns:1fr 1fr; gap:0 46px; margin-top:70px; }
+.hwd .rlink{ display:flex; align-items:center; justify-content:space-between; gap:16px;
+  border-top:2px solid #0000fa; padding:18px 2px 34px; color:#fff; text-decoration:none;
+  font-size:19px; font-weight:600; transition:padding-left .25s ease; }
+.hwd .rlink small{ font-size:13px; font-weight:500; color:rgba(255,255,255,.55);
+  display:block; margin-top:6px; line-height:1.6; }
+.hwd .rlink .arr{ color:#0000fa; flex:none; transition:transform .3s ease; }
+.hwd .rlink .arr svg{ width:22px; height:22px; }
+.hwd a.rlink:hover{ padding-left:10px; }
+.hwd a.rlink:hover .arr{ transform:translate(4px,-4px); }
+.hwd .wordmark{ display:block; font-size:min(21vw, 350px); font-weight:800;
+  /* ⭐2026-09-07 QA: 24vw 에서 «MONGWEB.» 글리프가 1581px 로 1440 를 92px 넘겨
+     마지막 B·마침표가 잘렸다(«HAOWEE» 로 읽힘). 글리프 폭 = fs×4.574 이므로
+     21vw 로 낮추고 clamp 최솟값(160px)을 걱어내 모바일에서도 브랜드명이 온전하게 들어온다 */
+  letter-spacing:-.03em; line-height:.78; color:#fff; white-space:nowrap;
+  margin:110px 0 -8px -6px; user-select:none; }
+.hwd .wordmark i{ font-style:normal; color:#0000fa; }
+
+/* ── S2 Centers 갤러리(C — 잇다웹 + 오토) ── */
+.hwd .gal{ margin-top:64px; }
+.hwd .gal-grid{ display:grid; grid-template-columns:580px 1fr; gap:48px; align-items:center;
+  max-width:1160px; margin-inline:auto; }
+.hwd .gal-img{ border-radius:17.5px; overflow:hidden; background:#eef1f6;
+  box-shadow:0 18px 50px rgba(10,15,30,.14); }
+.hwd .gal-img img{ width:100%; aspect-ratio:580/380; object-fit:cover; object-position:top; }
+.hwd .gal-en{ font-size:14px; font-weight:700; letter-spacing:.08em; color:#0000fa;
+  text-transform:uppercase; margin:0 0 10px; }
+.hwd .gal-title{ font-size:28px; font-weight:800; margin:0; }
+.hwd .gal-meta{ font-size:17px; font-weight:600; margin:14px 0 0; }
+.hwd .gal-meta i{ font-style:normal; color:#0000fa; }
+.hwd .gal-link{ margin-top:26px; }
+.hwd .gal-nav{ display:flex; align-items:center; justify-content:center; gap:16px;
+  margin-top:34px; font-size:15px; color:#6e6a60; }
+.hwd .gal-nav button{ width:40px; height:40px; border:1px solid rgba(23,21,15,.16);
+  border-radius:50%; background:#fff; cursor:pointer; display:grid; place-items:center;
+  color:#111; transition:background .3s, color .3s, border-color .3s; }
+.hwd .gal-nav button:hover{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hwd .gal-nav svg{ width:16px; height:16px; }
+.hwd .gal-thumbs{ display:flex; gap:9px; justify-content:center; margin-top:40px; flex-wrap:wrap; }
+.hwd .gal-thumbs button{ width:170px; padding:0; border:0; background:none; cursor:pointer; }
+.hwd .gal-thumbs .th{ display:block; width:170px; height:106px; border-radius:10px;
+  overflow:hidden; border:2px solid transparent; opacity:.55;
+  transition:opacity .3s, border-color .3s; }
+/* ⭐2026-09-04 세영 지적의 진범: span.th 가 inline 이라 width/height/overflow 전부
+   무효 — 세로형 컷이 원본비로 폭주해 이웃 라벨과 겹치고, on 보더가 어긋나
+   빨간 세로선 잔해로 남았다. display:block 필수. */
+.hwd .gal-thumbs .th img{ width:100%; height:100%; object-fit:cover; object-position:top; }
+.hwd .gal-thumbs .tl{ display:block; margin-top:8px; font-size:14px; font-weight:600; color:#6e6a60; }
+.hwd .gal-thumbs button.on .th{ opacity:1; border-color:#0000fa; }
+.hwd .gal-thumbs button.on .tl{ color:#0000fa; }
+.hwd .gal-thumbs button:hover .th{ opacity:1; }
+
+/* ── S3 궤도(C — Primora) ── */
+.hwd .orbitwrap{ display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;
+  margin-top:70px; }
+.hwd .orbit{ position:relative; width:min(460px, 90%); aspect-ratio:1; margin-inline:auto; }
+.hwd .orbit .ring{ position:absolute; inset:0; border:1px dashed rgba(23,21,15,.22); border-radius:50%; }
+.hwd .orbit .ring--2{ inset:18%; }
+.hwd .orbit .ring--3{ inset:36%; }
+.hwd .orbit .core{ position:absolute; inset:41.5%; display:grid; place-items:center;
+  background:#0b1026; color:#fff; border-radius:50%; font-size:12px; font-weight:800; letter-spacing:.04em; }
+.hwd .orbit .spin1, .hwd .orbit .spin2, .hwd .orbit .spin3{ position:absolute; border-radius:50%; }
+.hwd .orbit .spin1{ inset:0; animation:hwdSpin 26s linear infinite; }
+.hwd .orbit .spin2{ inset:18%; animation:hwdSpin 19s linear infinite; animation-delay:-7s; }
+.hwd .orbit .spin3{ inset:36%; animation:hwdSpin 13s linear infinite; animation-delay:-9s; }
+.hwd .orbit .dot{ position:absolute; top:-6px; left:50%; margin-left:-6px; width:12px; height:12px;
+  border-radius:50%; background:#0000fa; box-shadow:0 0 0 4px rgba(0,0,250,.15); }
+.hwd .orbit .lb{ position:absolute; top:-40px; left:50%;
+  background:#fff; border:1px solid rgba(23,21,15,.16); border-radius:999px; font-size:12px;
+  font-weight:700; padding:4px 12px; white-space:nowrap; transform:translateX(-50%); }
+.hwd .orbit .spin1 .lb{ animation:hwdSpinR 26s linear infinite; }
+.hwd .orbit .spin2 .lb{ animation:hwdSpinR 19s linear infinite; animation-delay:-7s; }
+.hwd .orbit .spin3 .lb{ animation:hwdSpinR 13s linear infinite; animation-delay:-9s; }
+@keyframes hwdSpin{ to{ transform:rotate(360deg); } }
+@keyframes hwdSpinR{ from{ transform:translateX(-50%) rotate(0deg); }
+  to{ transform:translateX(-50%) rotate(-360deg); } }
+.hwd .orbit-list h3{ font-size:20px; font-weight:800; margin:0 0 8px; padding-bottom:16px;
+  border-bottom:2px solid #111; }
+.hwd .orbit-list h3.sub{ border-bottom-color:#d9d9d9; margin-top:44px; }
+.hwd .oitem{ padding:20px 0; border-bottom:1px solid #ececec; }
+.hwd .oitem h4{ font-size:18px; font-weight:700; margin:0 0 5px; }
+.hwd .oitem p{ font-size:15.5px; color:#606060; line-height:1.55; margin:0; }
+
+/* ── S4 타임라인(C — 파나시아 확립) ── */
+.hwd .timeline{ position:relative; display:grid; grid-template-columns:repeat(3,1fr);
+  gap:30px; padding-top:28px; margin-top:70px; }
+.hwd .timeline__line{ position:absolute; top:0; left:24px; right:0; height:2px; background:#d9d9d9; }
+.hwd .timeline__line i{ position:relative; display:block; height:100%; width:0;
+  background:#0b1026; transition:width .52s cubic-bezier(.16,1,.3,1); }
+.hwd .tstep{ position:relative; display:flex; flex-direction:column;
+  opacity:.28; transform:translateY(16px);
+  transition:opacity .5s cubic-bezier(.16,1,.3,1), transform .5s cubic-bezier(.16,1,.3,1); }
+.hwd .tstep::before{ content:''; position:absolute; top:-32px; left:25px; width:10px; height:10px;
+  border-radius:50%; background:#fff; border:2px solid #d9d9d9;
+  transition:background .3s, border-color .3s; }
+.hwd .tstep.is-on{ opacity:1; transform:none; }
+.hwd .tstep.is-on::before{ background:#0b1026; border-color:#111; }
+.hwd .tstep.is-tip::before{ background:#0000fa; border-color:#0000fa;
+  animation:hwdTip 1.6s ease-out infinite; }
+@keyframes hwdTip{ 0%,100%{ box-shadow:0 0 0 5px rgba(0,0,250,.18); }
+  50%{ box-shadow:0 0 0 11px rgba(0,0,250,.06); } }
+.hwd .tstep__no{ display:inline-flex; align-items:center; justify-content:center;
+  align-self:flex-start; min-width:60px; width:auto; height:60px; padding:0 12px;
+  border-radius:999px; white-space:nowrap; margin-bottom:16px;
+  font-size:16px; font-weight:700; color:#606060; border:2px solid #d9d9d9;
+  transition:color .34s, border-color .34s, background .34s, transform .34s; }
+.hwd .tstep.is-on .tstep__no{ color:#fff; background:#0000fa; border-color:#0000fa;
+  animation:hwdPop .55s cubic-bezier(.16,1,.3,1); transform:translateY(-2px); }
+@keyframes hwdPop{ 0%{ transform:scale(.6); } 55%{ transform:scale(1.18); } 100%{ transform:scale(1); } }
+.hwd .tstep__t{ font-size:20px; font-weight:700; letter-spacing:-.015em; line-height:1.35; }
+.hwd .tstep__d{ margin-top:12px; font-size:16px; line-height:1.6; color:#606060; flex:1; }
+
+/* ── S5 가격 밴드(C — 182gram) ── */
+.hwd .priceband{ background:#080c1f; color:#fff; padding:130px 0; }
+.hwd .priceband .lead{ color:rgba(255,255,255,.7); }
+.hwd .bigprice{ display:flex; gap:60px; justify-content:center; flex-wrap:wrap; margin-top:64px; }
+.hwd .bp b{ display:block; font-size:clamp(40px, 4vw, 58px); font-weight:800; letter-spacing:-.02em; }
+.hwd .bp b i{ font-style:normal; color:#0000fa; }
+.hwd .bp span{ display:block; margin-top:10px; font-size:15px; color:rgba(255,255,255,.66); }
+.hwd .planrow{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:70px; }
+.hwd .planD{ border:1px solid rgba(255,255,255,.16); border-radius:12px; padding:34px 30px;
+  transition:border-color .3s, transform .3s; }
+.hwd .planD:hover{ border-color:#0000fa; transform:translateY(-6px); }
+.hwd .planD .pn{ font-size:15px; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  color:#c5c9ff; margin:0 0 14px; }
+.hwd .planD p{ font-size:15.5px; color:rgba(255,255,255,.72); line-height:1.7; margin:0; }
+.hwd .priceband .note{ text-align:center; margin-top:44px; font-size:14px; color:rgba(255,255,255,.55); }
+
+/* ── S6 CTA(C 마퀴 + B 레드 버튼) + 하단 상태바(A) ── */
+.hwd .ctaD{ padding:130px 0 0; overflow:hidden; text-align:center; }
+.hwd .mqD{ display:flex; width:max-content; animation:hwdMq 140s linear infinite; margin-bottom:80px; }
+.hwd .mqD:hover{ animation-play-state:paused; }
+.hwd .mqD span{ font-size:120px; font-weight:800; letter-spacing:-.03em; line-height:1;
+  white-space:nowrap; padding-right:64px; color:transparent;
+  -webkit-text-stroke:1.5px rgba(23,21,15,.22); }
+.hwd .mqD span i{ font-style:normal; color:#0000fa; -webkit-text-stroke:0; }
+.hwd .ctaD .btns{ display:flex; gap:12px; justify-content:center; margin:44px 0 110px; flex-wrap:wrap; }
+
+/* ── 브이웹 하단 고정 상담 바 ── */
+.hwd-qbar{ position:fixed; left:0; right:0; bottom:0; z-index:900; background:#17150f; color:#fff;
+  box-shadow:0 -8px 30px rgba(0,0,0,.25); }
+.hwd-qbar .qwrap{ max-width:1400px; margin-inline:auto; padding:12px 40px;
+  display:flex; align-items:center; gap:18px; }
+.hwd-qbar .qlabel{ font-size:16px; font-weight:800; white-space:nowrap; }
+.hwd-qbar .qlabel i{ font-style:normal; color:#c5c9ff; font-weight:600; font-size:13px; display:block; }
+.hwd-qbar input{ flex:1; min-width:0; height:42px; border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08); border-radius:8px; color:#fff; padding:0 14px; font-size:14px; font-family:inherit; }
+.hwd-qbar input::placeholder{ color:rgba(255,255,255,.55); }
+.hwd-qbar .qbtn{ flex:none; height:42px; padding:0 26px; border-radius:999px; border:0;
+  background:#0000fa; color:#fff; font-size:15px; font-weight:700; cursor:pointer;
+  display:inline-flex; align-items:center; text-decoration:none; transition:background .3s; }
+.hwd-qbar .qbtn:hover{ background:#0000c4; }
+.hwd .qbar-pad{ height:66px; }
+
+@media (prefers-reduced-motion: reduce){
+  .hwd .blink, .hwd .ticker .tk, .hwd .orbit .spin1, .hwd .orbit .spin2, .hwd .orbit .spin3,
+  .hwd .orbit .lb, .hwd .mqD{ animation:none !important; }
+}
+@media (max-width:1280px){
+  .hwd .gal-grid{ grid-template-columns:1fr 1fr; }
+}
+@media (max-width:1024px){
+  .hwd .wrap{ padding-inline:28px; }
+  .hwd .secD{ padding:90px 0; }
+  .hwd .heroD{ padding:100px 0 60px; }
+  .hwd .heroD .grid{ grid-template-columns:1fr; gap:26px; }
+  .hwd .heroD .cap{ border-left:0; padding-left:0; }
+  .hwd .t44{ font-size:30px; }
+  .hwd .redlinks{ grid-template-columns:1fr; }
+  .hwd .wordmark{ margin-top:70px; }
+  .hwd .gal-grid{ grid-template-columns:1fr; gap:28px; }
+  .hwd .gal-thumbs button{ width:calc((100% - 18px)/3); }
+  .hwd .gal-thumbs .th{ width:100%; height:auto; aspect-ratio:170/106; }
+  .hwd .orbitwrap{ grid-template-columns:1fr; gap:40px; }
+  .hwd .timeline{ grid-template-columns:1fr; gap:40px; padding-top:0; }
+  .hwd .timeline__line{ display:none; }
+  .hwd .tstep::before{ display:none; }
+  .hwd .bigprice{ gap:30px; }
+  .hwd .planrow{ grid-template-columns:1fr; }
+  .hwd .mqD span{ font-size:64px; }
+  .hwd .statusD{ padding:12px 20px; }
+  .hwd-qbar .qlabel i{ display:none; }
+  .hwd-qbar input{ display:none; }
+  .hwd-qbar .qwrap{ justify-content:space-between; }
+}

@@ -1,0 +1,672 @@
+
+.modal_custom {
+
+}
+
+.modal_custom .modal-dialog {
+    width: 560px !important;
+}
+
+.modal_custom .modal-content {
+    border-radius: 15px;
+    max-height: 85vh; 
+    overflow-y: scroll;
+    /* 스크롤바 안보이게 */
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+}
+
+/* 모달 헤더 */
+.modal_custom .modal-content .modal-header {
+    text-align: center;
+    padding: 60px;
+    border-bottom: none;
+}
+
+.modal_custom .modal-content .modal-header h4 {
+    font-size: 17px;
+    color: #5d5d5d;
+    font-weight: 400;
+    line-height: 30px;
+}
+
+.modal_custom .modal-content .modal-header .info_box ul {
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    margin-top: 30px;
+}
+
+.modal_custom .modal-content .modal-header .info_box ul li{
+    font-size: 16px;
+    color: #5d5d5d;
+    font-weight: 400;
+    padding-left: 25px;
+    position: relative;
+}
+.modal_custom .modal-content .modal-header .info_box ul li::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 1px;
+    left: 0;
+    width: 20px;
+    height: 17px;
+}
+
+.modal_custom .modal-content .modal-header .info_box ul li.tel::before {
+    background: url(./img/Q_tel.png) no-repeat center center;
+    left: 5px;
+}
+
+.modal_custom .modal-content .modal-header .info_box ul li.email::before {
+    background: url(./img/Q_email.png) no-repeat center center;
+    
+}
+
+/* 모달 바디 */
+.modal_custom .modal-content .modal-body {
+    padding: 0 40px;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box > label,
+.modal_custom .modal-content .modal-body .inquiry_box .display_box > label {
+    float: none;
+    color: #5d5d5d;
+    margin-bottom: 13px;
+    font-size: 16px;
+    font-weight: 400;
+    width: auto;
+    position: relative;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box > label .nec,
+.modal_custom .modal-content .modal-body .inquiry_box .display_box > label .nec{
+    position: absolute;
+    background: url(./img/nec.png) no-repeat center center;
+    width: 4px;
+    height: 4px;
+    top: 0;
+    right: -6px;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box > .answer {
+    float: none;
+    width: 100%;
+    position: relative;
+}
+.modal_custom .modal-content .modal-body .inquiry_box .answer input {
+    width: 100%;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: normal;
+    border-radius: 10px;
+    border: 1px solid #e1e1e1;
+    background-color: white;
+    padding: 16px 20px;
+}
+
+
+.modal_custom .modal-content .modal-body .inquiry_box input:focus {
+    border: 1px solid var(--main-point-line-color-hover);
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box input::placeholder {
+    color: #999999;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box input:focus::placeholder {
+    color: #5d5d5d;
+}
+
+/* 분류 */
+.modal_custom .modal-content .modal-body .inquiry_box input.wr_3+span {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 0;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box .wr_3_drop {
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 10px 21px;
+    position: absolute;
+    top: 54px;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    z-index: 2;
+    display: none;
+    text-align: center;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box .wr_3_drop li {
+    color: #5d5d5d;
+    font-size: 16px;
+    line-height: 38px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+.modal_custom .modal-content .modal-body .inquiry_box .wr_3_drop li:hover {
+    background-color: #f5f5f5;
+    
+}
+
+/* 불편사항 */
+
+.modal_custom .modal-content .modal-body .type_radioBox {
+    display: grid;
+    grid-template-columns: repeat(3, auto); /* 한 줄에 최대 3개 */
+    gap: 16px 25px; /* 행/열 간격 조정 */
+    justify-content: start; /* 왼쪽 정렬 유지 */
+}
+
+
+.modal_custom .type_radioBox input[type="checkbox"] {
+    display: none;
+}
+
+
+.modal_custom .type_radioBox label {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+    color: #999999;
+    transition: all 0.25s ease;
+}
+
+
+.modal_custom .type_radioBox label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    border: 1px solid #e1e1e1;
+    border-radius: 6px;
+    background-color: #fff;
+
+}
+.modal_custom .type_radioBox > div:hover label::before {
+    border: 1px solid var(--main-point-color-hover);
+    background-color: #e6e8ff;
+}
+
+.modal_custom .type_radioBox input:checked + label {
+    color: #5d5d5d;
+}
+
+.modal_custom .type_radioBox input:checked + label::before {
+    border: 1px solid var(--main-point-color-hover);
+    background: url('./img/radio_check.png') no-repeat 40% center;
+    background-color: var(--main-point-color-hover);
+}
+
+/* 프로젝트 타입 */
+.modal_custom .project_box input[type="checkbox"] {
+    display: none;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box .display_box {
+    display: flex;
+    gap: 12px;
+}
+
+.modal_custom .modal-content .modal-body .inquiry_box .display_box p {
+    font-size: 16px;
+    color: #999999;
+}
+
+.modal_custom .project_box .estimate_radioBox {
+    display: flex;
+    gap: 7px;
+    height: 90px;
+}
+
+.modal_custom .project_box .estimate_radioBox > div {
+  
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal_custom .project_box .estimate_radioBox > div > label {
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    color: #999999;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.modal_custom .project_box .estimate_radioBox > div > input:checked + label {
+    background-color: var(--main-point-color-hover);
+    color: white;
+}
+
+/* 서비스유형 */
+
+.modal_custom .type_radioBox.service input[type="radio"] {
+    display: none;
+}
+
+.modal_custom .type_radioBox.service label::before {
+    border-radius: 50%;
+}
+
+/* 상담 방법 */
+.modal_custom .contact_box input[type="radio"] {
+    display: none;
+}
+
+.modal_custom .contact_box .estimate_radioBox {
+    display: grid;
+    grid-template-columns: repeat(2, auto); /* 한 줄에 최대 3개 */
+    gap: 10px; /* 행/열 간격 조정 */
+}
+.modal_custom .contact_box .estimate_radioBox > div {
+    text-align: center;
+    width: 100%;
+}
+
+.modal_custom .contact_box .estimate_radioBox > div > label {
+    border: 1px solid #e1e1e1;
+    border-radius: 10px;
+    padding: 16px 0;
+    font-size: 15px;
+    color: #999999;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal_custom .contact_box .estimate_radioBox > div > input:checked + label {
+    border: 1px solid var(--main-point-color-hover);
+    color: var(--main-point-color-hover);
+}
+
+/* 접수일 */
+.modal_custom .inquiry_box .date_box.answer {
+    display: flex;
+    cursor: pointer;
+}
+
+.modal_custom .inquiry_box .date_box.answer .btn_date {
+    border-radius: 10px;
+    font-size: 15px;
+    color: #5d5d5d;
+    background-color: #f5f5f5;
+    min-width: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* 캘린더 */
+
+ .custom-datepicker {
+    background: white;
+    border: 1px solid #f1f1f1;
+    padding: 22px 25px;
+    font-family: 'Pretendard', sans-serif;
+    border-radius: 20px;
+    width: 360px;
+    box-shadow: 0px 6px 23px rgba(0, 0, 0, 0.06);
+  }
+
+  .custom-datepicker .ui-datepicker-header {
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-title {
+    order: 1;
+    flex-grow: 1;
+    text-align: left;
+    display: flex;
+    gap: 10px;
+  }
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-title .ui-datepicker-month,
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-title .ui-datepicker-year {
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    width: 90px;
+    height: 36px;
+    color: #5d5d5d;
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-title .ui-datepicker-month {
+    order: 2;
+ 
+  }
+
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-title .ui-datepicker-year {
+    order: 1;
+
+  }
+
+  .custom-datepicker .ui-datepicker-prev,
+  .custom-datepicker .ui-datepicker-next {
+    position: relative;
+    order: 2;
+    width: 13px;
+    height: 13px;
+    background: url(./img/date_arrow.png) no-repeat center center;
+    background-size: contain;
+    cursor: pointer;
+    margin-left: 8px;
+  }
+
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-prev {
+    transform: rotate(180deg);
+  }
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-next {
+  
+  }
+
+
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-prev.ui-state-disabled,
+  .custom-datepicker .ui-datepicker-header .ui-datepicker-next.ui-state-disabled {
+  opacity: 0.3; /* 흐릿하게 */
+  pointer-events: none;
+  filter: grayscale(100%) brightness(1.2); /* 색상도 무채색으로 */
+ }
+
+  .custom-datepicker .ui-datepicker-calendar {
+    margin-top: 20px;
+    width: 100%;
+ }
+
+ .custom-datepicker .ui-datepicker-calendar thead tr {
+ }
+
+ .custom-datepicker .ui-datepicker-calendar thead tr th {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    padding-bottom: 11px; /* 요거 추가 */
+ }
+
+ .custom-datepicker .ui-datepicker-calendar td {
+    text-align: center;
+    font-size: 15px;
+    width: 42px;
+    height: 42px;
+ }
+
+ .custom-datepicker .ui-datepicker-calendar td.ui-state-disabled {
+    color: #999999;
+ }
+  
+
+  .custom-datepicker .ui-datepicker-calendar td .ui-state-highlight {
+    background: var(--main-point-color-hover);
+    width: 100%;
+    height: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  
+  
+
+  .custom-datepicker .ui-datepicker-buttonpane {
+    display: flex;
+    justify-content: space-between;
+    height: 45px;
+    margin-top: 18px;
+  }
+  
+  .custom-datepicker .ui-datepicker-buttonpane button {
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+  }
+  .custom-datepicker .ui-datepicker-buttonpane button.ui-datepicker-current {
+    order: 2;
+    background-color: #e6e8ff;
+    color: var(--main-point-color-hover);
+    width: 200px;
+  }
+  .custom-datepicker .ui-datepicker-buttonpane button.ui-datepicker-close {
+    order: 1;
+    background-color: #f5f5f5;
+    color: #5d5d5d;
+    width: 90px;
+  }
+/* 상세내용 */
+.modal_custom .answer_content textarea {
+    border-radius: 10px !important;
+    border: 1px solid #e1e1e1;
+    font-size: 15px;
+    line-height: 28px;
+    padding: 16px 20px;
+    min-height: 200px;
+    overflow-y: auto;
+    white-space: pre-wrap; 
+    word-wrap: break-word;
+}
+
+.modal_custom .answer_content textarea::placeholder {
+    color: #999999;
+}
+
+/* 첨부파일 */
+.modal_custom .answer.file {
+    display: flex;
+    flex-direction: column;
+}
+.modal_custom .answer.file .file_input {
+    width: 100%; 
+}
+.modal_custom .answer.file .file_input table {
+    width: 100%; 
+}
+.modal_custom .answer.file .file_input .file_content {
+    display: flex;
+}
+
+.modal_custom .answer.file .file_input .left_file {
+    order: 2;
+    width: 130px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #5d5d5d;
+    margin-left: 10px;
+
+}
+.modal_custom .answer.file .file_input .left_file input {
+    display: none;
+}
+.modal_custom .answer.file .file_input .right_file {
+    order: 1;
+}
+
+.modal_custom .answer.file .file_control {
+    display: flex;
+    width: 100%;
+    margin-left: 0;
+    justify-content: space-between;
+}
+.modal_custom .answer.file .file_control .files_p {
+    font-size: 15px;
+    color: #999999;
+}
+
+.modal_custom .answer.file .file_control .form-control-static {
+    display: flex;
+    gap:5px;
+}
+
+/*  개인정보처리방침 */
+
+.modal_custom .modal-content .check-box {
+    border-bottom: none;
+    padding: 0;
+}
+
+.modal_custom .modal-content .check-box .privacy_box {
+    border: 1px solid #e1e1e1;
+    border-radius: 10px;
+    padding: 15px 15px 0 15px;
+    margin-bottom: 10px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.modal_custom .modal-content .privacy_box .privacy {
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.modal_custom .modal-content .check-input + label:after {
+    width: 18px;
+    height: 18px;
+    background: url(./img/search_ch_off_1.png) no-repeat 0 0;
+}
+
+.modal_custom .modal-content .check-input:checked + label:after {
+    background: url(./img/search_check_on_1.png) no-repeat 0 0;
+}
+
+/* 자동등록방지 */
+.modal_custom .modal-content .well_box .well {
+    background-color: white;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.modal_custom .modal-content .well_box .well #captcha .captcha_imgbox {
+    width: 220px;
+    height: 55px;
+    border:  1px solid #e1e1e1;
+    border-radius: 10px;
+}
+
+.modal_custom .modal-content .well_box .well #captcha #captcha_key {
+    width: 220px;
+    height: 55px;
+    border:  1px solid #e1e1e1;
+    border-radius: 10px;
+}
+.modal_custom .modal-content .well_box .well #captcha_info {
+    text-align: left;
+}
+
+/* 모달 푸터 */
+.modal_custom .modal-footer {
+    border-top: none;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    padding: none;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+.modal_custom .modal-footer button {
+    width: 130px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.modal_custom .modal-footer .btn_close {
+    background-color: #e8e8e8;
+    color: #5d5d5d;
+}
+
+.modal_custom .modal-footer .btn_submit {
+    background-color: var(--main-point-color-hover);
+    color: white;
+}
+
+@media (max-width: 991px) { 
+    .modal_custom .modal-dialog {
+        width: 90%;
+        top: 40%;
+        left: 50%;
+    }
+
+    .modal_custom .modal-content {
+        border-radius: 27px;
+    
+    }
+
+    .modal_custom .modal-content .modal-header {
+        padding: 40px;
+    }
+
+    .modal_custom .modal-content .modal-header h4 {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 24px;
+    }
+    
+    .modal_custom .modal-content .modal-header .info_box ul {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap:11px;
+        margin-top: 15px;
+    }
+
+    .modal_custom .modal-content .modal-header .info_box ul li {
+        font-size: 12.5px;
+    }
+
+
+    .modal_custom .modal-content .modal-body .inquiry_box > label,
+    .modal_custom .modal-content .modal-body .inquiry_box .display_box > label {
+        margin-bottom: 13px;
+        font-size: 14px;
+        font-weight: 500;
+    }
+}
+

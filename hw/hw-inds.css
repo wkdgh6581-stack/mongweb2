@@ -1,0 +1,82 @@
+/* ============================================================
+   홈 «흐르는 문구(flowtxt)» + «업종별 6종(wrows)» — 파나시아 이식
+   2026-09-07 «잔여 섹션» 3차. 원문에서 두 블록은 차별화 아코디언 바로 아래에
+   붙어 있다(레퍼런스와 같은 자리). 골격 홈에는 통째로 없었다.
+
+   원문 그대로 옮긴 값
+   · flowtxt: padding 44 0 / 글자 clamp(56,8.2vw,128) 800 / 색 rgba(0,0,250,.18)
+     — 워터마크처럼 가라앉힌 브랜드색(세영 «더 크게, 색은 튀니까 연하게»),
+       흰 바탕 위 4.19:1 은 44px 이상 큰 글자 기준(3:1)을 넘는다
+   · wrows: 행 테두리 1px #606055 / 안쪽 padding 60 40 · gap 16 / 제목 50px 600 가운데 /
+     라벨 .7em 100 / 번호 14 / 띠 #10100e·글자 #fff / 원형 사진 96 / 흐름 15s linear
+   ⭐이식 조정: `.wrow__base` 는 파나시아 컨테이너가 좌우 비대칭이라 139px/169px 로
+     맞춰 두었지만, 몽웹 홈 컨테이너는 대칭(1230 중앙)이므로 원본 규칙
+     (max-width + margin-inline:auto)으로 되돌리고 폭만 1230 으로 둔다.
+   ============================================================ */
+
+/* ── 흐르는 문구 ── */
+.hw-flowtxt{ overflow:hidden; padding:44px 0; background:#fff; }
+.hw-flowtxt .flowtxt__track{ display:flex; white-space:nowrap; will-change:transform; }
+.hw-flowtxt .flowtxt__part{ display:inline-block; flex:none; padding-right:72px;
+  font-size:clamp(56px, 8.2vw, 128px); font-weight:800; line-height:1.15;
+  letter-spacing:-.02em; color:rgba(0,0,250,.18); }
+@media screen and (max-width:1024px){ .hw-flowtxt{ padding:30px 0; } }
+
+/* ── 업종별 6종 ── */
+.hw-inds{ padding:150px 0 0; background:#fff; color:#111; }
+.hw-inds .hw-inds-wc{ width:100%; max-width:1230px; margin:0 auto; padding:0 15px; }
+.hw-inds .hw-biz__head{ text-align:center; }
+.hw-inds .hw-biz__head .bluetext{ font-size:19px; font-weight:700; color:#0000fa; margin:0; }
+.hw-inds .hw-biz__head .txt2{ margin-top:3px; font-size:50px; font-weight:800; line-height:1.3;
+  letter-spacing:-.02em; color:#111; }
+.hw-inds .hw-biz__head .txt3{ margin-top:22px; font-size:18px; line-height:1.45; color:#606060; }
+
+.hw-inds .wrows{ margin-top:72px; border-top:1px solid var(--wline);
+  --wline:#606055;        /* myz 실측 --border */
+  /* ⛔ 2026-08-24 세영: 「마우스 갖다대면 노란색이 아니라 검은색으로」. 원래 레퍼런스(myz)는
+     크림 #ffffe3 바탕 + 먹색 글자였다. ⚠ 둘을 함께 뒤집어야 한다 — 바탕만 바꾸면
+     검은 띠에 먹색 글자가 되어 통째로 사라진다. */
+  --wmq-bg:#0b1026; --wmq-fg:#ffffff; }
+.hw-inds .wrow{ position:relative; display:block; overflow:hidden;
+  border-bottom:1px solid var(--wline); color:inherit; text-decoration:none; }
+.hw-inds .wrow__base{ display:flex; align-items:center; gap:16px;
+  width:100%; max-width:1230px; margin-inline:auto; padding:60px 15px; }
+.hw-inds .wrow__label{ flex:none; font-size:.7em; font-weight:100;
+  color:color-mix(in srgb, currentColor 62%, transparent); }
+/* ⚠ 제목은 몽웹 토큰이다. 원본 72px 을 그대로 옮기지 말 것(세영 지시). */
+.hw-inds .wrow__title{ flex:1; min-width:0; margin-inline:40px;
+  font-size:50px; font-weight:600; line-height:1; text-align:center;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.hw-inds .wrow__meta{ flex:none; font-size:14px; }
+
+/* 마퀴 레이어 — 평소엔 아래(101%)에 숨어 있다. 값은 JS 가 덮어쓴다. */
+.hw-inds .wrow__mq{ position:absolute; inset:0; overflow:hidden; pointer-events:none;
+  transform:translateY(101%); background:var(--wmq-bg); color:var(--wmq-fg); }
+/* ⚠⚠ 계층이 하나 더 있는 이유 — 원본은 GSAP 이라 트랙 하나에 x(흐름)와 y(진입)를 따로 줄 수
+   있다. CSS 는 transform 이 한 속성이라 둘을 같은 요소에 주면 나중 것이 앞의 것을 지운다
+   (흐름이 멈추거나 진입이 안 먹는다). 세로는 .wrow__shift, 가로는 .wrow__track. 합치지 말 것. */
+.hw-inds .wrow__shift{ height:100%; }
+.hw-inds .wrow__track{ display:flex; height:100%; width:max-content; align-items:center; }
+.hw-inds .wrow__part{ display:flex; align-items:center; flex:none; }
+.hw-inds .wrow__mqt{ font-size:25px; font-weight:300; margin-inline:80px; white-space:nowrap; }
+.hw-inds .wrow__mqi{ width:96px; height:96px; border-radius:50%; object-fit:cover; flex:none; }
+/* 흐름: 파트 하나 폭만큼 15초에 밀린다(원본 duration 15 · ease none · repeat -1).
+   파트가 N개이므로 -100%/N 이 정확히 파트 하나다. N 은 JS 가 --parts 로 알려 준다. */
+.hw-inds .wrow__track--run{ animation:hwwrowmove 15s linear infinite; }
+@keyframes hwwrowmove{ to{ transform:translateX(calc(-100% / var(--parts, 4))); } }
+
+@media (prefers-reduced-motion: reduce){
+  .hw-inds .wrow__track--run{ animation:none; }
+  .hw-inds .wrow__mq{ transition:none !important; }
+}
+@media screen and (max-width:1024px){
+  .hw-inds{ padding-top:90px; }
+  .hw-inds .hw-inds-wc{ padding:0 30px; }
+  .hw-inds .hw-biz__head .txt2{ font-size:34px; }
+}
+@media (max-width:900px){
+  .hw-inds .wrow__base{ padding:28px 30px; }
+  .hw-inds .wrow__title{ font-size:22px; margin-inline:16px; text-align:left; }
+  /* 터치 기기는 hover 가 없다 — 원본도 모바일은 띠를 쓰지 않는다 */
+  .hw-inds .wrow__mq{ display:none; }
+}

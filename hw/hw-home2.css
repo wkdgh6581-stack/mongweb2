@@ -1,0 +1,199 @@
+/* ============================================================
+   홈 잔여 섹션 2차 — SEO·AEO·GEO 상세 / How We Build / 플랜 3종 / 무료 제안서
+   2026-09-07. 파나시아 원문(main.css)의 값을 그대로 옮기고 스코프만 좁혔다.
+   토큰 직입: --brand #0000fa · hover #0000c4 · --r-btn 999px.
+   ⚠ 원문 `.hw-sec` 계열은 파나시아 전역 규칙이라 여기서는 `.hw2` 로 감싼 안쪽에만 건다
+     (골격의 다른 섹션에 새 여백이 스며들지 않게).
+   ============================================================ */
+
+/* ── 공통(파나시아 .hw-sec 계열) ── */
+.hw2{ padding:150px 0; background:#fff; color:#111; }
+.hw2--gray{ background:#f1f4f9; }
+.hw2--dark{ background:#080c1f; color:#fff; padding:150px 0 100px; }
+.hw2 .hw2-wc{ width:100%; max-width:1230px; margin:0 auto; padding:0 15px; }
+.hw2 .bluetext{ font-size:19px; font-weight:700; color:#0000fa; margin:0 0 14px; }
+.hw2 .txt2{ font-size:50px; font-weight:800; line-height:130%; margin:0 0 22px; }
+.hw2 .txt3{ font-size:18px; color:#606060; line-height:1.45; margin:0; }
+.hw2--dark .txt3{ color:rgba(255,255,255,.75); }
+.hw2 .btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:18px 36px; font-size:15px; font-weight:600; line-height:1.5; letter-spacing:.01em;
+  border:1px solid #d9d9d9; border-radius:999px; color:#17150f; background:none; cursor:pointer;
+  text-decoration:none; transition:background-color .3s ease, color .3s ease, border-color .3s ease; }
+.hw2 .btn:hover{ background:#0000fa; color:#fff; border-color:#0000fa; }
+.hw2 .btn--brand{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hw2 .btn--brand:hover{ background:#0000c4; border-color:#0000c4; color:#fff; }
+.hw2 .btn--block{ width:100%; }
+
+/* ── SEO·AEO·GEO 상세(pill 탭 + 패널) ── */
+.hw-viz{ padding-top:0; }
+.hw-viz .viz-tabs{ display:flex; gap:12px; flex-wrap:wrap; }
+.hw-viz .viz-tabs button{ display:inline-flex; align-items:center; padding:14px 26px;
+  border:1px solid #d9d9d9; border-radius:999px; background:none; color:#17150f;
+  font-size:15px; font-weight:700; cursor:pointer; transition:.25s; }
+.hw-viz .viz-tabs button:hover{ border-color:#0000fa; color:#0000fa; }
+.hw-viz .viz-tabs button.active{ background:#0000fa; border-color:#0000fa; color:#fff; }
+.hw-viz .viz-tabs button i{ font-weight:400; font-style:normal; color:inherit; opacity:.7;
+  margin-left:6px; }
+.hw-viz .viz-panel{ display:none; margin-top:40px; }
+.hw-viz .viz-panel.active{ display:block; }
+.hw-viz .viz-cap{ font-size:16px; font-weight:700; color:#606060; margin:0 0 24px; }
+.hw-viz .viz-node{ border:1px solid #eaeaea; padding:20px 30px; margin-bottom:10px; }
+.hw-viz .viz-node span{ display:inline-block; font-size:14px; font-weight:700; color:#0000fa;
+  margin-right:14px; }
+.hw-viz .viz-node b{ font-size:18px; font-weight:700; }
+.hw-viz .viz-node em{ font-size:16px; color:#606060; margin-left:10px; font-style:normal; }
+.hw-viz .viz-node p{ font-size:16px; color:#606060; line-height:150%; margin-top:8px; }
+.hw-viz .viz-from{ font-size:16px; color:#606060; line-height:150%; margin-top:16px; }
+
+/* ── How We Build (타임라인) ──
+   ⚠ 점과 번호 배지의 중심을 맞춘다(세영 「위치가 어긋나 있다」). 점 top -32 / left 25 는
+     선(top 0·left 24)과 배지(60px·중심 30) 기준으로 계산된 값 — 함께 고쳐야 한다. */
+.hw2 .timeline{ position:relative; display:grid; grid-template-columns:repeat(5,1fr);
+  gap:36px; padding-top:28px; }
+.hw2 .timeline--4{ grid-template-columns:repeat(4,1fr); gap:30px; }
+.hw2 .timeline__line{ position:absolute; top:0; left:24px; right:0; height:2px;
+  background:#d9d9d9; }
+.hw2 .timeline__line i{ position:relative; display:block; height:100%; width:0;
+  background:#17150f; transition:width .52s cubic-bezier(.16,1,.3,1); }
+.hw2 .tstep{ position:relative; display:flex; flex-direction:column; opacity:.28;
+  transform:translateY(16px);
+  transition:opacity .5s cubic-bezier(.16,1,.3,1), transform .5s cubic-bezier(.16,1,.3,1); }
+.hw2 .tstep__d{ flex:1; }
+.hw2 .tstep::before{ content:''; position:absolute; top:-32px; left:25px; width:10px; height:10px;
+  border-radius:50%; background:#fff; border:2px solid #d9d9d9;
+  transition:background .3s, border-color .3s, transform .3s cubic-bezier(.16,1,.3,1); }
+.hw2 .tstep.is-on{ opacity:1; transform:none; }
+.hw2 .tstep.is-on::before{ background:#17150f; border-color:#17150f; }
+.hw2 .tstep__no{ display:inline-flex; align-items:center; justify-content:center;
+  width:60px; height:60px; border-radius:50%; margin-bottom:16px;
+  font-size:16px; font-weight:700; letter-spacing:.02em; color:#606060;
+  border:2px solid #d9d9d9; background:transparent;
+  transition:color .34s cubic-bezier(.16,1,.3,1), background .34s cubic-bezier(.16,1,.3,1),
+             border-color .34s cubic-bezier(.16,1,.3,1), transform .34s cubic-bezier(.16,1,.3,1); }
+.hw2 .tstep.is-on .tstep__no{ color:#fff; background:#0000fa; border-color:#0000fa;
+  transform:translateY(-2px); animation:hwNoPop .55s cubic-bezier(.16,1,.3,1); }
+/* 제목이 1줄인 칸과 2줄인 칸이 섞이면 설명 시작선이 어긋난다 → 2줄분을 확보해 맞춘다 */
+.hw2 .tstep__t{ font-size:20px; font-weight:700; letter-spacing:-.015em; line-height:1.35;
+  min-height:2.7em; margin:0; transition:transform .34s cubic-bezier(.16,1,.3,1); }
+.hw2 .tstep__d{ margin-top:12px; font-size:16px; line-height:1.5; font-weight:400; color:#606060; }
+/* 단계마다 실제로 남는 것 — 새 카드를 만들지 않고 1px 룰 아래 한 줄로 붙인다 */
+.hw2 .tstep__out{ margin-top:20px; padding-top:14px; border-top:1px solid #d9d9d9; }
+.hw2 .tstep__out i{ display:block; margin-bottom:7px; font-style:normal; font-size:14px;
+  font-weight:700; letter-spacing:.16em; color:#a4a4a4; }
+.hw2 .tstep__out span{ font-size:14px; line-height:1.6; }
+@keyframes hwNoPop{ 0%{ transform:scale(.6); } 55%{ transform:scale(1.18); } 100%{ transform:scale(1); } }
+@media (hover:hover){
+  .hw2 .timeline .tstep:hover::before{ border-color:#0000fa; }
+  .hw2 .timeline .tstep:hover .tstep__t{ transform:translateX(4px); }
+  .hw2 .timeline .tstep:hover .tstep__no{ transform:translateY(-4px); }
+}
+
+/* ── 플랜 3종 ──
+   webseller.co.kr/service/seo 요금 카드 실측: radius 16 · pad 40/30 ·
+   그림자 0 4 30 rgba(0,0,0,.1) · 추천 2px 테두리 · 배지 13/700 자간2 · 가격 32/800.
+   ⚠ 버튼은 레퍼런스(radius16)가 아니라 몽웹 알약 — 「모든 CTA 는 기존 몽웹과 동일」. */
+.hw-plans .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:80px; }
+.hw-plans .plan{ background:#fff; box-shadow:0 4px 30px 0 rgba(0,0,0,.1); padding:40px 30px;
+  border-radius:16px; display:flex; flex-direction:column;
+  transition:transform .3s ease, box-shadow .3s ease; }
+.hw-plans .plan:hover{ transform:translateY(-6px); box-shadow:0 14px 34px 0 rgba(0,0,0,.16); }
+.hw-plans .plan .name{ font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase;
+  color:#999; display:flex; align-items:center; gap:10px; margin:0 0 10px; }
+.hw-plans .plan .name .tag{ display:inline-block; border-radius:500px; font-size:12px;
+  font-weight:700; line-height:24px; padding:0 12px; background:#0000fa; color:#fff;
+  letter-spacing:0; }
+.hw-plans .plan .scale{ margin:0 0 8px; }
+.hw-plans .plan .scale b{ font-size:32px; font-weight:800; line-height:1.2; color:#0000fa; }
+.hw-plans .plan .scale i{ font-size:14px; font-weight:700; color:#a4a4a4; margin-left:8px;
+  font-style:normal; }
+.hw-plans .plan .scale s{ display:inline; text-decoration:none; font-size:14px; color:#a4a4a4;
+  margin-left:8px; }
+.hw-plans .plan .plan__target{ font-size:14px; color:#888; margin:0 0 24px; padding-bottom:24px;
+  border-bottom:1px solid #eee; }
+.hw-plans .plan .eyebrow{ display:none; }
+.hw-plans .plan ul{ flex:1; list-style:none; margin:0; padding:0; }
+.hw-plans .plan ul li{ font-size:15px; color:#555; line-height:1.5; padding:6px 0 6px 22px;
+  position:relative; }
+.hw-plans .plan ul li::before{ content:'✓'; position:absolute; left:0; top:6px; font-size:13px;
+  font-weight:700; color:#0000fa; }
+.hw-plans .plan ul li.disabled{ color:#ccc; }
+.hw-plans .plan ul li.disabled::before{ content:'×'; color:#ccc; }
+.hw-plans .grid > .plan:nth-child(2){ outline:2px solid #0000fa; }
+
+/* ── 무료 제안서(다크 + deflist 2컬럼) ── */
+.hw-proposal .grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:30px 96px;
+  margin-top:80px; }
+.hw-proposal .dl-label{ font-size:16px; font-weight:700; margin:0 0 8px; }
+.hw-proposal dl{ margin:0; }
+.hw-proposal dl div{ border-bottom:1px solid rgba(255,255,255,.25); padding:20px 0; }
+.hw-proposal dt{ font-size:18px; font-weight:700; }
+.hw-proposal dt b{ color:#0000fa; font-weight:700; margin-right:14px; }
+.hw-proposal dd{ margin:6px 0 0; font-size:16px; color:rgba(255,255,255,.7); line-height:150%; }
+
+@media (prefers-reduced-motion: reduce){
+  .hw2 .tstep{ opacity:1; transform:none; }
+  .hw2 .timeline__line i, .hw2 .tstep, .hw2 .tstep__no{ transition:none !important;
+    animation:none !important; }
+}
+@media screen and (max-width:1024px){
+  .hw2{ padding:90px 0; }
+  .hw2--dark{ padding:90px 0 70px; }
+  .hw2 .hw2-wc{ padding:0 30px; }
+  .hw2 .txt2{ font-size:34px; }
+  .hw2 .timeline, .hw2 .timeline--4{ grid-template-columns:1fr; gap:28px; padding-top:0; }
+  .hw2 .timeline__line{ display:none; }
+  .hw2 .tstep{ opacity:1; transform:none; }
+  .hw2 .tstep::before{ display:none; }
+  .hw2 .tstep__t{ min-height:0; }
+  .hw-plans .grid{ grid-template-columns:1fr; gap:20px; margin-top:40px; }
+  .hw-proposal .grid{ grid-template-columns:1fr; gap:0; margin-top:40px; }
+  .hw-viz .viz-tabs button{ padding:12px 18px; font-size:14px; }
+  .hw-viz .viz-node{ padding:16px 18px; }
+}
+
+/* ── 몽웹 칼럼(con5) ──
+   원문 실측: 카드 394×(pad 36/19) radius 12 · gap 30 · 제목 22/700 2줄 클램프 ·
+   본문 16/27 2줄 클램프 · 썸네일 197 · 카드 배경 4색 순환.
+   ⚠ 태그 색 #86bd64 는 연한 초록 바탕에서 대비 2.03 이라 안 읽혔다(파나시아 2026-08-26)
+     — 같은 계열을 유지하되 4.5:1 을 넘도록 낮춘 #3f7a1f 를 그대로 쓴다.
+   ⚠ 원문 `.news-scrollbar` 는 display:none 이다(손잡이를 쓰지 않는다) — 흐름만 남긴다. */
+.hw-cols{ padding:150px 0; background:#fff; color:#111; }
+.hw-cols .hw2-wc{ width:100%; max-width:1230px; margin:0 auto; padding:0 15px; }
+.hw-cols .bluetext, .hw-cols .txt2{ text-align:center; }
+.hw-cols .bluetext{ font-size:19px; font-weight:700; color:#0000fa; margin:0 0 14px; }
+.hw-cols .txt2{ font-size:50px; font-weight:800; line-height:130%; margin:0 0 50px; }
+.hw-cols .txt2 span{ color:#0000fa; }
+.hw-cols .news-swiper{ overflow:hidden; }
+.hw-cols .news-swiper .swiper-wrapper{ display:flex; gap:30px; will-change:transform; }
+.hw-cols .news-swiper .swiper-slide{ width:auto; flex-shrink:0; }
+.hw-cols .news-swiper .swiper-slide a{ text-decoration:none; color:inherit; display:block; }
+.hw-cols .news-swiper .swiper-slide .card{ padding:36px 19px; max-width:394px; width:394px;
+  border-radius:12px; overflow:hidden; }
+.hw-cols .news-swiper .swiper-slide .card .top-content{ padding:0 10px; }
+.hw-cols .news-swiper .swiper-slide .card .tag{ display:inline-block; font-size:16px;
+  font-weight:700; padding-bottom:16px; }
+.hw-cols .news-swiper .swiper-slide .card .title{ font-size:22px; font-weight:700;
+  line-height:130%; margin-bottom:16px; height:60px; text-overflow:ellipsis; overflow:hidden;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.hw-cols .news-swiper .swiper-slide .card .content{ font-size:16px; font-weight:400;
+  line-height:27px; color:#606060; margin-bottom:40px; text-overflow:ellipsis; overflow:hidden;
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.hw-cols .news-swiper .swiper-slide .card .img-banner{ position:relative; height:197px;
+  overflow:hidden; }
+.hw-cols .news-swiper .swiper-slide .card .img-banner img{ position:absolute; top:50%; left:50%;
+  transform:translate(-50%,-50%); width:100%; height:100%; object-fit:cover; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+1) .card{ background-color:#f1f4f9; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+1) .card .tag{ color:#0000fa; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+2) .card{ background-color:#f1f7ed; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+2) .card .tag{ color:#3f7a1f; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+3) .card{ background-color:#fcf7e8; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+3) .card .tag{ color:#8a6500; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+4) .card{ background-color:#fff5fd; }
+.hw-cols .news-swiper .swiper-slide:nth-child(4n+4) .card .tag{ color:#d42a2a; }
+.hw-cols .news-scrollbar{ display:none; }
+@media screen and (max-width:1024px){
+  .hw-cols{ padding:90px 0; }
+  .hw-cols .hw2-wc{ padding:0 30px; }
+  .hw-cols .txt2{ font-size:34px; }
+  .hw-cols .news-swiper .swiper-slide .card{ width:300px; max-width:300px; }
+}
