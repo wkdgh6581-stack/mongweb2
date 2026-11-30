@@ -1101,7 +1101,7 @@ section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
    `.bighead`(영문 대제목 + 우측 국문) · `.viewsw`(카드/목록 전환) ·
    `.work`(4열 카드, hover 시 썸네일이 원이 되고 이름이 마스크로 밝혀짐) ·
    `.rows`(목록, hover 시 도메인 마퀴가 아래에서 올라옴)
-   ⚠ 토큰만 파나시아 값으로 바꿨다 — border rgba(11,16,38,.16) · muted #6e6a60 ·
+   ⚠ 토큰만 파나시아 값으로 바꿨다 — border rgba(23,21,15,.16) · muted #6e6a60 ·
      gutter 48 · lead 18 / body 17 / sm 14 / eyebrow 12 · r-btn 999 · fg #0b1026.
      영문 대제목은 원본이 112px 고정인데 파나시아 컨테이너가 더 좁아질 수 있어
      clamp(64px, 7vw, 112px) 로 뒀다(최대값은 원본 그대로).
@@ -1125,8 +1125,8 @@ section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
 .hw-sec .bighead__right .bighead__lead { max-width: none; }
 .hw-sec .bighead__ko { font-size: 18px; font-weight: 700; line-height: 1.45; letter-spacing: -.01em; margin-bottom: 14px; }
 
-.hw-sec .rows { border-bottom: 1px solid rgba(11,16,38,.16); }
-.hw-sec .row { position: relative; border-top: 1px solid rgba(11,16,38,.16); overflow: hidden; }
+.hw-sec .rows { border-bottom: 1px solid rgba(23,21,15,.16); }
+.hw-sec .row { position: relative; border-top: 1px solid rgba(23,21,15,.16); overflow: hidden; }
 .hw-sec .row__face { position: relative; z-index: 1; background: #fff; }
 .hw-sec .row__link {
   /* ⚠ 원본은 var(--container)=1360 이다. 파나시아에는 그 토큰이 없어 max-width 가 통째로
@@ -1181,13 +1181,13 @@ section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
 }
 /* overflow:hidden 이 있어야 눌린 버튼의 꽉 찬 배경이 둥근 모서리에 맞춰 잘린다 —
    없으면 테두리만 둥글고 안쪽 배경은 각져서 모서리에 삼각형이 비어 보인다. */
-.hw-sec .viewsw { display: inline-flex; border: 1px solid rgba(11,16,38,.16); border-radius: 999px; overflow: hidden; }
+.hw-sec .viewsw { display: inline-flex; border: 1px solid rgba(23,21,15,.16); border-radius: 999px; overflow: hidden; }
 .hw-sec .viewsw__btn {
   width: 48px; height: 44px; display: grid; place-items: center;
   background: transparent; border: 0; color: #6e6a60; cursor: pointer;
   transition: background .3s cubic-bezier(.4,0,.2,1), color .3s cubic-bezier(.4,0,.2,1);
 }
-.hw-sec .viewsw__btn + .viewsw__btn { border-left: 1px solid rgba(11,16,38,.16); }
+.hw-sec .viewsw__btn + .viewsw__btn { border-left: 1px solid rgba(23,21,15,.16); }
 .hw-sec .viewsw__btn svg { width: 18px; height: 18px; }
 .hw-sec .viewsw__btn[aria-pressed='true'] { background: #0b1026; color: #fff; }
 .hw-sec .viewsw__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: -4px; }
@@ -1210,7 +1210,7 @@ section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
 .hw-sec .work__thumb {
   margin: 0; width: 100%; height: auto; padding-bottom: 100%;
   background-size: cover; background-position: center top; background-repeat: no-repeat;
-  background-color: rgba(11,16,38,.16);
+  background-color: rgba(23,21,15,.16);
   border-radius: var(--r-card);          /* hover 시 50% 원이 되는 모션의 출발점 */
   transition: border-radius .4s ease;
 }
@@ -1607,8 +1607,8 @@ section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
      파나시아 컨테이너와 무관하다.
    ============================================================ */
 .nav {position: fixed; inset: 0 0 auto 0; z-index: 50; padding-block: 0; background: transparent; transition: background-color .35s ease;}
-.nav.is-stuck, .nav.is-open {background: rgba(11,16,38, .72); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, .12);}
-.nav.is-open {background: rgba(11,16,38, .92);}
+.nav.is-stuck, .nav.is-open {background: rgba(23, 21, 15, .72); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, .12);}
+.nav.is-open {background: rgba(23, 21, 15, .92);}
 .nav.is-stuck .nav__link, .nav.is-stuck .nav__burger,
 .nav.is-open .nav__link, .nav.is-open .nav__burger {color: #fff;}
 .nav.is-stuck .nav__logo img, .nav.is-open .nav__logo img {content: url('../img/logo-on-dark.png');}
@@ -1834,7 +1834,7 @@ body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__logo img {conte
   display:flex; align-items:center; gap:24px; pointer-events:none;
 }
 .scrolldown__ring{
-  width:60px; height:60px; border:4px solid rgba(11,16,38,.12); border-radius:50%;
+  width:60px; height:60px; border:4px solid rgba(23,21,15,.12); border-radius:50%;
   display:flex; flex-direction:column; justify-content:center; align-items:center;
   transition:border-color .4s ease;
 }
@@ -1849,7 +1849,7 @@ section.visual:has(.mv-ix_visual_box.on) .scrolldown__txt{ color:rgba(255,255,25
 .scrolldown__dot:nth-child(2){ animation-delay:.2s; }
 .scrolldown__dot:nth-child(3){ animation-delay:.3s; }
 @keyframes sd_dotfade{ 10%{ opacity:.25; } 20%{ opacity:.5; } 30%{ opacity:1; } }
-.scrolldown__txt{ font-size:15px; font-weight:500; color:rgba(11,16,38,.5); margin:0; transition:color .4s ease; }
+.scrolldown__txt{ font-size:15px; font-weight:500; color:rgba(23,21,15,.5); margin:0; transition:color .4s ease; }
 @media screen and (max-width:1024px){ .scrolldown{ left:20px; bottom:40px; } }
 
 /* ============================================================
@@ -1932,7 +1932,7 @@ section.visual:has(.mv-ix_visual_box.on) .scrolldown__txt{ color:rgba(255,255,25
 /* 2026-08-28 세영 확정 위치: 폰은 **사진과 흰 면의 경계선에 걸친다**(반은 사진 위).
    li 안에 두면 와이프 clip-path 에 경계에서 잘리므로, 폰은 .inner 직속 단일 요소
    (.con3phone)로 빼고 장면 3개를 그 안에서 전환한다. li 의 .con3mock 은 딤 스크림만. */
-.con3mock{ position:absolute; inset:0; background:rgba(11,16,38,.36); }
+.con3mock{ position:absolute; inset:0; background:rgba(23,21,15,.36); }
 .con3phone{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
   z-index:5; display:grid; }
 /* 폰이 경계에 걸치는 만큼 우측 텍스트는 오른쪽으로 비켜 선다(세영 스케치의 배치).
