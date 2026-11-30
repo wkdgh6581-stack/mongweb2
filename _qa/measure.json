@@ -1,0 +1,710 @@
+{
+ "index.html": {
+  "메인 타이틀": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "60px",
+    "fw": "900",
+    "lh": "68px",
+    "ls": "normal",
+    "h": 136,
+    "w": 1400,
+    "top": 294,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "60px",
+    "fw": "700",
+    "lh": "77px",
+    "ls": "normal",
+    "h": 154,
+    "w": 500,
+    "top": 266,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "60px",
+    "fw": "900",
+    "lh": "68px",
+    "ls": "normal",
+    "h": 136,
+    "w": 1400,
+    "top": 294,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "메인 서브카피": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "20px",
+    "fw": "300",
+    "lh": "26px",
+    "ls": "normal",
+    "h": 52,
+    "w": 1400,
+    "top": 452,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "20px",
+    "fw": "400",
+    "lh": "32px",
+    "ls": "normal",
+    "h": 160,
+    "w": 407,
+    "top": 450,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "20px",
+    "fw": "300",
+    "lh": "26px",
+    "ls": "normal",
+    "h": 52,
+    "w": 1400,
+    "top": 452,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "01~09 제목": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "30px",
+    "fw": "800",
+    "lh": "37.5px",
+    "ls": "-0.9px",
+    "h": 75,
+    "w": 288,
+    "top": 1409,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "30px",
+    "fw": "800",
+    "lh": "37.5px",
+    "ls": "-0.9px",
+    "h": 75,
+    "w": 288,
+    "top": 2008,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "30px",
+    "fw": "800",
+    "lh": "37.5px",
+    "ls": "-0.9px",
+    "h": 75,
+    "w": 288,
+    "top": 1455,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "헤더 높이": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 85,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "본문 컨테이너": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 705,
+    "w": 1271,
+    "top": 1050,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 16,
+    "w": 1170,
+    "top": 4191,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 705,
+    "w": 1271,
+    "top": 1050,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "히어로 영역": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "194px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 761,
+    "w": 1440,
+    "top": 85,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "194px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  }
+ },
+ "company.html": {
+  "히어로 영문 타이틀": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "112.32px",
+    "fw": "600",
+    "lh": "117.936px",
+    "ls": "-2.808px",
+    "h": 118,
+    "w": 545,
+    "top": 230,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": null,
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "112.32px",
+    "fw": "600",
+    "lh": "117.936px",
+    "ls": "-2.808px",
+    "h": 118,
+    "w": 545,
+    "top": 230,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "히어로 국문 제목(H1)": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "28px",
+    "fw": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "h": 34,
+    "w": 197,
+    "top": 362,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "79.92px",
+    "fw": "500",
+    "lh": "89.5104px",
+    "ls": "-3.83616px",
+    "h": 90,
+    "w": 960,
+    "top": 290,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "28px",
+    "fw": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "h": 34,
+    "w": 197,
+    "top": 362,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "히어로 설명": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "h": 28,
+    "w": 572,
+    "top": 432,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "720px"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "20.8px",
+    "ls": "normal",
+    "h": 21,
+    "w": 960,
+    "top": 404,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "h": 28,
+    "w": 572,
+    "top": 432,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "720px"
+   }
+  },
+  "섹션 제목": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "50px",
+    "fw": "800",
+    "lh": "65px",
+    "ls": "normal",
+    "h": 65,
+    "w": 1100,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "1100px"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "44px",
+    "fw": "800",
+    "lh": "57.2px",
+    "ls": "-0.88px",
+    "h": 57,
+    "w": 1320,
+    "top": 1836,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "50px",
+    "fw": "800",
+    "lh": "65px",
+    "ls": "normal",
+    "h": 65,
+    "w": 1100,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "1100px"
+   }
+  },
+  "헤더 높이": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 85,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "본문 컨테이너": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 2875,
+    "w": 1271,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": null,
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 2875,
+    "w": 1271,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "히어로 영역": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 430,
+    "w": 1440,
+    "top": 85,
+    "pt": "160px",
+    "pb": "90px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  }
+ },
+ "hospital.html": {
+  "히어로 국문 제목(H1)": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "28px",
+    "fw": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "h": 34,
+    "w": 197,
+    "top": 385,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "79.92px",
+    "fw": "500",
+    "lh": "89.5104px",
+    "ls": "-3.83616px",
+    "h": 90,
+    "w": 960,
+    "top": 290,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "28px",
+    "fw": "500",
+    "lh": "33.6px",
+    "ls": "-1.12px",
+    "h": 34,
+    "w": 197,
+    "top": 385,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "섹션 제목": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "50px",
+    "fw": "800",
+    "lh": "65px",
+    "ls": "normal",
+    "h": 65,
+    "w": 1100,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "1100px"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "44px",
+    "fw": "800",
+    "lh": "57.2px",
+    "ls": "-0.88px",
+    "h": 57,
+    "w": 1320,
+    "top": 1900,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "50px",
+    "fw": "800",
+    "lh": "65px",
+    "ls": "normal",
+    "h": 65,
+    "w": 1100,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "1100px"
+   }
+  },
+  "헤더 높이": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 85,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 80,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "본문 컨테이너": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 530,
+    "w": 1271,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": null,
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 530,
+    "w": 1271,
+    "top": 990,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  },
+  "히어로 영역": {
+   "orig": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   },
+   "before": {
+    "ff": "Pretendard",
+    "fs": "12px",
+    "fw": "400",
+    "lh": "15.6px",
+    "ls": "normal",
+    "h": 430,
+    "w": 1440,
+    "top": 85,
+    "pt": "160px",
+    "pb": "90px",
+    "mw": "none"
+   },
+   "after": {
+    "ff": "Pretendard Variable",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "23.52px",
+    "ls": "normal",
+    "h": 900,
+    "w": 1440,
+    "top": 0,
+    "pt": "0px",
+    "pb": "0px",
+    "mw": "none"
+   }
+  }
+ }
+}

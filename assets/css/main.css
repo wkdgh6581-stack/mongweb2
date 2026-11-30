@@ -1,0 +1,2067 @@
+@charset "utf-8";
+/* ============================================================
+   HAOWEB × worldpanasia.com 전면 이식판 (2026-08-25)
+   - 배치·레이아웃·모션·간격·크기: worldpanasia.com DOM/computed style 실측 그대로
+   - 우리 것: 콘텐츠(하오웹 카피 원문) / 폰트(Pretendard) / 포인트 컬러(#0000fa)
+   - 원본 코드·이미지·아이콘은 가져오지 않고 실측값으로 재작성
+   실측 기준: 1600×900 뷰포트, 2026-08-25 라이브 확인
+   ============================================================ */
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+/* 워드마크 밴드 전용 — 원본 campton 이 상용이라 기존 하오웹이 Poppins 로 대체해 쓰고 있다(세영 확인) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+/* 숫자·영문 라벨 전용 — 옛 하오웹(haoweb) --font-label 실측 이식(2026-08-27 세영:
+   「숫자 폰트도 예뻐」). 국문은 스택 폴백으로 Pretendard 가 그대로 받는다. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap');
+
+:root{
+  --brand:#0000fa;            /* 하오 레드 — 원본 #0089CF 자리 전부 */
+  --brand-hover:#0000c4;
+  --brand-tint:#e6e8ff;       /* 원본 #DFF4FF(포인트 연한 틴트) 자리 */
+  --brand-tint2:#c5c9ff;      /* 원본 #99d0ec(원형 링 틴트) 자리 */
+  /* 버튼 모서리 — 기존 하오웹 실측값(--r-btn: 999px, 알약). 2026-08-25 세영 지시로
+     파나시아의 각진 버튼(radius 0)을 전부 이 값으로 바꿨다. */
+  --r-btn:999px;
+  /* 카드·입력 필드 — 기존 하오웹 실측값. 버튼(999)과 따로 두는 이유는 필드가 알약이면
+     어색하고, 카드는 너무 둥글면 정보가 아니라 배지처럼 읽히기 때문이다. */
+  --r-card:12px;
+  --r-field:8px;
+  --font:'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+         'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  /* 숫자·영문 라벨 — 옛 하오웹(haoweb) --font-label(Space Grotesk) 이식.
+     크기·굵기는 각 컴포넌트 기존 값 그대로, 서체만 바꾼다. */
+  --font-num:'Space Grotesk', var(--font);
+}
+
+/* ---------- 리셋 (원본 common.css 동등) ---------- */
+*{ box-sizing:border-box; outline:none !important; }
+html{ height:100%; overflow-y:auto; }
+body{
+  /* 원본은 overflow:hidden — 그대로 두면 body 가 클리핑 컨테이너가 되어 뷰포트 기준
+     position:sticky 가 전부 죽는다(proc-stage -1911px 실측, pcards .sec_tbox 도
+     조용히 죽어 있었다). clip 은 같은 클리핑을 하되 스크롤 컨테이너를 만들지 않아
+     sticky 가 산다(2026-08-27 proc 이식 때 발견). */
+  overflow:clip; margin:0; min-width:320px; color:#000;
+  line-height:1.47; font-size:16px; font-family:var(--font);
+  word-break:keep-all; overflow-wrap:break-word; font-weight:400;
+}
+h1,h2,h3,h4,h5,h6,p,ul,ol,li,dl,dt,dd,figure{ margin:0; padding:0; }
+ul,ol{ list-style:none; }
+a{ color:inherit; text-decoration:none; cursor:pointer; }
+button{ border:0 none; background:none; cursor:pointer; font-family:var(--font); padding:0; }
+img{ display:block; max-width:100%; vertical-align:top; border:0; }
+em,i{ font-style:normal; }
+html.no_scroll{ position:fixed; left:0; top:0; right:0; bottom:0; }
+
+.pc{ display:block; }
+.m{ display:none; }
+
+/* ---------- 컨테이너 (실측: 1400px 중앙 / ≤1682px: calc(100% - 169px), ml 139px) ---------- */
+.container{ width:1400px; height:100%; position:relative; margin-left:auto !important; margin-right:auto !important; }
+/* ⚠ 폭만 100% 로 바꾸고 `.container` 의 좌측 139px 을 되돌리지 않아, 칼럼 섹션 전체가
+   139px 오른쪽으로 밀려 있었다 — 가운데 정렬한 제목이 화면 중앙에서 벗어난다
+   (2026-08-26 전수 검수에서 발견). 풀폭으로 쓸 것이면 마진도 0 이어야 한다. */
+.container.news-swiper-container{ width:100%; margin-left:0 !important; margin-right:0 !important; }
+.inner{ width:100%; height:100%; position:relative; }
+
+/* ---------- 공통 타이포 (실측) ---------- */
+.bluetext{ font-size:19px; font-weight:700; color:var(--brand); margin-bottom:14px; }
+.mainCon .txt1{ font-size:70px; font-weight:800; }
+.mainCon .txt2{ font-size:50px; font-weight:800; line-height:130%; }
+.mainCon .txt3{ font-size:18px; color:#606060; line-height:1.45; }
+
+/* ---------- CTA 버튼 — 기존 하오웹(design-preview)과 같은 사양 ----------
+   ⚠ 2026-08-27 세영: 「모든 CTA 버튼을 기존 하오웹과 디자인·모션을 똑같이」.
+     파나시아 쪽은 납작(lh35·pad 0 32)한 빨간 테두리에 **hover 가 아예 없었다**.
+     기존 하오웹은 넉넉한 알약(pad 18/36·회색 테두리·먹색 글자)이고, 얹으면 브랜드색으로
+     채워진다(.3s). 눈에 보이는 차이는 «채워지는 모션» 쪽이 훨씬 크다.
+   ⚠ line-height 를 1.5 로 적는다. 원본은 지정 없이 body 의 1.5 를 상속받는데, 여기서
+     빼면 파나시아의 옛 35px 가 살아나 높이가 37px 로 주저앉는다(= 똑같이가 아니다).
+   ⚠ `.button.add-button` 은 파나시아 마크업, `.btn` 은 하오웹에서 넘어온 마크업이다.
+     48장에 섞여 있어 클래스를 바꾸는 대신 **두 이름에 같은 사양**을 준다. */
+.btn,
+.button.add-button{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:18px 36px; font-size:15px; font-weight:600; line-height:1.5;
+  letter-spacing:.01em; border:1px solid #d9d9d9; border-radius:var(--r-btn);
+  color:#0b1026; background:none; cursor:pointer;
+  transition:background-color .3s ease, color .3s ease, border-color .3s ease; }
+.button.add-button.brand-border-btn,
+.button.add-button.ink-border-btn{ border:1px solid #d9d9d9; color:#0b1026; }
+.btn:hover,
+.button.add-button:hover{ background:var(--brand); color:#fff; border-color:var(--brand); }
+
+/* 채움형 — 원본 .btn--brand (얹으면 한 톤 어두워진다) */
+.btn--brand,
+.button.add-button.brand-fill-btn{ background:var(--brand); border-color:var(--brand); color:#fff; }
+.btn--brand:hover,
+.button.add-button.brand-fill-btn:hover{ background:var(--brand-hover); border-color:var(--brand-hover); color:#fff; }
+
+.btn--block{ width:100%; }
+.btns, .hw-btns{ display:flex; flex-wrap:wrap; gap:12px; }
+.container > .btns{ justify-content:center; }
+
+/* 파나시아에만 있던 변형 두 가지도 기본형으로 흡수한다 */
+
+/* 어두운 바탕 위 — 원본 .invert .btn
+   ⚠ `.white-btn` 은 .invert 밖(히어로 위 등)에서도 쓰인다. var(--on) 을 태우면 서브에서
+     :root 값(#0b1026)을 받아 **검은 글자**가 되므로 흰색을 직접 적는다. */
+.invert .btn:not(.btn--brand),
+.invert .button.add-button:not(.brand-fill-btn){
+  color:var(--on,#fff); border-color:color-mix(in srgb, var(--on,#fff) 62%, transparent); }
+.button.add-button.white-btn{ border-color:rgba(255,255,255,.46); color:#fff; }
+.invert .btn:not(.btn--brand):hover,
+.invert .button.add-button:not(.brand-fill-btn):hover,
+.button.add-button.white-btn:hover{ background:var(--brand); color:#fff; border-color:var(--brand); }
+
+.biz-quick .btn{ flex:none; }
+.biz-diag__aside .biz-quick .btn{ width:100%; }
+@media (max-width:900px){ .biz-quick .btn{ width:100%; } }
+
+/* ============================================================
+   HEADER (실측: 100px 고정 → 스크롤 시 70px, dep2 290px 패널)
+   ============================================================ */
+#header{
+  width:100%; height:100px; position:fixed; right:0; top:0; z-index:999;
+  transition:all 300ms ease; font-size:17px; border-bottom:#fff; background:transparent;
+}
+#header .inner{ display:flex; justify-content:space-between; align-items:center; z-index:9999; }
+#header .inner .logo{ transform:translateY(3px); z-index:1; }
+#header .inner .logo img{ height:44px; width:auto; }
+#header .inner .logo .logo-dark{ display:none; }
+#header.white .inner .logo .logo-light{ display:none; }
+#header.white .inner .logo .logo-dark{ display:block; }
+#header.nav-up .inner .logo .logo-light{ display:block; }
+#header.nav-up .inner .logo .logo-dark{ display:none; }
+#header:hover .inner .logo .logo-light{ display:block; }
+#header:hover .inner .logo .logo-dark{ display:none; }
+
+#gnb{ height:100%; display:flex; font-size:17px; position:absolute; left:50%; transform:translateX(-53%); }
+#gnb > ul{ display:flex; height:100%; margin:0; }
+/* ⚠ 원본 실측은 padding 0 25px — 하오웹 메뉴 9개(원문 라벨)가 그 값으로는 1400 컨테이너를
+   넘쳐서 12px로 줄였다(글자는 그대로 두기 위한 유일한 조정 — 보고 대상) */
+#gnb > ul > li{ padding:0 12px; line-height:100px; position:relative; white-space:nowrap; }
+#gnb > ul > li:hover{ border-bottom:1px solid var(--brand); }
+#gnb > ul > li a{ position:relative; color:#000; }
+#header.white #gnb > ul > li a{ color:#fff; }
+#gnb > ul > li:hover a,
+#gnb > ul > li.on a{ color:var(--brand) !important; font-weight:600; }
+#header:hover{ background:#fff; }
+#header:hover #gnb > ul > li a{ color:#000; }
+#header.nav-up{ height:70px; background-color:#fff; }
+#header.nav-up #gnb > ul > li{ line-height:70px; }
+#header.nav-up #gnb > ul > li a{ color:#000; }
+#header.nav-up .dep2Menu::after{ top:70px; }
+
+#header .inner .subMenu{ display:flex; line-height:2; z-index:1; color:#000; position:relative; padding-right:58px; }
+#header .inner .subMenu a{ font-size:17px; }
+#header.white .inner .subMenu a{ color:#fff; }
+#header.nav-up .inner .subMenu a, #header:hover .inner .subMenu a{ color:#000; }
+
+/* 헤더 캠페인 버튼(원본 gnb_campaign 자리) */
+/* ⚠ 원본의 헤더 캠페인 버튼 자리 — 하오웹 메뉴 9개(원문 라벨)와는 어떤 뷰포트에서도
+   기하적으로 공존 불가(컨테이너 1400 기준 우측 자리를 GNB가 항상 침범)라 헤더에서는 비노출.
+   해당 문구(무료 홈페이지 제안받기)는 플로팅 CTA·본문 버튼에 존재 — 보고 대상 */
+.gnb_campaign{ display:none; }
+.gnb_campaign a{ font-size:15px; font-weight:700; line-height:26px; color:#fff; padding:4px 10px; background-color:var(--brand); }
+
+/* dep2 메가 메뉴 (실측: 패널 290px, 상단 여백 30, 항목 간격 80) */
+.dep2Wrap{ transition:.3s ease; height:0; }
+#header .dep2Menu{
+  opacity:0; min-height:221px; position:absolute; left:0; top:0; width:100%;
+  white-space:nowrap; font-size:16px; transition:.3s ease; pointer-events:none;
+}
+#header .dep2Menu.on{ opacity:1; pointer-events:auto; }
+#header .dep2Menu::after{
+  content:''; background-color:#fff; position:fixed; top:100px; left:0; width:100%;
+  height:290px; transition:.3s ease; z-index:-1; box-shadow:0 12px 20px rgba(0,0,0,.05);
+}
+#header .dep2Menu .area{ position:absolute; width:100%; height:100%; left:0; }
+#header .dep2Menu .area > ul{ display:none; padding-top:30px; padding-right:300px; flex-wrap:wrap; row-gap:18px; }
+#header .dep2Menu .area > ul.active{ display:flex; }
+#header .dep2Menu .area > ul > li:not(:last-child){ margin-right:80px; }
+/* ⭐ 2026-08-26 세영 — hover 를 **밑줄에서 글자 포인트 컬러로** 바꿨다.
+   원본 파나시아는 레드 20% 밑줄(height 7)이 좌→우로 차오르는 방식이었다. */
+#header .dep2Menu .area > ul > li > a{
+  display:block; font-weight:700; margin-bottom:20px; position:relative;
+  transition:color .3s ease;
+}
+#header .dep2Menu .area > ul > li > a:hover{ color:var(--brand); }
+#header .dep2Menu .area > ul > .dep2Tit{ position:absolute; right:0; top:30px; text-align:right; }
+#header .dep2Menu .area > ul > .dep2Tit .tit{ font-size:25px; font-weight:700; }
+
+/* ============================================================
+   좌측 레일 headerY (실측: 110px, border-right rgba(204,204,204,.5))
+   ============================================================ */
+#headerY{
+  display:flex; justify-content:center; width:110px; height:100%; position:fixed;
+  left:0; bottom:0; border-right:1px solid rgba(204,204,204,.5); z-index:99;
+  transition:border-color .3s ease;
+}
+/* ⭐ 사진이 화면 끝까지 깔리는 구간에서는 경계선을 감춘다(2026-08-26 세영 지적).
+   WORK 를 좌우 여백 0 으로 채우면서 레일 선 1px 이 첫 카드 사진 위를 세로로 갈랐다.
+   ⚠ 레일에 배경을 깔거나 카드에 왼쪽 여백을 주면 「꽉 찬」 인상이 깨진다 —
+     선만 잠깐 지우는 쪽이 둘 다 지킨다. 켜고 끄는 것은 main.js 가 한다. */
+#headerY.rail--noline{ border-right-color:transparent; }
+#headerY.active{ z-index:99999; }
+#headerY .txt{
+  /* 원본은 먹색 20% 였는데 세영 지시로 포인트 컬러를 넣었다(2026-08-25).
+     레드에 20% 를 그대로 두면 연한 분홍이 되어 색이 죽는다 — 불투명도를 올려 색을 살린다. */
+  font-size:18px; color:var(--brand); opacity:.85; letter-spacing:.3px; writing-mode:vertical-rl;
+  transform:rotate(180deg); position:absolute; top:140px;
+}
+#headerY .allMenuBtn{ position:absolute; top:50%; transform:translateY(-50%); cursor:pointer; }
+.allMenuBtn .openBtn{ display:block; }
+.allMenuBtn .closeBtn{ display:none; }
+.allMenuBtn.active .openBtn{ display:none; }
+.allMenuBtn.active .closeBtn{ display:block; }
+
+/* ============================================================
+   전체메뉴 오버레이 (실측: allMenu 1300px 센터, 타이틀 35/500, dep2 20px)
+   ============================================================ */
+.allMenuWrap{ display:none; width:100%; height:100vh; position:fixed; left:0; top:0; background:#fff; }
+.allMenuWrap.active{ display:block; z-index:9999; }
+.allMenuWrap .allMenuHeader{
+  display:flex; position:absolute; left:0; top:0; justify-content:space-between;
+  align-items:center; width:100%; height:100px;
+}
+.allMenuWrap .allMenuHeader .logo img{ height:26px; width:auto; }
+.allMenuWrap .allMenuHeader .contactBtn{ font-size:17px; margin-right:61px; }
+/* 원본은 7그룹 1행 — 하오웹은 9그룹이라 2행으로 접히고 세로로 넘쳐 스크롤을 허용(보고 대상) */
+.allMenuWrap .allMenu{
+  width:1300px; max-width:100%; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  max-height:calc(100vh - 220px); overflow-y:auto;
+}
+.allMenuWrap .allMenu > ul{ display:flex; justify-content:space-between; color:#a5a5a5; flex-wrap:wrap; row-gap:34px; column-gap:48px; }
+.allMenuWrap .allMenu > ul > li{ flex-shrink:0; }
+.allMenuWrap .allMenu > ul > li > span{
+  /* 원본 실측은 35px 이지만 세영 지시로 줄였다(2026-08-25). 위 여백 30 은 hover 물결이
+     들어가던 자리라, 물결을 지우면서 같이 줄였다. */
+  display:block; font-size:28px; font-weight:500; padding:10px 0 32px; position:relative;
+  transition:.3s ease; color:#606060;
+}
+.allMenuWrap .allMenu > ul > li:hover > span{ color:var(--brand); }
+.allMenuWrap .allMenu .dep2{ font-size:20px; }
+.allMenuWrap .allMenu .dep2 li{ margin-bottom:11px; transition:.3s ease; }
+/* ⭐ 2026-08-26 세영 — 헤더 2뎁스와 같게 통일했다. 밑줄(레드 20%, height 7)을 걷어내고
+   글자만 포인트 컬러로 바꾼다.
+   ⚠ 원래는 `color:#000; font-weight:700` 이었는데 굵기가 바뀌면 글자 폭이 달라져
+     옆 항목이 밀린다 — 색만 바꾼다. */
+.allMenuWrap .allMenu .dep2 a{ position:relative; white-space:nowrap; transition:color .3s ease; }
+.allMenuWrap .allMenu .dep2 li a:hover{ color:var(--brand); }
+
+/* 원형 링 (실측: 576px, 4개 링 회전) */
+
+/* 버블 (원본 키프레임 값 그대로) */
+.bubbleBg{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); }
+.bubbleBg span{ border-radius:50%; position:absolute; transform:translate(-50%,-50%); opacity:0; }
+.bubbleBg .bb1{ background:#cddc39; animation:bb1 3s cubic-bezier(.25,1,.5,1) infinite; }
+.bubbleBg .bb2{ background:#03a9f4; animation:bb2 2s cubic-bezier(.25,1,.5,1) 2s infinite; }
+.bubbleBg .bb3{ background:#8bc34a; animation:bb3 5s cubic-bezier(.25,1,.5,1) 1s infinite; }
+.bubbleBg .bb4{ background:#8bc34a; animation:bb4 4s cubic-bezier(.25,1,.5,1) infinite; }
+.bubbleBg .bb5{ background:#2196f3; animation:bb5 6s cubic-bezier(.25,1,.5,1) 1.5s infinite; }
+.bubbleBg .bb6{ background:#8bc34a; animation:bb6 4s cubic-bezier(.25,1,.5,1) .5s infinite; }
+.bubbleBg .bb7{ background:#03a9f4; animation:bb7 5s cubic-bezier(.25,1,.5,1) infinite; }
+.bubbleBg .bb8{ background:#2196f3; animation:bb8 3s cubic-bezier(.25,1,.5,1) 2s infinite; }
+.bubbleBg .bb9{ background:#cddc39; animation:bb9 3s cubic-bezier(.25,1,.5,1) 1s infinite; }
+.bubbleBg .bb10{ background:#03a9f4; animation:bb10 6s cubic-bezier(.25,1,.5,1) 3s infinite; }
+.bubbleBg .bb11{ background:#8bc34a; animation:bb5 4s cubic-bezier(.25,1,.5,1) 1s infinite; }
+.bubbleBg .bb12{ background:#cddc39; animation:bb1 5s cubic-bezier(.25,1,.5,1) 5s infinite; }
+.bubbleBg .bb13{ background:#03a9f4; animation:bb7 9s cubic-bezier(.25,1,.5,1) 2s infinite; }
+.bubbleBg .bb14{ background:#cddc39; animation:bb4 7s cubic-bezier(.25,1,.5,1) 4s infinite; }
+@keyframes bb1{ 0%{width:0;height:0;right:-50%;top:-50%;opacity:1} 95%{opacity:0} 100%{width:43px;height:43px;right:55vw;top:33vh} }
+@keyframes bb2{ 0%{width:0;height:0;left:-50%;top:-50%;opacity:1} 95%{opacity:0} 100%{width:25px;height:25px;left:23vw;top:35vh} }
+@keyframes bb3{ 0%{width:0;height:0;right:-50%;bottom:-50%;opacity:1} 95%{opacity:0} 100%{width:55px;height:55px;right:20vw;bottom:30vh} }
+@keyframes bb4{ 0%{width:0;height:0;left:-50%;bottom:-50%;opacity:1} 95%{opacity:0} 100%{width:42px;height:42px;left:40vw;bottom:10vh} }
+@keyframes bb5{ 0%{width:0;height:0;right:-50%;top:-50%;opacity:1} 95%{opacity:0} 100%{width:20px;height:20px;right:35vw;top:40vh} }
+@keyframes bb6{ 0%{width:0;height:0;right:-50%;bottom:-50%;opacity:1} 95%{opacity:0} 100%{width:14px;height:14px;right:45vw;bottom:20vh} }
+@keyframes bb7{ 0%{width:0;height:0;left:-50%;bottom:-50%;opacity:1} 95%{opacity:0} 100%{width:43px;height:43px;left:53vw;bottom:38vh} }
+@keyframes bb8{ 0%{width:0;height:0;left:-50%;top:-50%;opacity:1} 95%{opacity:0} 100%{width:33px;height:33px;left:20vw;top:25vh} }
+@keyframes bb9{ 0%{width:0;height:0;right:-50%;top:-50%;opacity:1} 95%{opacity:0} 100%{width:49px;height:49px;right:10vw;top:35vh} }
+@keyframes bb10{ 0%{width:0;height:0;left:-50%;bottom:-50%;opacity:1} 95%{opacity:0} 100%{width:38px;height:38px;left:45vw;bottom:40vh} }
+
+/* ============================================================
+   비주얼(히어로) — 실측: pt194, gap 78.7, tit-box 1400×20vh,
+   타이틀 60/68/900, 서브 20/300 #606060, 박스 40vh radius 214
+   ============================================================ */
+section.visual{ height:100vh; }
+section.visual#mv-ix{
+  position:relative; display:flex; flex-direction:column; gap:78.7px;
+  width:100%; height:100vh; background:#fff; padding-top:194px; overflow:hidden; z-index:30 !important;
+}
+section.visual#mv-ix .tit-box{ width:1400px; height:20vh; margin:0 auto; }
+section.visual#mv-ix .tit-box .tit{ position:relative; }
+section.visual#mv-ix .tit-box .tit .tit__header{
+  font-size:60px; line-height:68px; font-weight:900; text-align:left; color:#000; display:block;
+}
+section.visual#mv-ix .tit-box .tit .tit__des{
+  font-size:20px; font-weight:300; color:#606060; line-height:130%; margin-top:22px;
+}
+
+section.visual#mv-ix .mv-ix_visual_wrap{ height:40vh; }
+section.visual .s-inner{ width:1400px; position:relative; margin-left:auto; margin-right:auto; }
+section.visual#mv-ix .mv-ix_visual_box{
+  width:100%; height:40vh; border-radius:214px; position:absolute; left:50%; top:0; z-index:5;
+  margin:0 auto; transform:translateX(-50%); overflow:hidden;
+  transition:width .4s .4s, height .4s, top .4s, left .4s .4s, transform .4s .4s, border-radius .2s;
+}
+section.visual#mv-ix .mv-ix_visual_box.on{
+  width:100vw !important; height:100vh; left:50%; top:0; border-radius:0; transform:translateX(-50%); margin:0;
+  transition:width .4s, height .4s .4s, top .4s .4s, border-radius .2s .8s, box-shadow .2s .4s;
+  transition-timing-function:ease-in-out;
+}
+section.visual#mv-ix .mv-ix_visual_box.stop{ transition:all 0s; }
+section.visual#mv-ix .mv-ix_visual{
+  width:100vw; height:100vh; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  overflow:hidden; background:#000;
+}
+section.visual .txt-video-wrap{ position:relative; color:#fff; width:100%; }
+section.visual .txt-video-wrap .txt-wrap{
+  position:absolute; left:0; bottom:0; width:100%; padding:0 120px 53px; opacity:0;
+  transition:opacity .3s; height:100vh; z-index:3;
+}
+section.visual#mv-ix .mv-ix_visual_box.stop .txt-wrap{ opacity:1; }
+section.visual .txt-video-wrap .txt-wrap .txt-wrap-inner{
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:1400px;
+}
+section.visual .txt-video-wrap .txt-wrap .txt-video__tit{
+  font-size:80px; line-height:92px; font-weight:900; margin-bottom:27px; text-align:center;
+}
+section.visual .txt-video-wrap .txt-wrap .txt-video__des{
+  text-align:center; font-size:20px; line-height:130%; font-weight:400;
+}
+section.visual .txt-video-wrap .video-wrap{ position:relative; width:100%; height:100vh; }
+/* 히어로 사진 — 기존 하오웹(design-preview) `.hero__img` 실측 이식
+   실측: object-fit cover · inset 0 · 사진 2400x1600
+   스크림 실측: linear-gradient(rgba(16,16,16,.72) 0%, .82 34%, .82 62%, .74 100%)
+   ⚠ 확대 박스 안을 채우므로 영상과 같은 규격(100% x 100vh)을 쓴다.
+   ⚠ z-index 는 사진 1 · 스크림 2 · 글(.txt-wrap) 3 순서다. 스크림을 3 으로 두면 글을 덮는다. */
+section.visual .txt-video-wrap .video-wrap .hero-still{
+  width:100%; height:100vh; object-fit:cover; object-position:50% 50%;
+  position:absolute; left:0; top:0; z-index:1;
+}
+section.visual .txt-video-wrap .video-wrap .hero-scrim{
+  position:absolute; inset:0; z-index:2; pointer-events:none;
+  background:linear-gradient(rgba(16,16,16,.72) 0%, rgba(16,16,16,.82) 34%,
+                             rgba(16,16,16,.82) 62%, rgba(16,16,16,.74) 100%);
+  /* ⚠ 펼치기 전에는 글이 박스 안에 없다(제목은 위쪽 흰 바탕에 있다). 그때까지 스크림을 씌우면
+     사진만 칙칙해진다 — 40vh 창에서는 보케만 보여 무엇을 찍은 건지 알 수 없었다.
+     펼쳐져 흰 글자가 올라올 때 맞춰 어두워지게 한다. */
+  opacity:0; transition:opacity .4s ease-in-out;
+}
+section.visual#mv-ix .mv-ix_visual_box.on .hero-scrim{ opacity:1; }
+
+/* ============================================================
+   GSAP 핀 구간 (실측: 100vh 핀, con2 408×271 → 풀사이즈)
+   ============================================================ */
+/* 핀 스페이서가 마진을 복제할 때 .container 의 !important 마진과 겹쳐
+   이중 오프셋이 생긴다 → 핀 래퍼는 풀폭·마진 0 (원본도 풀폭 래퍼) */
+.container.mainCon-gsap-wrap{ height:100vh; width:100% !important; margin-left:0 !important; margin-right:0 !important; }
+.main-con1{ width:100%; display:flex; justify-content:center; }
+.mainCon .main-con1 .inner{ width:1400px; position:relative; margin:170px 0; display:flex; align-items:start; }
+.mainCon .main-con1 .inner .text-banner{ flex:1 1 auto; height:615px; }
+.mainCon .main-con1 .inner .text-banner .bluetext{ margin-bottom:22px; }
+.mainCon .main-con1 .inner .text-banner .txt2{ margin-bottom:26px; }
+.mainCon .main-con1 .inner .text-banner .button{ margin-top:56px; }
+.mainCon .main-con1 .inner .suffix{ position:relative; padding-right:93px; padding-bottom:55px; }
+.mainCon .main-con1 .inner .suffix .img-banner img{ max-width:560px; }
+.mainCon .main-con1 .inner .bottom-text{
+  position:absolute; font-size:164px; line-height:202px; color:#faf7fa; font-weight:900; z-index:-1; bottom:0;
+}
+
+.mainCon .main-con2{
+  width:100%; position:absolute; color:#fff; background-color:#000; height:100%; top:0; overflow:hidden;
+}
+/* ⚠ 2026-08-27 세영: 「버튼을 차례로 누르면 배경 이미지가 왜곡」.
+   원인은 `transition:.5s`(전체 속성) — background-image 에도 걸려 크롬이 두 사진을
+   크로스페이드로 섞는데, 그 0.5초 동안 **비율이 다른 두 이미지의 cover 가 충돌**해
+   사진이 늘어나 보였다. 전환은 아래 .business-bg__fade(불투명도만) 가 맡는다. */
+.mainCon .main-con2 .business-bg{
+  position:absolute; inset:0; z-index:1; background-size:cover; background-position:center;
+  background-repeat:no-repeat;
+}
+.business-bg__fade{
+  position:absolute; inset:0; background-size:cover; background-position:center;
+  background-repeat:no-repeat; opacity:0; transition:opacity .5s ease;
+}
+/* 원본 배경 이미지들은 어두운 사진이라 오버레이가 없다 — 하오웹 사진은 밝아서
+   흰 글자 대비 확보용 오버레이를 얹었다(이식 조정 사항, 보고 대상) */
+.mainCon .main-con2 .business-bg::after{ content:''; position:absolute; inset:0; background:rgba(0,0,0,.62); }
+.mainCon .main-con2 .container{ position:relative; z-index:2; width:1400px; }
+.mainCon .main-con2 .container .inner{ opacity:0; display:flex; flex-direction:column; justify-content:center; }
+.mainCon .main-con2 .text-banner{ margin-bottom:50px; }
+.mainCon .main-con2 .text-banner .bluetext{ color:#fff; font-size:19px; margin-bottom:26px; }
+.mainCon .main-con2 .text-banner .txt2{ font-size:50px; line-height:130%; font-weight:900; }
+.mainCon .main-con2 .business-wrap{ display:flex; gap:120px; }
+.mainCon .main-con2 .btn-area{ flex-shrink:0; }
+.mainCon .main-con2 .btn-area ul li{ margin:18px 0 0; }
+.mainCon .main-con2 .btn-area ul li:first-child{ margin:0; }
+.mainCon .main-con2 .btn-area ul li a{
+  padding:0 20px; line-height:44px; border-radius:500px; cursor:pointer; transition:.2s;
+  font-size:15px; color:#fff; display:inline-block; background-color:rgba(255,255,255,.1);
+}
+.mainCon .main-con2 .btn-area ul li.active a{ background:var(--brand); }
+.mainCon .main-con2 .business-swiper{
+  padding:0 0 30px; flex:1; min-width:0; clip-path:inset(0 -99999px 0 -50px); position:relative;
+}
+.mainCon .main-con2 .business-swiper .swiper-slide{
+  background:rgba(255,255,255,.18); backdrop-filter:blur(10px); padding:30px; min-height:350px;
+  transition:.3s ease; width:496px !important;
+}
+.mainCon .main-con2 .business-swiper .swiper-slide .title{ font-size:28px; font-weight:700; margin-bottom:13px; }
+.mainCon .main-con2 .business-swiper .swiper-slide .dsec{ font-size:16px; line-height:150%; margin-bottom:62px; min-height:72px; }
+.mainCon .main-con2 .business-swiper .swiper-slide .img-banner{
+  position:relative; width:100%; height:254px; background:#fff; border-radius:10px; overflow:hidden;
+}
+.mainCon .main-con2 .business-swiper .swiper-slide .img-banner img{
+  width:100%; height:100%; object-fit:cover;
+}
+.mainCon .main-con2 .business-swiper .swiper-slide:hover{ background-color:var(--brand); }
+.mainCon .main-con2 .business-swiper .swiper-slide:hover .title{ position:relative; }
+.mainCon .main-con2 .business-swiper .swiper-slide:hover .title:after{
+  content:''; position:absolute; right:0; width:30px; height:30px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M8 22L22 8M22 8H11M22 8v11' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/cover no-repeat;
+}
+/* ⚠ 2026-08-27 세영: 「카드들도 끊김 없이 흐르도록」. Swiper 대신 rAF 마퀴로 돌린다.
+   ⚠ 칸 사이 간격은 Swiper 의 `spaceBetween:30` 이 margin 으로 주던 값이다. Swiper 를
+     걷어냈으니 여기서 직접 준다 — 빠뜨리면 카드가 딱 붙어 한 덩어리로 보인다. */
+.mainCon .main-con2 .business-swiper .swiper-wrapper{ gap:30px; }
+.mainCon .main-con2 .business-swiper .swiper-scrollbar{
+  position:absolute; left:0; right:50px; bottom:0; height:4px; background:rgba(255,255,255,.15); border-radius:2px;
+}
+.mainCon .main-con2 .business-swiper .swiper-scrollbar .swiper-scrollbar-drag{ background:rgba(255,255,255,.5); border-radius:2px; }
+.mainCon .main-con2 .slide-wrap{ display:none; }
+.mainCon .main-con2 .slide-wrap.active{ display:block; }
+
+/* ============================================================
+   con3 — 좌측 이미지 clipPath 와이프 + 우측 링크 리스트 (실측)
+   ============================================================ */
+.mainCon .main-con3{ position:relative; }
+.mainCon .main-con3 .inner{ display:flex; align-items:center; position:relative; }
+.mainCon .main-con3 .inner .mask_trigger{
+  position:absolute; left:0; top:0; width:100%; height:1px; opacity:0; visibility:hidden;
+}
+.mainCon .main-con3 .inner .left{ width:50%; }
+/* ⚠ 2026-08-27 세영: 「AEO·GEO 호버했을때 SEO처럼 이미지 모션」.
+   display:none↔block 은 모션 없이 뚝 바뀐다. 이미지를 한 칸에 겹쳐 두고(grid 1/1)
+   켜지는 것이 **클립 와이프(왼→오)** 로 덮으며 나타나게 한다 — 첫 로드의 GSAP 와이프와
+   같은 인상. 꺼진 것은 밑에 남아 있어 전환 중 빈 바탕이 비치지 않는다. */
+.mainCon .main-con3 .inner .left .list{ display:grid; }
+.mainCon .main-con3 .inner .left .list li{
+  grid-area:1 / 1; display:block; z-index:1;
+  clip-path:inset(0 100% 0 0);
+  transition:clip-path .8s cubic-bezier(.4,0,.2,1);
+}
+.mainCon .main-con3 .inner .left .list li.on{ z-index:2; clip-path:inset(0 0% 0 0); }
+/* 원본 이미지는 960×980 세로형이 섹션 높이를 만든다 — 하오웹 사진(가로형)을
+   같은 비율로 크롭해 레퍼런스 지오메트리를 유지 */
+.mainCon .main-con3 .inner .left .list li img{ width:100%; aspect-ratio:960/980; object-fit:cover; }
+.mainCon .main-con3 .inner .right{ width:50%; margin:auto; }
+.mainCon .main-con3 .inner .right .right-box{ max-width:542px; margin:0 auto; }
+/* ⚠ 원본 파나시아 실측은 193px 이지만 그쪽은 제목이 짧다. 우리 제목은 네 줄이라
+   그대로 두니 제목과 목록 사이가 휑했다(2026-08-26 세영 「간격이 너무 떨어졌어」). */
+.mainCon .main-con3 .inner .link-list{ margin:64px 0 0; }
+.mainCon .main-con3 .inner .link-list li a{
+  position:relative; display:block; font-size:30px; font-weight:700; color:#6e6a60;
+  padding:24px 0; border-bottom:1px solid #d9d9d9;
+}
+.mainCon .main-con3 .inner .link-list li a:after{
+  content:''; position:absolute; right:0; top:36px; width:30px; height:30px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M8 22L22 8M22 8H11M22 8v11' stroke='%23a4a4a4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/cover no-repeat;
+}
+.mainCon .main-con3 .inner .link-list li:hover a{ color:var(--brand); }  /* 2026-08-28 세영: 호버는 포인트 컬러 */
+.mainCon .main-con3 .inner .link-list li:hover a:after{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M8 22L22 8M22 8H11M22 8v11' stroke='%230000fa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   con4 — 센터 확대 슬라이더 (실측: pt150 pb100, 카드 432, active scale 1.1)
+   ============================================================ */
+.mainCon .main-con4{ background-color:#f1f4f9; padding-top:150px; padding-bottom:100px; }
+.mainCon .main-con4 .title-wrap{ display:flex; align-items:center; margin-bottom:20px; }
+.mainCon .main-con4 .title-wrap .txt2{ flex:1 1 auto; margin-bottom:0; }
+.mainCon .main-con4 .title-wrap .txt2 span{ color:var(--brand); }
+.mainCon .main-con4 .tag{
+  display:inline-block; border-radius:500px; font-size:16px; font-weight:700; line-height:32px; padding:0 20px;
+}
+.mainCon .main-con4 .tag.brand-tag{ background-color:var(--brand); color:#fff; }
+.mainCon .main-con4 .tag.gray-tag{ background-color:#c0c0c0; color:#fff; }
+/* Swiper 기본 파란 화살표(::after) 제거 — 커스텀 아이콘만 사용 */
+.swiper-button-next::after, .swiper-button-prev::after{ display:none; }
+.mainCon .main-con4 .event-slide{ position:relative; }
+.mainCon .main-con4 .event-slide .event-slide-inner{ overflow:hidden; }
+.event-slide .swiper-wrapper{ height:600px; align-items:center; }
+.event-slide .swiper-slide{ height:auto; align-items:center; width:auto; }
+.mainCon .main-con4 .event-slide .swiper-slide .card{ width:432px; box-shadow:0 0 20px 0 rgba(0,0,0,.12); }
+.event-slide .img-banner img{ max-height:327px; width:100%; object-fit:cover; }
+.mainCon .main-con4 .event-slide .swiper-slide .card .text-banner{ background-color:#fff; padding:24px 34px; }
+.mainCon .main-con4 .event-slide .swiper-slide .card .text-banner .top{ display:flex; align-items:center; gap:10px; }
+.mainCon .main-con4 .event-slide .swiper-slide .card .text-banner .top .title{
+  font-size:20px; line-height:27px; font-weight:700;
+}
+.mainCon .main-con4 .event-slide .swiper-slide .card .text-banner .date-wrap{ padding-top:16px; }
+.mainCon .main-con4 .event-slide .swiper-slide .card .text-banner .date-wrap li{
+  font-size:16px; line-height:150%; font-weight:400; color:#606060; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.mainCon .main-con4 .event-slide .swiper-slide-active{ transform:scale(1.1); z-index:10; }
+.mainCon .main-con4 .event-slide .swiper-button-next,
+.mainCon .main-con4 .event-slide .swiper-button-prev{
+  position:absolute; top:50%; transform:translateY(-50%); width:50px; height:50px; cursor:pointer; z-index:11;
+  background:center/cover no-repeat;
+}
+.mainCon .main-con4 .event-slide .swiper-button-next{
+  right:-77px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50' fill='none'%3E%3Ccircle cx='25' cy='25' r='24' stroke='%230000fa' stroke-width='1.6'/%3E%3Cpath d='M21 15l10 10-10 10' stroke='%230000fa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+}
+.mainCon .main-con4 .event-slide .swiper-button-prev{
+  left:-77px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50' fill='none'%3E%3Ccircle cx='25' cy='25' r='24' stroke='%230000fa' stroke-width='1.6'/%3E%3Cpath d='M29 15L19 25l10 10' stroke='%230000fa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+}
+.mainCon .main-con4 .event-slide .swiper-button-next.swiper-button-disabled{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50' fill='none'%3E%3Ccircle cx='25' cy='25' r='24' stroke='%23c0c0c0' stroke-width='1.6'/%3E%3Cpath d='M21 15l10 10-10 10' stroke='%23c0c0c0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+}
+.mainCon .main-con4 .event-slide .swiper-button-prev.swiper-button-disabled{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50' fill='none'%3E%3Ccircle cx='25' cy='25' r='24' stroke='%23c0c0c0' stroke-width='1.6'/%3E%3Cpath d='M29 15L19 25l10 10' stroke='%23c0c0c0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   con5 — 무한 마키 카드 (실측: pt150 pb150, 카드 394, gap 30)
+   ============================================================ */
+.mainCon .main-con5{ padding-top:150px; padding-bottom:150px; }
+.mainCon .main-con5 .bluetext, .mainCon .main-con5 .txt2{ text-align:center; }
+.mainCon .main-con5 .txt2{ margin-bottom:50px; }
+.mainCon .main-con5 .txt2 span{ color:var(--brand); }
+.mainCon .main-con5 .news-swiper{ overflow:hidden; }
+.mainCon .main-con5 .news-swiper .swiper-wrapper{ display:flex; gap:30px; will-change:transform; }
+.mainCon .main-con5 .news-swiper .swiper-slide{ width:auto; flex-shrink:0; }
+.mainCon .main-con5 .news-swiper .swiper-slide .card{ padding:36px 19px; max-width:394px; width:394px;
+  border-radius:var(--r-card); overflow:hidden; }
+.mainCon .main-con5 .news-swiper .swiper-slide .card .top-content{ padding:0 10px; }
+.mainCon .main-con5 .news-swiper .swiper-slide .card .tag{ display:inline-block; font-size:16px; font-weight:700; padding-bottom:16px; }
+.mainCon .main-con5 .news-swiper .swiper-slide .card .title{
+  font-size:22px; font-weight:700; line-height:130%; margin-bottom:16px; height:60px;
+  text-overflow:ellipsis; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+}
+.mainCon .main-con5 .news-swiper .swiper-slide .card .content{
+  font-size:16px; font-weight:400; line-height:27px; color:#606060; margin-bottom:40px;
+  text-overflow:ellipsis; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical;
+}
+.mainCon .main-con5 .news-swiper .swiper-slide .card .img-banner{ position:relative; height:197px; overflow:hidden; }
+.mainCon .main-con5 .news-swiper .swiper-slide .card .img-banner img{
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:100%; height:100%; object-fit:cover;
+}
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+1) .card{ background-color:#f1f4f9; }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+1) .card .tag{ color:var(--brand); }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+2) .card{ background-color:#f1f7ed; }
+/* ⚠ #86bd64 는 연한 초록 바탕(#f1f7ed)에서 대비 2.03 이라 태그가 흐려 안 읽혔다
+   (2026-08-26). 같은 계열을 유지하되 4.5:1 을 넘도록 낮춘다. */
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+2) .card .tag{ color:#3f7a1f; }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+3) .card{ background-color:#fcf7e8; }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+3) .card .tag{ color:#8a6500; }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+4) .card{ background-color:#fff5fd; }
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+4) .card .tag{ color:#d42a2a; }
+.news-scrollbar{ display:none; height:4px; margin-top:14px; background:rgba(0,0,0,.12); position:relative; }
+.news-scrollbar__thumb{
+  position:absolute; left:0; top:0; height:100%; width:40px; background:var(--brand);
+  border-radius:999px; cursor:grab;
+}
+
+/* ============================================================
+   FOOTER (실측: h417 pt70 #f9f9f9, 메시지 28px, em 33/700)
+   ============================================================ */
+/* ⚠ 2026-08-27 세영: 「라인에 글자가 너무 딱 붙었어」. 원본 파나시아 실측값 417px 은
+   푸터 목록이 짧았을 때의 높이다. 사업자 정보(3줄)를 넣으면서 목록이 길어졌는데,
+   1600px 초과에서는 `.ftList` 가 absolute 라 **부모 높이를 밀지 못한다** — 그래서
+   구분선(`.copyright`, bottom:0)이 주소 위로 86px 파고들었다.
+   1600 이하에서는 `position:static` 이 되어 저절로 밀리므로 이 값이 쓰이지 않는다. */
+#footer{ height:543px; padding-top:70px; position:relative; z-index:9; background:#f9f9f9; }
+#footer .topBtn{ position:absolute; right:76px; top:-48px; }
+#footer .topBtn svg{ display:block; }
+#footer .ftMain p{ font-size:28px; margin-bottom:48px; }
+#footer .ftMain p em{ color:var(--brand); font-size:33px; font-weight:700; }
+#footer .ftList{ position:absolute; right:0; top:0; display:flex; color:#323232; }
+#footer .ftList li:not(:first-child){ margin-left:96px; }
+#footer .ftList li *{ display:block; }
+#footer .ftList li span{ font-size:14px; font-weight:700; color:#b2b2b2; margin-bottom:8px; }
+#footer .ftList li > span{ margin-bottom:12px; }
+#footer .ftList li > a{ line-height:26px; }
+#footer .ftList li div{ margin-bottom:15px; }
+#footer .ftList li:last-child{ text-align:right; }
+#footer .ftList li:last-child a:first-child{ font-weight:700; }
+#footer .copyright{
+  display:flex; justify-content:space-between; align-items:center; width:100%; height:75px;
+  position:absolute; left:0; bottom:0; border-top:1px solid rgba(0,0,0,.1);
+}
+#footer .copyright p{ opacity:.3; }
+/* ⚠ `width:129px` 는 원본 파나시아 로고 실측값이다. 하오웹 로고는 비율이 달라서(원본 107x60)
+   그 폭을 주면 높이가 72 가 되고, 75px 짜리 copyright 줄 안에 위아래 1.5px 만 남아
+   **바닥에 잘린 것처럼** 보인다(2026-08-26 세영 지적). 게다가 1.2배 확대라 흐릿해진다.
+   → 높이로 잡아 원본 크기 안에 두고 위아래 여백을 확보한다. */
+#footer .copyright img{ width:auto; height:48px; }
+
+/* ============================================================
+   플로팅 CTA (원본 chatbotbox 배치 실측: fixed right 4 bottom 40, w122)
+   ============================================================ */
+.chatbotbox{ position:fixed; right:4px; bottom:40px; width:122px; z-index:998; }
+.chatbotbox .bubble{ text-align:center; font-size:12px; position:relative; margin-bottom:12px; display:none; }
+.chatbotbox .bubble.open{ display:block; }
+.chatbotbox .bubble::after{
+  content:''; position:absolute; display:block; bottom:-9px; left:50%; transform:translateX(-50%);
+  width:0; height:0; border-left:6px solid transparent; border-right:6px solid transparent;
+  border-top:9px solid var(--brand-tint);
+}
+.chatbotbox .bubble .bubble_box{ background:var(--brand-tint); border-radius:10px; padding:20px 10px; }
+.chatbotbox .bubble .bubble_box p{ padding-bottom:6px; line-height:1.4; }
+.chatbotbox .bubble .bubble_box p:nth-child(1){ font-weight:800; color:#00006e; }
+.chatbotbox .bubble .bubble_box .chatbot_btn{ font-weight:800; background:var(--brand); border-radius:var(--r-btn); color:#fff; padding:6px 0; }
+.chatbotbox .bubble .bubble_box .chatbot_btn a{ color:#fff; }
+.chatbotbox .chatbot_pan{ margin:12px auto 0; cursor:pointer; width:80px; }
+.chatbotbox .chatbot_pan .pan-circle{
+  width:80px; height:80px; border-radius:50%; background:#fff; border:1px solid rgba(0,0,0,.08);
+  box-shadow:0 6px 18px rgba(0,0,0,.12); display:flex; align-items:center; justify-content:center;
+}
+.chatbotbox .chatbot_pan .pan-circle img{ width:56px; }
+
+/* ============================================================
+   하오웹 메인 콘텐츠 전량 복원 섹션 (2026-08-25 세영 확정)
+   — 새 값 없이 파나시아 실측 토큰만 재사용:
+     txt2 50/800·bluetext 16/700·txt3 18·컨테이너 1400·pt150/pb150
+     카드 그림자 0 0 20 rgba(0,0,0,.12)·pill lh44 r500·행 링크 30/700·워드 164/202
+   ============================================================ */
+.hw-sec{ padding:150px 0; }
+.hw-sec--dark{ background:#000; color:#fff; padding:150px 0 100px; }
+.hw-sec--gray{ background:#f1f4f9; }
+.hw-sec .bluetext{ margin-bottom:14px; }
+.hw-sec .txt2{ font-size:50px; font-weight:800; line-height:130%; margin-bottom:22px; }
+.hw-sec .txt3{ font-size:18px; color:#606060; line-height:1.45; }
+.hw-sec--dark .txt3{ color:rgba(255,255,255,.75); }
+.hw-btns{ display:flex; gap:12px; margin-top:48px; flex-wrap:wrap; }
+
+/* (복원 1) 핀 직후 다크 연속 — 제작 이후 단계 + 4서비스 + 실적 각주 */
+.hw-after .hw-steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:30px; margin-top:64px; }
+.hw-after .hw-step .no{ font-size:16px; font-weight:700; color:var(--brand); display:block; margin-bottom:13px; }
+.hw-after .hw-step .t{ font-size:28px; font-weight:700; margin-bottom:13px; }
+.hw-after .hw-step .d{ font-size:16px; line-height:150%; color:rgba(255,255,255,.75); }
+/* 2026-08-28 세영 — 01~04 카드에 사진(studio s009·s042·s020 / design d126, 메인 미사용분).
+   ⚠ 첫 시안(카드 상단 160px 밴드)은 세로 원본이 뭉텅 잘려 피사체가 안 읽혔다(세영 지적).
+   카드에는 사진만 정사각 cover로 담고, 번호·제목·설명은 카드 아래에 둔다.
+   호버 모션(리프트+그림자)은 사진 카드가 받는다 — biz-incl 문법 유지. */
+.hw-after .hw-step__img{
+  aspect-ratio:1/1; margin:0 0 24px; border-radius:var(--r-card); overflow:hidden;
+  box-shadow:0 0 20px 0 rgba(0,0,0,.08);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.hw-after .hw-step__img img{ width:100%; height:100%; object-fit:cover; display:block; }
+.hw-after .hw-step:hover .hw-step__img{ transform:translateY(-6px); box-shadow:0 14px 30px 0 rgba(0,0,0,.35); }
+/* 이미지 없는 스텝(아랫줄 4서비스)은 8:2 재배분 때의 흰 카드 그대로 —
+   위 규칙을 사진 카드로 바꾸면서 함께 지워졌던 것을 :has 스코프로 복원 */
+.hw-after .hw-step:not(:has(.hw-step__img)){
+  background:#fff; color:#0b1026; border-radius:var(--r-card); padding:30px 28px;
+  box-shadow:0 0 20px 0 rgba(0,0,0,.08);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.hw-after .hw-step:not(:has(.hw-step__img)):hover{ transform:translateY(-6px); box-shadow:0 14px 30px 0 rgba(0,0,0,.16); }
+.hw-after .hw-step:not(:has(.hw-step__img)) .t{ color:#0b1026; }
+.hw-after .hw-step:not(:has(.hw-step__img)) .d{ color:#555; }
+.hw-after .hw-note{ font-size:18px; line-height:1.45; margin-top:64px; color:rgba(255,255,255,.85); }
+.hw-after .hw-note b{ color:#fff; font-weight:700; }
+
+
+/* 업종별도 같은 와이프 전환(위 con3 주석 참고) */
+
+
+/* (복원 6) 리뉴얼 — 강조문 25/700(원본 dep2Tit 타이포) */
+.hw-renewal .bigsay{ font-size:25px; font-weight:700; margin-top:48px; }
+.hw-renewal .bigsay-sub{ font-size:18px; color:#606060; line-height:1.45; margin-top:13px; }
+
+/* (복원 7) SEO·AEO·GEO 상세 — pill 탭(파나시아 btn-area 문법 라이트) + 패널 */
+.hw-viz{ margin-top:80px; }
+.hw-viz .viz-tabs{ display:flex; gap:12px; flex-wrap:wrap; }
+.hw-viz .viz-tabs button{
+  padding:0 20px; line-height:44px; border-radius:500px; font-size:15px; font-weight:700;
+  background:#f1f4f9; color:#000; transition:.2s;
+}
+.hw-viz .viz-tabs button.active{ background:var(--brand); color:#fff; }
+.hw-viz .viz-tabs button i{ font-weight:400; color:inherit; opacity:.7; margin-left:6px; }
+.hw-viz .viz-panel{ display:none; margin-top:40px; }
+.hw-viz .viz-panel.active{ display:block; }
+.hw-viz .viz-cap{ font-size:16px; font-weight:700; color:#606060; margin-bottom:24px; }
+.hw-viz .viz-node{ border:1px solid #eaeaea; padding:20px 30px; margin-bottom:10px; }
+.hw-viz .viz-node span{ display:inline-block; font-size:14px; font-weight:700; color:var(--brand); margin-right:14px; }
+.hw-viz .viz-node b{ font-size:18px; font-weight:700; }
+.hw-viz .viz-node em{ font-size:16px; color:#606060; margin-left:10px; }
+.hw-viz .viz-node p{ font-size:16px; color:#606060; line-height:150%; margin-top:8px; }
+.hw-viz .viz-from{ font-size:16px; color:#606060; line-height:150%; margin-top:16px; }
+
+/* (복원 8) 자료가 없어도 — 풀폭 이미지 clipPath 와이프 재사용 */
+.hw-reveal .photo{ margin-top:64px; }
+.hw-reveal .photo img{ width:100%; height:70vh; object-fit:cover; }
+.hw-reveal .flow{ display:flex; gap:8px; margin-bottom:24px; flex-wrap:wrap; }
+.hw-reveal .flow span{
+  display:inline-block; border:1px solid #eaeaea; border-radius:500px; font-size:14px;
+  line-height:30px; padding:0 16px; color:#606060;
+}
+.hw-reveal .flow span:not(:last-child)::after{ content:'→'; margin-left:8px; color:#c4c4c4; }
+
+/* (복원 9) How We Build 4단계 */
+.hw-build .hw-steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:30px; margin-top:64px; }
+.hw-build .hw-step{ border-top:1px solid #d9d9d9; padding-top:24px; }
+.hw-build .hw-step .no{ font-size:16px; font-weight:700; color:var(--brand); display:block; margin-bottom:13px; }
+.hw-build .hw-step .t{ font-size:20px; font-weight:700; margin-bottom:13px; }
+.hw-build .hw-step .d{ font-size:16px; color:#606060; line-height:150%; }
+.hw-build .hw-step .out{ font-size:14px; color:#a4a4a4; margin-top:16px; line-height:150%; }
+.hw-build .hw-step .out i{ font-weight:700; margin-right:8px; }
+
+/* (복원 10) 플랜 3종 — 카드 그림자·패딩 실측 문법 */
+.hw-plans .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; margin-top:80px; }
+/* 2026-08-27 세영: webseller.co.kr/service/seo 요금 카드 실측 이식.
+   실측: 카드 radius 16 · pad 40/30 · 그림자 0 4 30 rgba(0,0,0,.1) · 추천 2px 테두리 ·
+   배지 13/700 대문자 자간2 #999 · 가격 32/800(그라데이션→우리는 브랜드 단색) ·
+   설명 14 #888 · 리스트 6px 0, 들여쓰기 20, ✔ 브랜드 / 미포함 × #ccc · 버튼 풀폭.
+   ⚠ 버튼 모양은 레퍼런스(radius16)가 아니라 **우리 .btn 알약** — 「모든 CTA 는 기존
+     하오웹과 동일」 원칙이 우선한다. */
+.hw-plans .plan{ background:#fff; box-shadow:0 4px 30px 0 rgba(0,0,0,.1); padding:40px 30px;
+  border-radius:16px; display:flex; flex-direction:column;
+  transition:transform .3s ease, box-shadow .3s ease; }
+.hw-plans .plan:hover{ transform:translateY(-6px); box-shadow:0 14px 34px 0 rgba(0,0,0,.16); }
+.hw-plans .plan .name{ font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#999;
+  display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.hw-plans .plan .name .tag{ display:inline-block; border-radius:500px; font-size:12px; font-weight:700; line-height:24px; padding:0 12px; background:var(--brand); color:#fff; letter-spacing:0; }
+.hw-plans .plan .scale{ margin:0 0 8px; }
+.hw-plans .plan .scale b{ font-size:32px; font-weight:800; line-height:1.2; color:var(--brand); }
+.hw-plans .plan .scale i{ font-size:14px; font-weight:700; color:#a4a4a4; margin-left:8px; }
+.hw-plans .plan .scale s{ display:inline; text-decoration:none; font-size:14px; color:#a4a4a4; margin-left:8px; }
+.hw-plans .plan .plan__target{ font-size:14px; color:#888; margin:0 0 24px; padding-bottom:24px; border-bottom:1px solid #eee; }
+.hw-plans .plan .eyebrow{ display:none; }
+.hw-plans .plan ul{ flex:1; }
+.hw-plans .plan ul li{ font-size:15px; color:#555; line-height:1.5; padding:6px 0 6px 22px; border-bottom:0; position:relative; }
+.hw-plans .plan ul li::before{ content:'✓'; position:absolute; left:0; top:6px; font-size:13px; font-weight:700; color:var(--brand); }
+.hw-plans .plan ul li.disabled{ color:#ccc; }
+.hw-plans .plan ul li.disabled::before{ content:'×'; color:#ccc; }
+/* 추천 카드 강조 — plan.html 과 같은 문법 */
+.hw-plans .grid > .plan:nth-child(2){ outline:2px solid var(--brand); }
+
+/* (복원 11) 무료 제안서 — 다크 + deflist 2컬럼 */
+.hw-proposal .grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:30px 96px; margin-top:80px; }
+.hw-proposal dl div{ border-bottom:1px solid rgba(255,255,255,.25); padding:20px 0; }
+.hw-proposal dt{ font-size:18px; font-weight:700; }
+.hw-proposal dt b{ color:var(--brand); font-weight:700; margin-right:14px; }
+.hw-proposal dd{ margin:6px 0 0; font-size:16px; color:rgba(255,255,255,.7); line-height:150%; }
+
+/* 누락 텍스트 복원분 스타일 (2026-08-25 전수 대조 후) */
+.mainCon .main-con2 .text-banner .txt3{ color:rgba(255,255,255,.75); margin-top:16px; font-size:18px; line-height:1.45; }
+.mainCon .main-con4 .event-slide .card .top .wno{ font-size:14px; color:#c4c4c4; margin-left:auto; }
+.hw-proposal .dl-label{ font-size:16px; font-weight:700; margin-bottom:8px; }
+.allMenuWrap .allMenuTitle{ font-size:16px; font-weight:700; color:#a4a4a4; letter-spacing:.1em; margin-bottom:10px; }
+#footer .ftList li p{ line-height:26px; }
+
+/* (복원 12) GET STARTED */
+.hw-getstarted{ text-align:center; }
+.hw-getstarted .bluetext{ margin-bottom:24px; }
+.hw-getstarted .hw-btns{ justify-content:center; }
+
+/* ============================================================
+   반응형 (원본 브레이크포인트: 1682 / 1600 / 1400 / 1280 / 1024)
+   ============================================================ */
+@media screen and (max-width:1682px){
+  .container{ width:calc(100% - 169px); margin-left:139px !important; }
+  #header .inner .subMenu{ right:61px; }
+}
+@media screen and (max-width:1600px){
+  #footer{ height:auto; }
+  #footer .inner{ padding-bottom:174px; }   /* 구분선과 주소가 붙지 않게 — 위와 같은 이유 */
+  #footer .ftMain{ margin-bottom:30px; }
+  #footer .ftMain p{ margin-bottom:30px; }
+  #footer .ftList{ position:static; }
+}
+@media screen and (max-width:1400px){
+  .mainCon .main-con1 .inner .text-banner .txt2{ font-size:34px; }
+  /* ⚠ 375px 폰에서 80px 'HAOWEB'(폭 360)이 가용 345 를 넘어 문서를 391 로 밀었다 —
+     내비까지 덩달아 넓어져 가로 스크롤이 생겼다(2026-08-27 실측). 화면 폭에 따라 줄인다. */
+  .mainCon .main-con1 .inner .bottom-text{ font-size:min(80px, 20vw); line-height:1.25; }
+  .mainCon .main-con2 .text-banner .txt2{ font-size:34px; }
+  .mainCon .main-con3 .txt2{ font-size:34px; }
+  .mainCon .main-con3 .txt3{ font-size:16px; }
+  .mainCon .main-con3 .inner .right{ padding:0 10px; }
+  .mainCon .main-con3 .inner .link-list li a{ padding:15px 0; font-size:24px; }
+  .mainCon .main-con3 .inner .link-list li a:after{ top:16px; }
+  .mainCon .main-con4 .title-wrap .txt2{ font-size:34px; }
+  .mainCon .main-con5 .txt2{ font-size:34px; }
+  .mainCon .main-con1 .inner{ width:100%; padding:0 30px; }
+}
+@media screen and (max-width:1280px){
+  section.visual .txt-video-wrap .txt-wrap{ padding:0 20px 50px; }
+  section.visual .txt-video-wrap .txt-wrap .txt-wrap-inner{ left:14px; width:calc(100% - 40px); transform:translate(0,-50%); }
+  section.visual .txt-video-wrap .txt-wrap .txt-video__tit{ margin-bottom:0; font-size:34px; line-height:120%; }
+  section.visual .txt-video-wrap .txt-wrap .txt-video__des{ font-size:14px; margin-top:10px; }
+  section.visual .s-inner{ width:90%; }
+  section.visual#mv-ix{ justify-content:start; padding-top:25vh; gap:43px; }
+  section.visual#mv-ix .tit-box{ width:90%; height:auto; }
+  section.visual#mv-ix .tit-box .tit .tit__header{ font-size:34px; line-height:120%; }
+  section.visual#mv-ix .tit-box .tit .tit__des{ font-size:14px; margin-top:10px; }
+  section.visual#mv-ix .mv-ix_visual_wrap{ height:30vh; }
+  section.visual#mv-ix .mv-ix_visual_box{ height:30vh; border-radius:11px; }
+}
+@media screen and (max-width:1024px){
+  .m{ display:block; }
+  .pc{ display:none !important; }
+  .container{ width:calc(100% - 60px); margin-left:auto !important; }
+  #header{ z-index:99999; }
+  #gnb{ display:none; }
+  .gnb_campaign{ display:none; }
+  .allMenuBtn{ width:38px; height:38px; }
+  #header .allMenuBtn.m{ position:absolute; right:0; top:50%; transform:translateY(-50%); }
+  .mainCon .txt2{ font-size:26px !important; }
+  .bluetext{ font-size:16px; }
+  .mainCon .txt3{ font-size:16px; }
+  .button.add-button, .btn{ font-size:14px; padding:15px 28px; }
+
+  .mainCon .main-con1 .inner{ margin:70px 0; flex-direction:column; gap:38px; }
+  .mainCon .main-con1 .inner .text-banner{ height:auto; }
+  .mainCon .main-con1 .inner .text-banner .button{ margin-top:20px; }
+  .mainCon .main-con2 .container{ width:inherit !important; padding:0 30px; }
+  .mainCon .main-con2 .business-wrap{ flex-direction:column; gap:53px; }
+  .mainCon .main-con2 .text-banner{ margin-bottom:8px; }
+  .mainCon .main-con2 .btn-area ul{ display:flex; flex-wrap:wrap; gap:10px; }
+  .mainCon .main-con2 .btn-area ul li{ margin:0; }
+  .mainCon .main-con2 .business-swiper .swiper-slide{ max-width:280px; min-height:290px; padding:27px 14px 14px !important; }
+  .mainCon .main-con2 .business-swiper .swiper-slide .title{ font-size:20px; line-height:23px; }
+  .mainCon .main-con2 .business-swiper .swiper-slide .dsec{
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:14px;
+  }
+  .mainCon .main-con2 .business-swiper .swiper-slide .img-banner{ height:144px !important; }
+
+  .mainCon .main-con3{ padding:70px 30px; }
+  .mainCon .main-con3 .inner .left, .mainCon .main-con3 .inner .right{ display:none; }
+  .mainCon .main-con3 .right-mo .right-box .link-list{ margin:30px 0 0; }
+  .mainCon .main-con3 .right-mo .link-list li a{
+    position:relative; display:block; font-size:18px; font-weight:700; color:#a4a4a4; padding:15px 0; border-bottom:none;
+  }
+  .mainCon .main-con3 .right-mo .link-list li img{ width:100%; margin-bottom:8px; }
+
+  .mainCon .main-con4{ padding-top:70px; padding-bottom:70px; }
+  .mainCon .main-con4 .title-wrap a{ display:none; }
+  .mainCon .main-con4 .tag{ font-size:14px; line-height:27px; }
+  .mainCon .main-con4 .event-slide .swiper-wrapper{ height:450px; }
+  .mainCon .main-con4 .event-slide .card .text-banner .top .title{ font-size:18px; }
+  .mainCon .main-con4 .event-slide .swiper-slide .card{ width:100%; }
+  .mainCon .main-con4 .event-slide .swiper-slide .card .text-banner .date-wrap li{ font-size:14px; }
+  .mainCon .main-con4 .event-slide .swiper-button-next{ width:36px; height:36px; right:-25px; }
+  .mainCon .main-con4 .event-slide .swiper-button-prev{ width:36px; height:36px; left:-25px; }
+  .mainCon .main-con4 .event-slide .img-banner img{ max-height:230px; }
+  .mo-more-btn{ width:100%; display:flex; justify-content:center; }
+
+  .mainCon .main-con5{ padding-top:70px; padding-bottom:70px; }
+  .mainCon .main-con5 .inner{ padding:0 30px; }
+  .mainCon .main-con5 .txt2{ margin-bottom:30px; }
+  .mainCon .main-con5 .news-swiper{ overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .mainCon .main-con5 .news-swiper::-webkit-scrollbar{ display:none; }
+  .mainCon .main-con5 .news-swiper .swiper-wrapper{ gap:18px; }
+  .mainCon .main-con5 .news-swiper .swiper-slide .card{ padding:28px 13px 13px; max-width:280px; width:280px; }
+  .mainCon .main-con5 .news-swiper .swiper-slide .card .title{
+    margin-bottom:8px; font-size:18px; line-height:23px; height:23px; -webkit-line-clamp:1;
+  }
+  .mainCon .main-con5 .news-swiper .swiper-slide .card .content{ margin-bottom:30px; height:42px; font-size:14px; line-height:21px; }
+  .mainCon .main-con5 .news-swiper .swiper-slide .card .img-banner{ height:auto; padding-bottom:67%; }
+  .news-scrollbar{ display:block; }
+
+  #footer{ padding-top:35px; }
+  #footer .topBtn{ top:35px; right:30px; z-index:1; }
+  #footer .inner{ padding-bottom:0; }
+  #footer .ftMain p, #footer .ftMain p em{ font-size:20px; }
+  #footer .ftList{ display:block; }
+  #footer .ftList li{ margin-left:0 !important; margin-bottom:20px; font-size:14px; }
+  #footer .ftList li:nth-child(3){ display:flex; margin-bottom:30px; }
+  #footer .ftList li > span{ margin-bottom:5px; }
+  #footer .ftList li div{ margin-bottom:0; margin-right:38px; }
+  #footer .ftList li:last-child{ text-align:left; font-size:13px; display:flex; margin-bottom:10px; }
+  #footer .ftList li:last-child a{ margin-right:15px; }
+  /* ⚠ 구분선은 `.copyright` 의 border-top 이다. 안쪽 padding 을 키워도 **선은 그대로**라
+     글자와의 거리가 안 벌어진다 — 선 자체를 내리려면 margin 이어야 한다. */
+  #footer .copyright{ display:block; height:auto; margin-top:26px; padding:15px 0 25px; position:static; }
+  #footer .copyright p{ margin-bottom:21px; font-size:12px; }
+  #footer .copyright img{ width:122px; }
+
+  .allMenuWrap .allMenu{ transform:none; left:0; top:114px; height:calc(100% - 205px); overflow-y:auto; width:100%; padding:0 30px; }
+  .allMenuWrap .allMenu > ul{ display:block; }
+  .allMenuWrap .allMenu > ul > li{ margin-bottom:13px; }
+  .allMenuWrap .allMenu > ul > li > span{ padding:0; font-size:25px; font-weight:700; }
+  .allMenuWrap .allMenu .dep2{ display:none; font-size:16px; padding:7px 0; }
+  .allMenuWrap .allMenu .dep2.active{ display:block; }
+  .allMenuWrap .allMenu .dep2 li{ margin-bottom:5px; }
+  .allMenuWrap .allMenu > ul > li > span::before{ display:none; }
+  .chatbotbox{ bottom:58px; width:103px; }
+  .chatbotbox .chatbot_pan{ width:50px; }
+  .chatbotbox .chatbot_pan .pan-circle{ width:50px; height:50px; }
+  .chatbotbox .chatbot_pan .pan-circle img{ width:34px; }
+}
+
+/* 복원 섹션 반응형 — 원본 축소 문법(164→80, 50→26, 4열→1열) 그대로 */
+@media screen and (max-width:1400px){
+  .hw-sec .txt2{ font-size:34px; }
+}
+@media screen and (max-width:1024px){
+  .hw-sec{ padding:70px 0; }
+  .hw-sec--dark{ padding:70px 0; }
+  .hw-sec .txt2{ font-size:26px !important; }
+  .hw-sec .txt3{ font-size:16px; }
+  .hw-after .hw-steps, .hw-build .hw-steps{ grid-template-columns:1fr; gap:20px; }
+  .hw-plans .grid{ grid-template-columns:1fr; gap:20px; margin-top:40px; }
+  .hw-plans .plan .scale b{ font-size:34px; }
+  .hw-proposal .grid{ grid-template-columns:1fr; gap:0; margin-top:40px; }
+  .hw-viz .viz-node{ padding:14px 16px; }
+  .hw-reveal .photo img{ height:40vh; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .bubbleBg span{ animation:none !important; }
+}
+
+/* ============================================================
+   차별화된 서비스 — 기존 하오웹(seyeong1403.github.io/haoweb-design-preview) 실측 이식
+   2026-08-25. 원본 base.css .diff 규칙을 토큰만 파나시아 것으로 바꿔 그대로 옮겼다.
+   실측(1600x900): 좌 40 / 우 60 · 카드 398x554 radius20 pad 80/50/60 · gap 15(>=1300)
+                   transform .8s cubic-bezier(.4,0,.2,1) · 진행바 5px #f0f0f0/#111
+   ⚠ 컨테이너만 다르다 — 원본 1360(내용 1264)이고 파나시아는 1400 이라,
+     카드가 오른쪽으로 넘치는 인상을 지키려고 뷰포트를 758 로 고정했다.
+   ============================================================ */
+/* ⚠ 폭·좌우 위치는 파나시아 `.container` 가 정한다 — 이 사이트의 컨테이너는 1682px 이하에서
+     `calc(100% - 169px)` + `margin-left:139px` 로 **왼쪽에 치우쳐** 있다(원본 좌측 레일 때문).
+     여기서 1400 중앙으로 고정했더니 다른 섹션과 좌우가 31px 어긋났다(2026-08-25 실측).
+   ⚠ 뷰포트 758 은 고정이다 — 카드 2장(398x2+15=811)이 53px 넘치는 인상이 레퍼런스의 핵심이다.
+     비율(60%)로 두면 1431 에서 859 가 되어 넘침이 사라진다. */
+/* 좌측 글 — 카드가 지나가는 동안 붙어 있는다(레퍼런스도 고정된 채 슬라이드만 움직인다). */
+/* ⚠ 레퍼런스는 sticky 가 아니다. 좌측 글 상자가 슬라이더와 **같은 높이**(565)이고
+     화살표가 그 **맨 아래**에 붙는다(섹션 위에서 503px). 그래서 세로 flex 로 밀어 내린다. */
+/* ⭐ 2026-08-26 세영 「제목을 현재 하오웹 다른 섹션과 통일」 →
+   원본 하오웹의 회색 pill 배지 대신 파나시아 표준 아이브로(.bluetext 16/700 레드)로 맞췄다.
+   섹션 머리가 사이트 전체에서 「레드 작은 글씨 → 50px 제목 → 18px 리드」로 같아진다. */
+/* ⚠ 레퍼런스 실측은 제목 58 / 리드 23.2 이지만, 사이트 전체 타이틀을 하나로 맞추라는
+   2026-08-25 세영 지시에 따라 파나시아 표준(.txt2 50/800 · .txt3 18)으로 내렸다.
+   섹션 제목이 50 인 곳이 12 군데라 여기만 58 이면 그 섹션만 커 보인다. */
+/* 화살표 — 레퍼런스는 좌측 글 아래에 둘을 나란히 둔다(각 48×62). */
+/* 레퍼런스 실측 — `.port_pager` 110×62 · 버튼 48×62 · 사이 15px · 좌측 글 맨 아래 */
+/* ⚠ 원본은 `margin-top:auto` 로 좌측 칸 맨 아래에 붙인다(칸 높이 565). 제목을 한 줄로
+   바꾸고 나니 제목과 화살표 사이가 휑해졌다(2026-08-26 세영) → 리드문 아래로 당긴다. */
+/* ⚠ 끝에 닿으면 눌러도 소용없다는 걸 보여 준다 — 안 그러면 고장으로 읽힌다. */
+
+/* 슬라이더 — 오른쪽으로 흘러넘치게 둔다. 넘친 부분은 `.diff` 의 overflow 가 자른다.
+   ⚠⚠ `min-width: 0` 이 반드시 있어야 한다. 그리드 `fr` 트랙의 자동 최소값은 **min-content** 라
+     안에 든 카드 1244px 에 맞춰 칸이 통째로 늘어난다 — 좌측 글 칸이 짜부라지고
+     넘치는 게 없어져 **화살표가 둘 다 꺼진 채로 굳는다**(2026-08-24 실제로 그랬다.
+     실측: 뷰포트가 758 이어야 하는데 1244 로 나왔다). */
+/* ⭐ 진행바 — 레퍼런스 실측 `.swiper-pagination-progressbar`
+     트랙 779×5 · radius 50 · #f0f0f0 / 채움 #111. 슬라이더와 같은 x 에서 시작한다.
+   ⚠ 폭은 슬라이더 뷰포트와 같다(779 ≈ 820 에서 좌우 여백을 뺀 값). 우리는 뷰포트 폭에 맞춘다. */
+/* 아이콘 — 레퍼런스 실측 85×85, 카드 위에서 80px(안쪽 여백과 같은 줄).
+   ⚠ 색을 카드마다 바꿔야 해서 `<img>` 가 아니라 **마스크**로 쓴다.
+     `<img>` 로 넣으면 원본 검정 그대로라 레드·먹색 카드에서 안 보인다.
+     경로는 **이 파일 기준**(`../img/`)이다 — 인라인 변수로 넘기면 조각 기준으로 풀려 깨진다. */
+
+/* 큰 번호 — 레퍼런스는 모든 카드에 rgba(0,0,0,.1) 을 쓴다.
+   ⚠ 어두운 카드에서는 검정 10% 가 보이지 않아 그 카드만 흰 알파로 뒤집는다. */
+/* ⚠ 제목은 **아이콘·번호 아래에서** 시작한다. 레퍼런스 실측 — 아이콘 80~165, 번호 65~177,
+     제목 윗변 215. 안 띄우면 큰 번호가 제목 위에 겹친다(2026-08-24 캡처에서 실제로 겹쳤다).
+     아이콘(85) + 50 = 135 가 그 자리를 만든다. */
+/* ⚠ 레퍼런스에 없는 우리 것. 지우면 글 13개가 사라져서 남겼다. 카드 맨 아래로 민다. */
+
+/* ── 카드 2색 — **하오 포인트 컬러와 회색이 번갈아** (2026-08-24 세영 지시).
+   세영: "카드색은 검은색은 하지 말고 하오 포인트 컬러와 회색이 번갈아가며 보이게".
+   레퍼런스는 5색(틸·파랑·남색·회색·밝은회색)을 돌리지만 그건 바로웹 브랜드다.
+   우리는 두 색만 쓴다 — 01·03·05 레드 / 02·04·06 회색.
+   ⚠ 레드 카드의 흰 글자를 위해 채움은 `--brand-fill`(#0000fa) 이다. `--brand`(#0000fa)를 쓰면
+     흰 글자가 4.19:1 로 기준(4.5)을 못 넘는다(2026-08-24 실측). ── */
+/* ⚠ .82 는 레드 채움 위에서 3.7:1 이라 18px 본문 기준(4.5)을 못 넘는다(2026-08-24 실측).
+     흰색 100% 면 4.86:1 이다. 인용문과 답변은 색이 아니라 **굵기**로 갈린다(q 700 / a 400). */
+/* ⚠ 흰 알파 칩은 레드를 **밝게** 만들어 그 위 흰 글자가 3.7:1 로 떨어진다.
+     검은 알파로 바꾸면 칩이 어두워져 흰 글자가 산다. */
+
+
+/* ⭐ 화면별 보이는 장수 — 레퍼런스 Swiper breakpoints 실측
+     기본 2장(간격 25) · 1300 이상 3장(간격 15) · 768 미만 1장(간격 7)
+   ⚠ 레퍼런스는 1700 이상에서 다시 2장으로 돌아간다. 큰 화면에서 카드가 너무 커지는 걸
+     막으려는 값으로 보이는데, 우리 카드는 폭이 398 로 고정이라 해당 없다(같이 넣지 않았다). */
+@media (min-width: 1300px) {
+}
+@media (max-width: 1100px) {
+}
+@media (max-width: 767px) {
+}
+@media (max-width: 900px) {
+  /* ⚠ 좁은 화면에서 카드 폭을 398 로 두면 화면(375)을 넘는다. 화면에 맞춘다. */
+}
+
+/* ============================================================
+   실적 — 바로웹 #section5 「Performance」 실측 이식 (2026-08-25)
+   실측(1600x900): .box2 1522 · padding 150px 0
+     좌 .sec_tbox w477(31.3%) / 우 .nm_box w1013, 왼쪽에서 506.64 지점에서 시작
+     .nm_up li 4개가 2열로 감기고 li h322 · .in h182 — **왼쪽 열만 mt140** 지그재그
+     .nm_en 16/400 색=포인트 mb3 · .nm_tw 26/400 lh33.8 #222 mb10
+     .nm_tt 88/800 lh114.4 #222 inline-block · .nm_st 20/400 ml5
+     카운트업 counterUp({delay:50, time:700}) — 700ms 동안 50ms 간격
+   ⚠ 글자 크기는 파나시아 토큰에 맞춘다(레퍼런스 px 를 그대로 옮기지 않는다).
+     숫자 88 → 70(.txt1) · 국문 26 → 20 · 내려오는 양 140 → 110(같은 비율)
+   ============================================================ */
+/* 2026-08-27 세영: 「타이틀과 정부지원사업 수행 사이 간격을 더 벌려줘」 — 29(원본 실측) → 96 */
+.perf .container{
+  display:grid; grid-template-columns:439px 1fr; column-gap:96px; align-items:start;
+}
+.perf__head .txt2{ margin-top:3px; }
+.perf__head .txt3{ margin-top:35px; }   /* 레퍼런스 실측 sec_tw margin-top 35 */
+/* 2026-08-26 세영: 프로젝트 항목을 빼고 남은 셋을 **횡으로** 세운다(2열 → 3열 한 줄).
+   ⚠ 2026-08-27 세영: 「간격이 제각각이야」. repeat(3,1fr)은 «칸» 은 균등하지만 내용 폭이
+   저마다 달라(412 좁고 · 4,500 넓고 · 98 좁음) **눈에 보이는 틈**이 들쭉날쭉했다.
+   칸을 내용 폭(auto)으로 줄이고 남는 공간을 틈에 균등 배분한다 — 첫 칸은 왼 기준선,
+   끝 칸은 컨테이너 오른 끝에 맞아 정돈된다. */
+.perf__list{ display:grid; grid-template-columns:auto auto auto; justify-content:space-between; column-gap:40px; }
+/* ⛔ 지그재그(왼쪽 열만 110px 내림)는 걷어냈다 — 2026-08-25 세영: 「위치가 어긋나 있거나
+     어색한 부분」의 예로 이 섹션을 짚었다. 바로웹에서는 의도된 배치지만, 파나시아는 컨테이너와
+     숫자 크기가 달라 **어긋난 것처럼** 보였다. 네 항목을 같은 선에서 시작시킨다. */
+.perf__list li{ min-height:0; }
+.perf__en{ font-size:16px; font-weight:700; color:var(--brand); margin-bottom:3px; }
+.perf__ko{ font-size:20px; font-weight:700; line-height:1.3; color:#222; margin-bottom:10px; }
+.perf__no{ color:#222; }
+.perf__no em{ font-size:70px; font-weight:800; line-height:1.3; letter-spacing:-.5px; }
+.perf__no span{ font-size:20px; font-weight:400; margin-left:5px; }
+
+@media screen and (max-width:1400px){
+  .perf .container{ grid-template-columns:1fr; row-gap:56px; }
+  .perf__list li{ min-height:0; }
+}
+@media screen and (max-width:1024px){
+  .perf__no em{ font-size:56px; }
+}
+@media screen and (max-width:768px){
+  .perf__list{ grid-template-columns:1fr; row-gap:44px; }
+  .perf__no em{ font-size:52px; }
+}
+
+/* ============================================================
+   워드마크 밴드 — 기존 하오웹(design-preview) `.txtsec` 실측 이식 (2026-08-25 세영 지시)
+   섹션 910 · 글자 440/700 lh1 · 흐름 87.2px/s(화면 폭만큼 가면 순환, linear)
+   배경 사진 3장이 4.2초마다 전환되고 각 장은 26초에 걸쳐 위로 흐른다.
+   ⚠⚠ 어둡게 만드는 것은 opacity 가 아니라 `.txtsec__bgs` 의 **검은 바탕과의 합성**이다.
+     `lighten` 은 밝은 쪽을 남기므로, 검은 바탕을 지우면 흰 바탕이 많은 사진에서 글자가
+     배경과 같아져 통째로 사라진다. .85 = 15% 어둡게.
+   ⚠ blend 는 **래퍼**(.txtsec__wrap)에 건다. 자식에 걸면 흰 바탕까지 같이 blend 되어
+     사진이 통째로 비친다.
+   ⚠ line-height 는 1 이어야 한다 — 440x2 + 위아래 15 = 910 이 섹션 높이와 맞는다.
+   ============================================================ */
+.txtsec{ position:relative; overflow:hidden; height:910px; padding:0; }
+.txtsec__bgs{ position:absolute; inset:0; overflow:hidden; background:#000; }
+.txtsec__bg{
+  position:absolute; top:0; left:0; width:100%; height:auto; min-height:100%;
+  object-fit:cover; object-position:top center; opacity:0; transition:opacity 1.1s ease;
+}
+.txtsec__bg.is-on{ opacity:.85; animation:txtsecUp 26s linear infinite; }
+@keyframes txtsecUp{
+  from{ transform:translateY(0); }
+  to{ transform:translateY(calc(-100% + 910px)); }
+}
+.txtsec__wrap{ position:absolute; inset:0; z-index:2; mix-blend-mode:lighten; }
+.txtsec__inner{
+  width:100%; height:100%; background:#fff; overflow:hidden;
+  display:flex; flex-direction:column; justify-content:center;
+}
+.txtsec__line{
+  font-family:'Poppins', var(--font);
+  font-size:440px; font-weight:700; line-height:1;
+  color:#000; text-align:center; white-space:nowrap;
+  will-change:transform; animation:txtsecFlowL 16.5s linear infinite;
+  /* 2026-08-27 세영: 「보이기 직전부터 모션 들어가게 — 내렸을 때 이미 많이 진행돼 휭해」
+     → 로드부터 돌리지 않고 멈춰 두었다가(글자 중앙 정렬 상태) 섹션이 화면에
+       접근하면 JS 가 .is-run 을 붙여 그때부터 흐른다. 완전히 벗어나면 리셋. */
+  animation-play-state:paused;
+}
+.txtsec.is-run .txtsec__line{ animation-play-state:running; }
+.txtsec__line[data-wb="-1"]{ animation-name:txtsecFlowR; }
+@keyframes txtsecFlowL{ from{ transform:translateX(0); } to{ transform:translateX(-100vw); } }
+@keyframes txtsecFlowR{ from{ transform:translateX(0); } to{ transform:translateX(100vw); } }
+@media (prefers-reduced-motion: reduce){
+  .txtsec__bg.is-on{ animation:none; }
+  .txtsec__line{ animation:none; }
+}
+/* 좁은 화면 — 440 을 그대로 두면 한 글자도 안 들어온다. 비율만 유지해 줄인다. */
+@media screen and (max-width:1200px){ .txtsec{ height:620px; } .txtsec__line{ font-size:300px; } }
+@media screen and (max-width:900px){ .txtsec{ height:380px; } .txtsec__line{ font-size:170px; } }
+@media screen and (max-width:560px){ .txtsec{ height:260px; } .txtsec__line{ font-size:112px; } }
+
+/* ⭐ 2026-08-26 — 원본 worldpanasia.com 과 폰트 크기를 대조했다(라이브 실측).
+   원본이 쓰는 크기는 164·50·33·30·28·22·20·18·17·16·15·14 뿐인데, 기존 하오웹에서
+   가져온 섹션들이 그 밖의 크기를 들고 왔다. 「글자 크기는 파나시아 값을 유지한다」는
+   원칙에 따라 본문·라벨급을 스케일 안으로 되돌렸다 —
+     · .row__title 44→30 (원본 con3 링크가 30/700 이다)
+   ⚠ 25px 은 **원본에도 있다**(헤더 2뎁스 제목 `.dep2Tit .tit` 25/700). 처음엔 이탈로 보고
+     `.bigsay` 를 28 로 올렸다가 되돌렸다 — 메뉴가 닫혀 있어 분포 측정에서 빠졌을 뿐이다.
+     `sub.css` 의 `.bigsay` 도 25 라 그쪽과도 어긋날 뻔했다.
+   ⚠ 장식급(워드마크 440 · 카드 번호 112 · 실적 숫자 70 · 화살표 44)은 컴포넌트 고유
+     형태라 그대로 뒀다 — 바꿀지는 세영 확인 대기. */
+
+/* ============================================================
+   WORK — 기존 하오웹(design-preview) 섹션 실측 이식 (2026-08-25 세영 지시)
+   `.bighead`(영문 대제목 + 우측 국문) · `.viewsw`(카드/목록 전환) ·
+   `.work`(4열 카드, hover 시 썸네일이 원이 되고 이름이 마스크로 밝혀짐) ·
+   `.rows`(목록, hover 시 도메인 마퀴가 아래에서 올라옴)
+   ⚠ 토큰만 파나시아 값으로 바꿨다 — border rgba(11,16,38,.16) · muted #6e6a60 ·
+     gutter 48 · lead 18 / body 17 / sm 14 / eyebrow 12 · r-btn 999 · fg #0b1026.
+     영문 대제목은 원본이 112px 고정인데 파나시아 컨테이너가 더 좁아질 수 있어
+     clamp(64px, 7vw, 112px) 로 뒀다(최대값은 원본 그대로).
+   ⚠ `.work.fullbleed` 는 100vw 로 펼친다 — 파나시아 컨테이너가 좌우 비대칭이라
+     이 섹션만 화면 전체를 쓴다. 원본도 같다.
+   ============================================================ */
+.hw-sec .bighead { display: flex; flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 48px; }
+/* 2026-08-27 세영: Work 머리는 가운데 정렬 + 리드 한 줄 */
+.hw-sec .bighead--center { flex-direction: column; align-items: center; text-align: center; gap: 16px; }
+.hw-sec .bighead--center .bighead__lead { max-width: none; }
+.hw-sec .bighead__title {
+  font-family: var(--font); font-size: clamp(64px, 7vw, 112px); line-height: .95;
+  font-weight: 700; letter-spacing: -.035em; white-space: nowrap;
+}
+.hw-sec .bighead__lead { width: 100%; max-width: 448px; font-size: 17px; line-height: 1.5; }
+/* 영문 대제목 옆 국문 제목 — 2026-08-15.
+   Work·How We Build 처럼 제목이 영문 한 단어인 섹션에 국문 타이틀을 주기 위한 자리다.
+   ⚠ 영문 제목 안에 넣을 수 없다 — site.js 의 splitLines()/splitChars() 가 innerHTML 을
+     textContent 로 납작하게 만들어 중첩 태그를 지운다(h1 국문화 때와 같은 함정). */
+.hw-sec .bighead__right { width: 100%; max-width: 448px; }
+.hw-sec .bighead__right .bighead__lead { max-width: none; }
+.hw-sec .bighead__ko { font-size: 18px; font-weight: 700; line-height: 1.45; letter-spacing: -.01em; margin-bottom: 14px; }
+
+.hw-sec .rows { border-bottom: 1px solid rgba(11,16,38,.16); }
+.hw-sec .row { position: relative; border-top: 1px solid rgba(11,16,38,.16); overflow: hidden; }
+.hw-sec .row__face { position: relative; z-index: 1; background: #fff; }
+.hw-sec .row__link {
+  /* ⚠ 원본은 var(--container)=1360 이다. 파나시아에는 그 토큰이 없어 max-width 가 통째로
+     무효가 되고, fullbleed(100vw) 안에서 행이 화면 폭을 다 써 우측 도메인이 잘렸다.
+     파나시아 컨테이너 최대폭 1400 으로 맞춘다. */
+  width: 100%; max-width: 1400px; margin-inline: auto;
+  display: flex; align-items: center; gap: 16px;
+  padding: 60px 40px; min-height: 192px;
+}
+.hw-sec .row__cat { font-size: 12px; color: #6e6a60; width: 150px; flex: none; }
+.hw-sec .row__title { flex: 1; font-size: 30px; font-weight: 600; letter-spacing: -.02em; text-align: center; line-height: 1.15; }
+.hw-sec .row__meta { width: 150px; flex: none; text-align: right; font-size: 13px; color: #6e6a60; }
+.hw-sec .row__over {
+  position: absolute; inset: 0; z-index: 2; display: flex; align-items: center;
+  background: #0b1026; color: #fff;
+  transform: translateY(101%); transition: transform .5s cubic-bezier(.4,0,.2,1);
+  pointer-events: none;
+}
+.hw-sec .row:hover .row__over, .hw-sec .row:focus-within .row__over { transform: translateY(0); }
+.hw-sec .row__marquee { display: flex; width: max-content; animation: marquee 18s linear infinite; }
+.hw-sec .row__marquee > span {
+  font-family: var(--font); font-size: 56px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: -.03em; padding-right: 48px; white-space: nowrap;
+}
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ⚠ 원본 하오웹은 `margin-left:50%` + `translateX(-50%)` 로 100vw 를 만든다. 컨테이너가
+   **중앙 정렬**일 때만 맞는 공식이다 — 파나시아 컨테이너는 `margin-left:139px` 로 치우쳐 있어
+   그대로 쓰면 블록이 화면 오른쪽으로 55px 밀린다(2026-08-26 실측: x=55 · 마지막 카드 1591 로
+   화면 1584 를 넘었다). 컨테이너 좌단을 구간별로 정확히 상쇄한다. */
+.hw-sec .fullbleed { width: 100vw; max-width: 100vw; margin-left: calc((100vw - 1400px) / -2); transform: none; }
+/* 컨테이너가 구간마다 다른 좌단을 갖는다 — 상쇄값도 같이 바뀐다.
+   ≤1682: margin-left 139 / ≤1024: calc(100% - 60px) 중앙이라 좌단 30 */
+@media screen and (max-width:1682px){ .hw-sec .fullbleed { margin-left:-139px; } }
+@media screen and (max-width:1024px){ .hw-sec .fullbleed { margin-left:-30px; } }
+
+/* ⭐ 2026-08-26 세영 지시로 **화면 꽉 채우기를 되살렸다.**
+   기존 하오웹 실측(1585 뷰포트): `.work.fullbleed` 100vw · padding-inline 48 ·
+   카드 363 · 첫 카드 좌단 41 · 제목 좌단 161 — **제목과 120px 어긋난 채**가 그 인상이다.
+   ⚠ 어제는 이 어긋남을 정렬 문제로 보고 fullbleed 를 풀었는데, 원본에서는 의도된 배치다.
+   ⭐ 2026-08-26 세영: 「화면 좌우 전체로 꽉차게」 → 좌우 여백을 없앴다.
+     ⚠ 좌측 고정 레일(110px)이 첫 카드 위에 얹힌다. 레일은 배경이 투명하고 세로 워드마크와
+       햄버거 버튼만 있어서 사진 위에 그대로 겹친다 — 지시대로 꽉 채우는 쪽을 택했다. */
+.hw-sec .work.fullbleed { padding-left: 0; padding-right: 0; }
+
+/* 보기 전환 — 카드 / 목록 */
+/* 스위치 우측 끝을 카드 그리드 우측 끝에 맞춘다 (그리드가 전체 폭이라 컨테이너 기준이면 어긋난다) */
+.hw-sec .viewsw-wrap {
+  display: flex; justify-content: flex-end; margin-top: 32px;
+  width: 100vw; max-width: 100vw; margin-left: 50%; transform: translateX(-50%);
+  padding-inline: 48px;
+}
+/* overflow:hidden 이 있어야 눌린 버튼의 꽉 찬 배경이 둥근 모서리에 맞춰 잘린다 —
+   없으면 테두리만 둥글고 안쪽 배경은 각져서 모서리에 삼각형이 비어 보인다. */
+.hw-sec .viewsw { display: inline-flex; border: 1px solid rgba(11,16,38,.16); border-radius: 999px; overflow: hidden; }
+.hw-sec .viewsw__btn {
+  width: 48px; height: 44px; display: grid; place-items: center;
+  background: transparent; border: 0; color: #6e6a60; cursor: pointer;
+  transition: background .3s cubic-bezier(.4,0,.2,1), color .3s cubic-bezier(.4,0,.2,1);
+}
+.hw-sec .viewsw__btn + .viewsw__btn { border-left: 1px solid rgba(11,16,38,.16); }
+.hw-sec .viewsw__btn svg { width: 18px; height: 18px; }
+.hw-sec .viewsw__btn[aria-pressed='true'] { background: #0b1026; color: #fff; }
+.hw-sec .viewsw__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: -4px; }
+
+.hw-sec .work { display: flex; flex-wrap: wrap; gap: 18px; }
+.hw-sec .work__item { width: calc((100% - 54px) / 4); overflow: hidden; }
+.hw-sec .work__link { display: block; width: 100%; height: 100%; position: relative; }
+.hw-sec .work__link::before, .hw-sec .work__link::after {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  z-index: 1; transition: opacity .4s ease; pointer-events: none;
+}
+/* ⛔ 2026-08-24 — .7 → .58 로 눅였다(세영: 밝아진 페이지에 맞게 대비를 줄여줘).
+   ⚠ 이 막은 장식이 아니라 **썸네일 위 흰 글자를 읽히게 하는 장치**다. 더 걷어내면
+     밝은 홈페이지 캡처에서 업체명이 사라진다 — 값을 내릴 때마다 대비를 다시 잴 것. */
+/* ⚠ 사진 톤을 눅이며 .7 → .58 로 내렸더니 그 위 `LIVE ↗`(11px)가 2.8:1 이 됐다.
+     세기를 되돌리는 대신 **글자가 앉는 맨 아래만** 진하게 하고 위쪽은 밝게 둔다 —
+     사진은 그대로 보이면서 글자는 읽힌다(2026-08-24 실측으로 정함). */
+.hw-sec .work__link::before { background: linear-gradient(to top, rgba(0,0,0,.82) 0%, rgba(0,0,0,.42) 24%, transparent 56%); }
+.hw-sec .work__link::after { opacity: 0; background: linear-gradient(to top, rgba(0,0,0,.9), transparent 90%); }
+.hw-sec .work__thumb {
+  margin: 0; width: 100%; height: auto; padding-bottom: 100%;
+  background-size: cover; background-position: center top; background-repeat: no-repeat;
+  background-color: rgba(11,16,38,.16);
+  border-radius: var(--r-card);          /* hover 시 50% 원이 되는 모션의 출발점 */
+  transition: border-radius .4s ease;
+}
+.hw-sec .work__text {
+  position: absolute; bottom: 20px; left: 25px; width: calc(100% - 50px);
+  z-index: 10; transition: .4s ease;
+}
+.hw-sec .work__name { margin: 0; font-size: 22px; font-weight: 600; color: #fff; }
+.hw-sec .work__name i { position: relative; font-style: normal; }
+.hw-sec .work__name i::after { content: ''; position: absolute; top: 0; height: 100%; z-index: 1; background: #fff; }
+.hw-sec .work__name span { opacity: 0; }
+.hw-sec .work__meta { margin: 15px 0 0; font-size: 14px; font-weight: 400; color: #fff; }
+/* 실제로 운영 중인 사이트라는 표시 (2026-08-13) — 성과 수치 대신 '지금 열린다'는 사실만.
+   링크가 전부 외부 사이트라 화살표가 새 창으로 나간다는 신호도 같이 한다. */
+.hw-sec .work__live {
+  margin-left: 10px; font-size: 14px; font-weight: 700; letter-spacing: .1em;
+  /* ⚠ 사진 위 11px 잔글씨. .7 이면 밝은 캡처에서 2.8:1 이다(실측) → 흰색 100%. */
+  color: #fff; white-space: nowrap;
+}
+.hw-sec .work__item:hover .work__live, .hw-sec .work__item:focus-within .work__live { color: #fff; }
+
+.hw-sec .work__item:hover .work__thumb { border-radius: 50%; }
+.hw-sec .work__item:hover .work__link::before { opacity: 0; }
+.hw-sec .work__item:hover .work__link::after { opacity: 1; }
+.hw-sec .work__item:hover .work__name i::after,
+.hw-sec .work__item:focus-within .work__name i::after { animation: workMask 1s cubic-bezier(.77,0,.175,1) forwards; }
+.hw-sec .work__item:hover .work__name span,
+.hw-sec .work__item:focus-within .work__name span {
+  opacity: 1; transition: opacity .3s ease-in-out; transition-delay: .4s;
+}
+.hw-sec .work__item:focus-within .work__thumb { border-radius: 50%; }
+
+/* 등장 — 원본 .motion-1 실측값 (translateY 30 + 페이드, 1s ease) */
+.hw-sec .work__item { transform: translateY(30px); opacity: 0; transition: transform 1s ease, opacity 1s ease; }
+.hw-sec .work[data-on='true'] .work__item { transform: none; opacity: 1; }
+
+@keyframes workMask {
+  0%   { left: 0; width: 0; }
+  50%  { width: 100%; }
+  100% { right: 0; width: 0; }
+}
+
+/* 섹션 안에서 한 번 크게 말하는 문장 (리뉴얼 섹션의 핵심 카피 등).
+   .oneline__t 는 마지막 CTA 전용(32px 얇은 글씨)이라 일반 섹션에서 쓸 수 없어 따로 둔다. */
+
+/* 화면이 좁아지면 열 수를 줄인다 — 기존 하오웹 실측(≤1260 3열 · ≤900 2열)을 파나시아
+   브레이크포인트(1280 · 1024)에 맞춰 옮겼다. 4열을 그대로 두면 모바일에서 카드가
+   손톱만 해진다(390 에서 실제로 그랬다 — 2026-08-26). */
+@media screen and (max-width:1280px){
+  .hw-sec .work__item { width: calc((100% - 36px) / 3); }
+}
+@media screen and (max-width:1024px){
+  /* 좁은 화면에서는 영문 대제목과 국문을 좌우로 두면 국문이 눌린다(390 에서 확인).
+     원본 하오웹도 ≤900 에서 세로로 쌓는다 — 파나시아 브레이크포인트(1024)에 맞췄다. */
+  .hw-sec .bighead { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .hw-sec .bighead__title { white-space: normal; }
+  .hw-sec .bighead__right { max-width: none; }
+}
+@media screen and (max-width:1024px){
+  .hw-sec .work { gap: 10px; }
+  .hw-sec .work__item { width: calc((100% - 10px) / 2); }
+  .hw-sec .work__text { bottom: 15px; left: 10px; width: calc(100% - 20px); }
+  .hw-sec .work__name { font-size: 15px; }
+  .hw-sec .work__meta { margin-top: 10px; font-size: 14px; }
+}
+
+/* ⚠ 두 규칙은 `.work`/`.rows` 정의보다 **뒤**에 와야 한다. 특정도가 같아서 순서로 갈린다 —
+   앞에 두었더니 목록 보기에서 카드가 안 숨어 둘이 함께 보였다(2026-08-26).
+   ⚠ `data-view` 는 섹션 자신에 있으므로 `.hw-sec` 하위로 스코프하면 안 된다(선택자가 빗나간다).
+   서브 `sub.css` 에도 같은 규칙이 있어 전역이어도 겹칠 뿐 해가 없다. */
+[data-view='grid'] .rows { display: none; }
+[data-view='list'] .work { display: none; }
+
+/* ============================================================
+   How We Build 타임라인 — 기존 하오웹(design-preview) 실측 이식 (2026-08-25 세영 지시)
+   선이 차오르고(width .52s) 점이 켜지며, **지금 도달한 점만** 레드로 맥동한다(tipPulse).
+   번호 배지는 채워질 때 살짝 튀어오른다(noPop).
+   ⚠ 2026-08-26 세영 「사이트 전체 단계별 섹션에 동일 디자인」 → 스코프를 풀어 서브 15장에도
+     같이 걸리게 했다(sub.css 의 자체 타임라인 규칙은 제거).
+   ⚠ 글자 크기·색은 **파나시아 기존 값을 유지**했다(세영: 앞으로 폰트와 글자 크기는 현재
+     하오웹을 유지). 원본 no 20/800 · t 24/600 · d 17 → 파나시아 16/700 · 20/700 · 16.
+   ⚠ 선과 점은 먹색 그대로다 — 레드는 '지금 위치' 점 하나뿐이어야 뜻이 산다.
+   ============================================================ */
+.timeline {
+  /* ⚠ 점과 번호 배지 사이가 49px 이나 떠 보였다(2026-08-26 세영). 위 여백을 줄이면서
+     점의 top 도 같은 양만큼 당겨야 점이 선 위에 그대로 남는다 — 간격 49 → 21. */
+  position: relative; display: grid; grid-template-columns: repeat(5, 1fr);
+  gap: 36px; padding-top: 28px;
+}
+.timeline--4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.timeline--3 { grid-template-columns: repeat(3, 1fr); gap: 30px; }
+/* 2026-08-28 세영 「6번만 따로 노는 느낌」 — franchise 여정은 6단계인데 기본 5열이라
+   06이 둘째 줄로 떨어져 있었다. 6열 변형 추가(모바일 1열 규칙은 .timeline 으로 함께 걸림). */
+.timeline--6 { grid-template-columns: repeat(6, 1fr); gap: 24px; }
+/* ⚠ 점과 번호 배지의 중심을 맞춘다(2026-08-26 세영 지적 「위치가 어긋나 있다」).
+   원본 하오웹도 점 `left:2px`(중심 8) 대 배지 60px(중심 30)로 22px 어긋나 있는데,
+   거기서는 배지가 테두리만 있는 빈 원이라 덜 보인다. 우리는 레드로 꽉 차서 바로 눈에 띈다.
+   → 점을 배지 중심(30)으로 옮기고, 선도 그 지점에서 시작시킨다. */
+.timeline__line { position: absolute; top: 0; left: 24px; right: 0; height: 2px; background: #d9d9d9; }
+.timeline__line i {
+  position: relative; display: block; height: 100%; width: 0;
+  background: #0b1026; transition: width .25s linear;
+}
+/* 원본은 진행선 끝에 별도의 글로우 점을 띄우지만, 그 점이 단계 점 밑으로 깔린다.
+   여기서는 '지금 도달한 단계'의 점 자체를 레드로 바꾼다 (site.js 가 is-tip 을 옮겨 붙인다).
+   이 컴포넌트에서 레드는 이 점 하나뿐이다. */
+.tstep {
+  position: relative; display: flex; flex-direction: column;
+  opacity: .28; transform: translateY(16px);
+  transition: opacity .5s cubic-bezier(.16,1,.3,1), transform .5s cubic-bezier(.16,1,.3,1);
+}
+/* 설명 줄 수가 칸마다 달라도(1줄/2줄) 아래 OUTPUT 룰이 같은 선에서 시작하게 —
+   칸 높이는 그리드가 이미 맞춰 주므로 설명이 남는 높이를 먹는다. */
+.tstep__d { flex: 1; }
+.tstep::before {                        /* 선 위에 얹히는 점 */
+  /* ⚠ 2026-08-26 세영 「점을 더 작게 · 상하가 비뚤어져 있다」 → 12 → 10px.
+     비뚤어져 보인 진짜 이유는 **점마다 크기가 달랐던 것**이다(켜짐 1.25 · 현재 위치 1.45 ·
+     hover 1.55) — 선 위에서 들쭉날쭉했다. 크기는 하나로 두고 상태는 색으로만 구분한다.
+     선 중심에 맞추려면 top -(28+5-1) = -32, 배지 중심(30)에 맞추려면 left 30-5 = 25. */
+  content: ''; position: absolute; top: -32px; left: 25px; width: 10px; height: 10px;
+  border-radius: 50%; background: #fff; border: 2px solid #d9d9d9;
+  transition: background .3s, border-color .3s, transform .3s cubic-bezier(.16,1,.3,1);
+}
+.tstep.is-on { opacity: 1; transform: none; }
+.tstep.is-on::before { background: #0b1026; border-color: #0b1026; }
+.tstep__no {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 60px; height: 60px; border-radius: 50%; margin-bottom: 16px;
+  font-family: var(--font); font-size: 16px; font-weight: 700; letter-spacing: .02em;
+  color: #606060; border: 2px solid #d9d9d9; background: transparent;
+  transition: color .3s, border-color .3s, background .3s;
+}
+.tstep.is-on .tstep__no {
+  color: #fff; background: var(--brand); border-color: var(--brand);
+  animation: noPop .55s cubic-bezier(.16,1,.3,1);
+}
+/* 기존 .step__t(22) · .step__d(14) 보다 한 단계씩 키웠다 (2026-08-12 세영 지시).
+   키우면서 제목이 1줄인 칸과 2줄인 칸이 섞여 설명 시작선이 어긋난다 → 2줄분을 확보해 맞춘다. */
+.tstep__t { font-size: 20px; font-weight: 700; letter-spacing: -.015em; line-height: 1.35; min-height: 2.7em; }
+.tstep__d { margin-top: 12px; font-size: 16px; line-height: 1.5; font-weight: 400; color: #606060; }
+/* 단계마다 실제로 남는 것 (2026-08-13) — 새 카드를 만들지 않고 1px 룰 아래 한 줄로 붙인다.
+   'OUTPUT' 은 eyebrow 급 영문, 값은 본문 색이라 단계 설명(muted)보다 한 단계 앞에 읽힌다. */
+.tstep__out { margin-top: 20px; padding-top: 14px; border-top: 1px solid #d9d9d9; }
+.tstep__out i {
+  display: block; margin-bottom: 7px; font-style: normal;
+  font-family: var(--font); font-size: 14px; font-weight: 700;
+  letter-spacing: .16em; color: #a4a4a4;
+}
+.tstep__out span { font-size: 14px; line-height: 1.6; }
+@keyframes tipPulse {
+  0%, 100% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--brand) 18%, transparent); }
+  50%      { box-shadow: 0 0 0 11px color-mix(in srgb, var(--brand) 6%, transparent); }
+}
+@keyframes noPop {
+  0%   { transform: scale(.6); }
+  55%  { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+.tstep__no { transition: color .34s cubic-bezier(.16,1,.3,1), background .34s cubic-bezier(.16,1,.3,1),
+             border-color .34s cubic-bezier(.16,1,.3,1), transform .34s cubic-bezier(.16,1,.3,1); }
+.tstep.is-on .tstep__no { transform: translateY(-2px); }
+.tstep__t { transition: transform .34s cubic-bezier(.16,1,.3,1); }
+@media (hover: hover) {
+.timeline .tstep:hover::before { border-color: var(--brand); }
+.timeline .tstep:hover .tstep__t { transform: translateX(4px); }
+.timeline .tstep:hover .tstep__no { transform: translateY(-4px); }
+}
+/* 진행선이 채워지는 속도 — 단계 스태거(420ms)와 어울리게 */
+.timeline__line i { transition: width .52s cubic-bezier(.16,1,.3,1); }
+
+/* ============================================================
+   업종별 `.wrows` — 기존 하오웹 실측 이식 (2026-08-26 세영 지시)
+   실측(1585): 행 높이 175 · overflow hidden · border 1px #606055
+     안쪽 `.wrow__base` max-width 1360 중앙 · padding 60 40 · gap 16 · 제목 가운데정렬
+     hover 시 검은 띠(#10100e)가 아래에서 올라오고 그 안에서 영문(흰색)과
+     96px 원형 사진이 15초에 파트 하나만큼 흐른다
+   ⚠ 글자 크기는 파나시아 값 — 제목 54 → 50 · 라벨/번호 → 14 · 마퀴 글자 → 25(50의 절반)
+   ⚠ `.wrow` 는 화면 전체 폭이고 안쪽만 컨테이너 폭이다. 파나시아 컨테이너는 좌우가
+     비대칭이라 `margin-inline:auto` 로는 제목과 어긋난다 — 컨테이너 자리에 맞춘다.
+   ============================================================ */
+.hw-biz__head{ text-align:center; }
+.hw-biz__head .txt2{ margin-top:3px; }
+.hw-biz__head .txt3{ margin-top:22px; }
+.wrows {
+  margin-top: 72px;
+  border-top: 1px solid var(--wline);
+  --wline: #606055;          /* myz 실측 `--border` */
+  /* ⛔ 2026-08-24 세영 지시 — "마우스 갖다대면 노란색이 아니라 검은색으로".
+     원래는 레퍼런스(myz) 실측값 그대로 크림 #ffffe3 바탕 + 먹색 글자였다.
+     페이지 전체가 밝아진 뒤로 크림 띠가 튀어 보여 **뒤집었다.**
+     ⚠ 둘을 **함께** 뒤집어야 한다. 바탕만 바꾸면 검은 띠에 먹색 글자가 되어 통째로 사라진다.
+     되돌리려면 --wmq-bg:#ffffe3 · --wmq-fg:#10100e 로. */
+  --wmq-bg: #10100e;         /* 마우스를 올리면 나타나는 띠의 바탕 — 검정 */
+  --wmq-fg: #ffffff;         /* 그 위 글자 — 흰색 (검정 위 21:1) */
+}
+.wrow {
+  position: relative; display: block; overflow: hidden;
+  border-bottom: 1px solid var(--wline);
+  color: inherit; text-decoration: none;
+}
+.wrow__base {
+  display: flex; align-items: center; gap: 16px;
+  width: 100%; max-width: 1400px; margin-inline: auto;
+  padding: 60px 40px;
+}
+.wrow__label {
+  flex: none; font-size: .7em; font-weight: 100;
+  color: color-mix(in srgb, currentColor 62%, transparent);
+}
+/* ⚠ 제목은 `--t-h3`(하오웹) 이다. 원본 72px 을 그대로 옮기지 말 것(세영 지시). */
+.wrow__title {
+  flex: 1; min-width: 0; margin-inline: 40px;
+  font-size: 50px; font-weight: 600; line-height: 1;
+  text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.wrow__meta { flex: none; font-size: 14px; font-family: var(--font); }
+
+/* 마퀴 레이어 — 평소엔 아래(101%)에 숨어 있다. 값은 JS 가 덮어쓴다. */
+.wrow__mq {
+  position: absolute; inset: 0; overflow: hidden; pointer-events: none;
+  transform: translateY(101%);
+  background: var(--wmq-bg); color: var(--wmq-fg);
+}
+/* ⚠⚠ 계층이 하나 더 있는 이유 — 원본은 GSAP 이라 트랙 하나에 x(흐름)와 y(진입)를 따로 줄 수 있다.
+   CSS 는 `transform` 이 한 속성이라 둘을 같은 요소에 주면 **나중 것이 앞의 것을 지운다**
+   (흐름이 멈추거나 진입이 안 먹는다). 그래서 세로 이동은 `.wrow__shift`, 가로 흐름은
+   `.wrow__track` 으로 나눠 맡긴다. 합치지 말 것. */
+.wrow__shift { height: 100%; }
+.wrow__track { display: flex; height: 100%; width: max-content; align-items: center; }
+.wrow__part { display: flex; align-items: center; flex: none; }
+.wrow__mqt { font-size: calc(50px * .5); font-weight: 300; margin-inline: 80px; white-space: nowrap; }
+.wrow__mqi { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: none; }
+/* 흐름: 파트 하나 폭만큼 15초에 밀린다(원본 duration 15 · ease none · repeat -1).
+   파트가 N개이므로 -100%/N 이 정확히 파트 하나다. N 은 JS 가 --parts 로 알려 준다. */
+.wrow__track--run { animation: wrowmove 15s linear infinite; }
+@keyframes wrowmove { to { transform: translateX(calc(-100% / var(--parts, 4))); } }
+@media (prefers-reduced-motion: reduce) {
+  .wrow__track--run { animation: none; }
+  .wrow__mq { transition: none !important; }
+}
+@media (max-width: 900px) {
+  .wrow__base { padding: 28px 16px; }
+  .wrow__title { font-size: 22px; margin-inline: 16px; text-align: left; }
+  .wrow__mq { display: none; }        /* 터치 기기는 hover 가 없다 — 원본도 모바일은 썸네일만 쓴다 */
+}
+
+
+/* 안쪽 폭·위치를 파나시아 컨테이너와 맞춘다(원본은 중앙 1360). */
+.wrow__base{ max-width:none; width:calc(100% - 169px); margin-left:139px; margin-right:30px; }
+@media screen and (min-width:1683px){
+  .wrow__base{ width:1400px; margin-left:auto; margin-right:auto; }
+}
+@media screen and (max-width:1024px){
+  .wrow__base{ width:calc(100% - 60px); margin-left:30px; margin-right:30px; }
+}
+
+/* ============================================================
+   정렬 보정 (2026-08-26 서브·메인 전수 검수)
+   ============================================================ */
+
+/* ⚠⚠ 핀 구간만 좌단이 47px(1024~1400 구간은 109px) 어긋나 있었다.
+   `.mainCon-gsap-wrap` 은 핀 스페이서의 마진 복제 때문에 **풀폭·마진0** 으로 두는데,
+   그 안의 `.inner` 가 1400 고정 + `justify-content:center` 라 **가운데**에 놓인다.
+   다른 섹션의 컨테이너는 ≤1682px 에서 좌 139px 이므로 둘이 어긋난다.
+   래퍼는 그대로 두고(핀이 필요로 한다) **안쪽만 컨테이너와 같은 자리로** 옮긴다.
+   ⚠ 파일 끝에 두는 것이 중요하다 — 앞쪽 `@media (max-width:1400px)` 의
+     `width:100%; padding:0 30px` 를 덮어써야 한다. */
+@media screen and (max-width:1682px){
+  .main-con1{ justify-content:flex-start; }
+  .mainCon .main-con1 .inner{
+    width:calc(100% - 169px); margin-left:139px; margin-right:0; padding:0; }
+}
+@media screen and (max-width:1024px){
+  /* 이 구간의 컨테이너는 `calc(100% - 60px)` 중앙이다 — 핀 안쪽도 중앙으로 되돌린다 */
+  .main-con1{ justify-content:center; }
+  .mainCon .main-con1 .inner{
+    width:calc(100% - 60px); margin-left:auto; margin-right:auto; padding:0; }
+}
+
+/* ⚠ 보기 전환 스위치가 화면 밖으로 7px 나가 잘렸다. `100vw` + `margin-left:50%` +
+   `translateX(-50%)` 로 화면 중앙을 잡았는데, 파나시아 컨테이너는 **좌우 비대칭**이라
+   50% 가 화면 중앙이 아니다. 게다가 `100vw` 는 스크롤바를 포함해 clientWidth 보다 넓다.
+   컨테이너 폭에서 되돌리는 방식(카드 그리드와 같은 계산)으로 바꾼다. */
+.hw-sec .viewsw-wrap{
+  width:100vw; max-width:100vw;
+  margin-left:calc((100vw - 1400px) / -2); transform:none;
+  padding-inline:0; padding-right:48px;
+}
+@media screen and (max-width:1682px){
+  .hw-sec .viewsw-wrap{ width:calc(100% + 169px); max-width:none; margin-left:-139px; }
+}
+@media screen and (max-width:1024px){
+  .hw-sec .viewsw-wrap{ width:calc(100% + 60px); margin-left:-30px; padding-right:30px; }
+}
+
+/* ⚠ 칼럼 섹션은 스와이퍼를 화면 끝까지 흘리려고 컨테이너를 풀폭으로 쓴다. 그러면 제목이
+   **화면** 중앙(792)에 놓여, 컨테이너 중앙(847)에 놓이는 다른 가운데정렬 섹션
+   (업종별·GET STARTED)과 55px 어긋난다. 제목만 컨테이너 폭으로 되돌린다. */
+.news-swiper-container > .inner > .bluetext,
+.news-swiper-container > .inner > .txt2{
+  width:1400px; margin-left:auto; margin-right:auto; }
+@media screen and (max-width:1682px){
+  .news-swiper-container > .inner > .bluetext,
+  .news-swiper-container > .inner > .txt2{
+    width:calc(100% - 169px); margin-left:139px; margin-right:30px; }
+}
+@media screen and (max-width:1024px){
+  .news-swiper-container > .inner > .bluetext,
+  .news-swiper-container > .inner > .txt2{
+    width:calc(100% - 60px); margin-left:auto; margin-right:auto; }
+}
+
+/* ⚠⚠ 타임라인에 **반응형이 없었다**(2026-08-26 전수 검수에서 발견).
+   5열 고정이라 모바일에서 칸이 73px 로 눌리고, 73×5 + 36×4 = **509px** 를 강제해
+   문서 전체가 390 화면보다 넓어졌다 — 48장 전부에서 가로가 밀린 진짜 원인이 이것 하나였다.
+   ⚠ 선(.timeline__line)과 점(.tstep::before)은 **가로 한 줄**을 전제로 한 장치라
+     여러 줄로 접히면 자리를 잃는다. 접히는 순간 숨기고 번호 배지에 맡긴다. */
+@media screen and (max-width:1024px){
+  .timeline, .timeline--4, .timeline--3{
+    grid-template-columns:repeat(2,1fr); gap:40px 24px; padding-top:0; }
+  .timeline__line{ display:none; }
+  .tstep::before{ display:none; }
+  .tstep__t{ min-height:0; }
+}
+@media screen and (max-width:768px){
+  .timeline, .timeline--4, .timeline--3{ grid-template-columns:1fr; gap:32px; }
+}
+
+/* ⚠ 모바일 푸터 — 원본 파나시아는 Information 자리에 항목이 **둘**뿐이라 한 줄로 늘어놓아도
+   됐다. 하오웹은 전화·이메일·사업자 정보·서비스로 **넷**이라 390px 화면에서 화면 밖으로
+   119px 밀려 잘렸다(2026-08-26 전수 검수). 줄바꿈을 허용한다. */
+@media screen and (max-width:1024px){
+  #footer .ftList li:nth-child(3),
+  #footer .ftList li:last-child{ flex-wrap:wrap; row-gap:14px; }
+  #footer .ftList li div{ margin-bottom:0; }
+}
+
+/* ⚠ 「왜 하오웹인가요?」의 이미지가 `max-width:560px` 고정이라 390px 화면에서 화면 밖으로
+   나갔다(suffix 의 `padding-right:93px` 까지 더해져 653px). 모바일에서는 폭을 풀어준다. */
+@media screen and (max-width:1024px){
+  .mainCon .main-con1 .inner .suffix{ width:100%; padding-right:0; padding-bottom:0; }
+  .mainCon .main-con1 .inner .suffix .img-banner img{ max-width:100%; }
+}
+
+/* ⚠ 위에서 줄바꿈을 허용하자 이번엔 **제목까지 flex 아이템**이 되어 항목과 한 줄에 붙었다
+   (「Information전화」·「Contact무료 홈페이지 제안받기」). 제목은 한 줄을 통째로 쓰게 한다. */
+@media screen and (max-width:1024px){
+  #footer .ftList li:nth-child(3) > span,
+  #footer .ftList li:last-child > span{ flex:0 0 100%; }
+  #footer .ftList li:last-child > span:not(:first-child){ margin-top:14px; }
+}
+
+/* ⚠ `margin-right:38px` 로 늘어놓으니 두 번째 열이 내용 길이에 따라 밀려 세로선이 안 맞았다
+   (전화/이메일 줄과 사업자정보/서비스 줄이 7px 어긋남). 2열 그리드로 고정한다. */
+@media screen and (max-width:1024px){
+  #footer .ftList li:nth-child(3){
+    display:grid; grid-template-columns:repeat(2,1fr); gap:18px 20px; }
+  #footer .ftList li:nth-child(3) > span{ grid-column:1 / -1; }
+  #footer .ftList li:nth-child(3) div{ margin-right:0; }
+}
+
+/* ⚠ 메인에 남아 있던 밝은 면 잔글씨 셋도 같은 기준(#6e6a60 · 4.9:1)으로 올린다.
+   단계의 OUTPUT 라벨과 플랜의 PAGES·부연은 장식이 아니라 읽어야 하는 정보다. */
+.tstep__out i{ color:#6e6a60; }
+.hw-plans .plan .scale i, .hw-plans .plan .scale s{ color:#6e6a60; }
+
+/* ⚠ 모바일 2열 그리드에서 사업자 정보가 좁은 칸에 들어가 「528-87-」/「01037」처럼
+   등록번호가 중간에서 끊겼다(2026-08-26). 이 항목만 한 줄을 통째로 쓴다. */
+@media screen and (max-width:1024px){
+  #footer .ftList li:nth-child(3) div:nth-of-type(3){ grid-column:1 / -1; }
+}
+
+/* 업종 행 아래 CTA — 마지막 행의 아래 선과 섹션 패딩 사이가 한 칸 비어 보였다.
+   ⚠ 원본 하오웹은 `sec--tight` 라 그 여백이 짧아 티가 안 났는데, 파나시아 `hw-sec` 은
+   150px 이라 빈 행처럼 읽혔다(2026-08-27 세영 지적). 그 자리를 CTA 로 채운다. */
+/* 원본 실측: 행 목록 아래 `padding-top:56px` 자리에 버튼 둘, 가운데 정렬 */
+.hw-biz__cta{ margin-top:56px; }
+.hw-biz__cta .hw-btns{ margin-top:0; justify-content:center; }
+@media screen and (max-width:1024px){ .hw-biz__cta{ margin-top:40px; } }
+
+
+/* ============================================================
+   내비게이션 — 기존 하오웹(design-preview) 것을 **추출 도구로** 옮겼다
+   (2026-08-27 세영: 「내비게이션 디자인과 모션도 이전 하오웹 것을 그대로.
+    햄버거와 햄버거를 눌렀을 때 나오는 화면까지 똑같이」)
+   ⚠⚠ 처음엔 `.nav`·`.mm`·`.navpanel` 로 **시작하는** 셀렉터만 뽑아 6개를 놓쳤다:
+     · `.nav__group{position:relative}` — 없으면 드롭다운이 항목이 아니라 화면 폭을 다 쓴다
+     · `body:has(.subhero) .nav … {color:#fff}` — 없으면 사진 위에서 메뉴가 통째로 묻힌다
+     · 같은 조건의 로고 교체(`logo-on-dark.png`)
+     → 셀렉터가 조건부(`body:has(…)`)일 수 있으니 **포함** 기준으로 뽑을 것.
+   ⚠ 파나시아 헤더(#header · #headerY 레일 · .allMenuWrap)는 마크업이 통째로 빠져 CSS 가
+     매치될 곳이 없다 — 지우지 않는다(되돌릴 때 필요).
+   ⚠ 원본 토큰은 실제값으로 치환했다. `.nav__inner` 는 원래부터 풀폭 + padding 30px 이라
+     파나시아 컨테이너와 무관하다.
+   ============================================================ */
+.nav {position: fixed; inset: 0 0 auto 0; z-index: 50; padding-block: 0; background: transparent; transition: background-color .35s ease;}
+.nav.is-stuck, .nav.is-open {background: rgba(11,16,38, .72); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, .12);}
+.nav.is-open {background: rgba(11,16,38, .92);}
+.nav.is-stuck .nav__link, .nav.is-stuck .nav__burger,
+.nav.is-open .nav__link, .nav.is-open .nav__burger {color: #fff;}
+.nav.is-stuck .nav__logo img, .nav.is-open .nav__logo img {content: url('../img/logo-on-dark.png');}
+.nav__inner {width: 100%; max-width: none; margin-inline: 0; padding-inline: 30px; height: 80px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px;}
+.nav__inner > .nav__logo {justify-self: start;}
+.nav__inner > .nav__burger {justify-self: end;}
+.nav__links {display: flex; align-items: center; gap: 0; justify-self: center;}
+.nav__link {font-size: 16.23px; font-weight: 500; text-transform: none; letter-spacing: normal; color: #0b1026; position: relative; display: inline-block; height: 80px; display: inline-flex; align-items: center; padding-block: 0; padding-inline: 12px;}
+.nav__link {transition: color .4s ease-in-out;}
+.nav__link:hover, .nav__link[aria-current='page'] {color: var(--brand);}
+.nav__logo {display: flex; align-items: center; height: 32px; flex: none;}
+.nav__logo img {height: 30px; width: auto; transition: transform .3s ease;}
+.nav__logo img {content: url('../img/logo-on-light.png');}
+.nav__logo:hover img {transform: rotate(-4deg);}
+.nav__burger {display: flex; flex-direction: column; justify-content: center; width: 120px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; box-sizing: border-box;}
+.nav__burger .line {display: block; width: 120px; height: 2px; margin: 4px auto; background: currentColor; transition: transform .4s ease-in-out;}
+.nav__burger[aria-expanded='true'] .line:nth-child(1) {transform: translateY(5px) rotate(45deg);}
+.nav__burger[aria-expanded='true'] .line:nth-child(2) {transform: translateY(-5px) rotate(-45deg);}
+
+@media (max-width: 900px) {
+  .nav__burger, .nav__burger .line {width: 34px;}
+}
+body:has(.hero--iw) .nav:not(.is-stuck):not(.is-open) .nav__link,
+body:has(.hero--iw) .nav:not(.is-stuck):not(.is-open) .nav__burger,
+body:has(.subhero) .nav:not(.is-stuck):not(.is-open) .nav__link,
+body:has(.subhero) .nav:not(.is-stuck):not(.is-open) .nav__burger {color: #fff;}
+body:has(.hero--iw) .nav:not(.is-stuck):not(.is-open) .nav__logo img,
+body:has(.subhero) .nav:not(.is-stuck):not(.is-open) .nav__logo img {content: url('../img/logo-on-dark.png');}
+.nav__group {position: relative; display: flex; align-items: center;}
+.mm {position: absolute; top: 70px; left: -18.6px; width: calc(100% + 37.1px); z-index: 99; text-align: left; visibility: hidden; opacity: 0; pointer-events: none; transition: opacity .2s cubic-bezier(.4, 0, 1, 1), visibility .2s cubic-bezier(.4, 0, 1, 1);}
+.mm::before {content: ''; position: absolute; top: 0; left: 0; right: 0; height: 0; background: var(--brand); border-radius: 18.6px; transition: height .2s cubic-bezier(.4, 0, 1, 1);}
+.nav__group[data-open='true'] .mm {visibility: visible; opacity: 1; pointer-events: auto;}
+.nav__group[data-open='true'] .mm::before {height: 100%;}
+.mm__inner {position: relative; z-index: 1; width: 100%; max-width: none; margin-inline: 0; padding: 0;}
+.mm__eyebrow {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);}
+.mm__grid {display: block; padding: 15px 0;}
+.mm__link {display: block; padding: 8px 10px; font-size: 14px; font-weight: 400; line-height: 1.4; text-align: center; color: #fff; opacity: 0; transition: opacity .25s ease;}
+.nav__group[data-open='true'] .mm__link {opacity: .9; transition: all .8s ease-in-out;}
+.nav__group[data-open='true'] .mm__link:nth-child(1) {transition-delay: .1s;}
+.nav__group[data-open='true'] .mm__link:nth-child(2) {transition-delay: .2s;}
+.nav__group[data-open='true'] .mm__link:nth-child(3) {transition-delay: .3s;}
+.nav__group[data-open='true'] .mm__link:nth-child(4) {transition-delay: .4s;}
+.nav__group[data-open='true'] .mm__link:nth-child(5) {transition-delay: .5s;}
+.nav__group[data-open='true'] .mm__link:nth-child(6) {transition-delay: .6s;}
+.nav__group[data-open='true'] .mm__link:nth-child(7) {transition-delay: .7s;}
+.nav__group[data-open='true'] .mm__link:nth-child(8) {transition-delay: .8s;}
+.nav__group[data-open='true'] .mm__link:nth-child(n+9) {transition-delay: .9s;}
+.mm__link:hover, .mm__link[aria-current='page'] {opacity: 1;}
+.mm__link.is-soon {opacity: .45; pointer-events: none;}
+.navpanel__link.is-soon {color: rgba(255, 255, 255, .38); pointer-events: none;}
+.navpanel {position: fixed; inset: 0; z-index: 49; visibility: hidden; pointer-events: none; overflow-y: auto;}
+.navpanel[data-open='true'] {visibility: visible; pointer-events: auto;}
+.navpanel__bg {position: fixed; inset: 0 0 0 auto; width: 0; background: #0b0b0b; transition: width .6s cubic-bezier(.4, 0, .2, 1);}
+.navpanel[data-open='true'] .navpanel__bg {width: 100%;}
+body:has(.navpanel[data-open='true']) .nav {opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility .3s ease;}
+.navpanel__inner {position: relative; z-index: 1; width: 100%; max-width: 1380px; margin-inline: auto; padding-inline: 30px; opacity: 0; transition: opacity .3s ease;}
+.navpanel[data-open='true'] .navpanel__inner {opacity: 1; transition-delay: .4s;}
+.navpanel__title {margin: 0; padding-top: 102px; font-family: inherit; font-size: clamp(34px, 3.87vw, 56px); font-weight: 700; letter-spacing: -.004em; color: #fff;}
+.navpanel__close {position: absolute; top: 114px; right: 30px; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; background: #fff; color: #111; display: flex; align-items: center; justify-content: center; transition: transform .3s ease;}
+.navpanel__close svg {width: 18px; height: 18px;}
+.navpanel__close:hover {transform: rotate(90deg);}
+.navpanel__cols {margin-top: 78px; padding-bottom: 90px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));}
+.navpanel__group {padding: 0 28px 40px; border-left: 1px solid rgba(255, 255, 255, .1); border-top: 0;}
+.navpanel__group:nth-child(6n + 1) {border-left: 0;}
+.navpanel__h {margin: 0 0 34px; min-height: 72px; font-size: clamp(20px, 1.95vw, 28px); font-weight: 600; line-height: 1.3; letter-spacing: -.008em; color: #fff;}
+.navpanel__link {display: block; padding: 9px 0; font-size: clamp(15px, 1.29vw, 18.5px); font-weight: 300; line-height: 1.3; color: rgba(255, 255, 255, .82); transition: color .25s ease;}
+.navpanel__link:hover, .navpanel__link[aria-current='page'] {color: var(--brand);}
+.navpanel__link.is-soon {color: rgba(255, 255, 255, .38); pointer-events: none;}
+
+@media (max-width: 900px) {
+  .navpanel__title {padding-top: 76px;}
+  .navpanel__close {top: 84px;}
+  .navpanel__cols {margin-top: 48px; grid-template-columns: 1fr;}
+  .navpanel__group {padding: 0 0 30px; border-left: 0;}
+  .navpanel__h {min-height: 0; margin-bottom: 16px;}
+  .nav__links {display: none;}
+  .nav__burger {display: block; width: 28px; height: 28px; color: #0b1026; margin-left: auto; position: relative; z-index: 51;}
+  .nav__burger svg {width: 100%; height: 100%;}
+  .nav__burger .ic-close, .nav__burger[aria-expanded='true'] .ic-menu {display: none;}
+  .nav__burger[aria-expanded='true'] .ic-close {display: block; color: #0b1026;}
+}
+
+@media (max-width: 1320px) {
+  .nav__links {display: none;}
+  .nav__burger {display: block; width: 28px; height: 28px; color: #0b1026; margin-left: auto; position: relative; z-index: 51;}
+  .nav__burger svg {width: 100%; height: 100%;}
+  .nav__burger .ic-close, .nav__burger[aria-expanded='true'] .ic-menu {display: none;}
+  .nav__burger[aria-expanded='true'] .ic-close {display: block; color: #0b1026;}
+}
+body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__link,
+body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__burger {color: #0b1026;}
+body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__logo img {content: url('../img/logo-on-light.png');}
+
+/* ============================================================
+   차별화된 서비스 — 아코디언 (soijeong.com 「Award Winner」 실측 이식)
+   2026-08-27 세영: 「모션을 똑같이 넣어주고」
+   실측: 펼침 384 / 접힘 105 · transition `width .4s` · 얹으면 펼쳐진다(자동 전환 없음)
+   ⚠ 글자 크기는 레퍼런스 px(제목 19.8 / 설명 11.88)을 옮기지 않았다. 기존 카드가 쓰던
+     하오웹 값(제목 28 / 본문 18 / 칩 14)을 그대로 쓴다 — 「폰트·크기는 기존 토큰 유지」.
+   ============================================================ */
+.acc{ padding:150px 0; }
+.acc__badge{ font-size:19px; font-weight:700; color:var(--brand); }
+.acc__headrow{ display:flex; align-items:center; gap:24px; margin-top:14px; }
+.acc__title{ font-size:50px; font-weight:800; line-height:1.3; letter-spacing:-.03em; margin:0; }
+/* 레퍼런스의 「더보기」 알약 버튼 — 제목 옆에 붙는다 */
+.acc__more{
+  display:inline-flex; align-items:center; gap:10px; flex:none;
+  padding:14px 26px; border-radius:var(--r-btn);
+  background:var(--brand); color:#fff; font-size:15px; font-weight:600;
+  transition:background-color .3s ease;
+}
+.acc__more:hover{ background:var(--brand-hover); }
+.acc__more svg{ width:15px; height:15px; fill:currentColor; }
+.acc__sub{ margin-top:18px; font-size:16px; line-height:1.7; color:#606060; }
+
+.acc__list{ display:flex; gap:12px; list-style:none; margin:56px 0 0; padding:0; }
+/* ⚠ 레퍼런스는 width 를 전환한다. flex-basis 로 같은 결과를 내되 남는 폭이 생기지 않게
+     flex-grow 는 주지 않는다 — 주면 접힌 카드가 제멋대로 넓어져 105 가 무너진다. */
+/* ⚠ 접힘 폭은 실측값 105 를 «그대로» 박지 않는다. 9장 기준 8×105 + 384 + gap 96 = 1320 이라
+     1400 컨테이너 오른쪽에 빈칸이 남았다(2026-08-27 실측 1088/1415).
+     레퍼런스도 컨테이너를 꽉 채우므로, 남는 폭을 접힌 8장이 나눠 갖게 계산식으로 둔다.
+     — 9장 · gap 12 · 펼침 384 기준. 카드 수를 바꾸면 이 나눗수(8)도 함께 고쳐야 한다. */
+.acc__item{
+  position:relative; flex:0 0 calc((100% - 384px - 96px) / 8); height:470px; overflow:hidden;
+  border-radius:var(--r-card); background:#f4f4f4; color:#222; cursor:pointer;
+  transition:flex-basis .4s cubic-bezier(.4,0,.2,1), background-color .4s ease, color .4s ease;
+}
+.acc__item.is-open{ flex-basis:384px; background:var(--brand); color:#fff; }
+
+/* 큰 번호 — 접혔을 때는 좁아서 가운데로 온다 */
+.acc__no{
+  position:absolute; top:24px; right:0; left:0; text-align:center;
+  font-size:24px; font-weight:700; line-height:1; letter-spacing:-.02em;
+  color:currentColor; opacity:.34; pointer-events:none;
+  transition:font-size .4s ease, opacity .4s ease;
+}
+.acc__item.is-open .acc__no{
+  left:auto; right:28px; text-align:right; font-size:112px; opacity:.2; letter-spacing:-.04em;
+}
+
+/* 접힌 카드의 세로 제목 — 레퍼런스와 같이 **눕힌 가로 글자**(rotate 90) 다.
+   ⚠ `writing-mode:vertical-rl` 은 한글이 «서서» 한 자씩 쌓인다. 레퍼런스는 누워 있다. */
+.acc__vert{
+  position:absolute; top:64px; left:50%;
+  transform-origin:0 0; transform:rotate(90deg) translateY(-50%);
+  white-space:nowrap; font-size:18px; font-weight:600; letter-spacing:-.02em;
+  transition:opacity .25s ease;
+}
+.acc__item.is-open .acc__vert{ opacity:0; }
+
+/* 펼쳤을 때 보이는 본문 — 폭을 384 로 **고정**한다.
+   ⚠ 폭을 100% 로 두면 접히는 0.4초 동안 글이 105px 안으로 짓눌려 우그러진다. */
+.acc__body{
+  position:absolute; left:0; bottom:0; width:384px; padding:0 40px 46px;
+  opacity:0; transition:opacity .28s ease;
+}
+.acc__item.is-open .acc__body{ opacity:1; transition-delay:.12s; }
+.acc__ct{ margin:0; font-size:30px; font-weight:800; line-height:1.25; letter-spacing:-.03em; }
+.acc__q{ margin:22px 0 0; font-size:19px; font-weight:700; line-height:1.6; letter-spacing:-.02em; }
+.acc__a{ margin:8px 0 0; font-size:19px; font-weight:400; line-height:1.6; letter-spacing:-.02em; }
+.acc__a b{ color:#fff; }
+.acc__tags{ margin-top:26px; display:flex; flex-wrap:wrap; gap:8px; }
+.acc__tags span{
+  font-size:15px; font-weight:500; padding:8px 15px; border-radius:999px;
+  color:#fff; background:rgba(0,0,0,.16);
+}
+
+@media screen and (max-width:1600px){
+  .acc__item{ flex-basis:calc((100% - 352px - 96px) / 8); }
+  .acc__item.is-open{ flex-basis:352px; }
+  .acc__body{ width:352px; padding:0 32px 40px; }
+}
+@media screen and (max-width:1280px){
+  /* ⚠ 좁아지면 9장이 다 들어가지 않는다. 아코디언을 접고 **옆으로 넘겨 보는** 목록으로 바꾼다. */
+  .acc__list{ overflow-x:auto; padding-bottom:8px; -webkit-overflow-scrolling:touch; }
+  .acc__item, .acc__item.is-open{ flex:0 0 300px; background:#f4f4f4; color:#222; }
+  .acc__item:nth-child(odd), .acc__item:nth-child(odd).is-open{ background:var(--brand); color:#fff; }
+  .acc__vert{ display:none; }
+  .acc__body{ position:static; width:auto; opacity:1; padding:96px 28px 36px; }
+  .acc__no{ left:auto; right:24px; text-align:right; font-size:64px; opacity:.18; }
+  .acc__item:nth-child(even) .acc__a b{ color:var(--brand); }
+  .acc__item:nth-child(even) .acc__tags span{ color:rgba(0,0,0,.74); background:rgba(0,0,0,.07); }
+}
+@media screen and (max-width:1024px){
+  .acc{ padding:90px 0; }
+  .acc__title{ font-size:34px; }
+  .acc__headrow{ flex-wrap:wrap; gap:16px; }
+}
+
+/* ============================================================
+   흐르는 문구 — 레퍼런스와 같은 자리(아코디언 바로 아래)
+   실측: 800 굵기 · 95px · 어두운 바탕 · 초당 23px
+   ⚠ 속도는 세영 지시로 조금 빠르게(35px/초, JS 에서 준다).
+     글자색은 하오웹 포인트 컬러. 크기는 화면 폭에 맞춰 clamp 로 둔다.
+   ============================================================ */
+/* ⚠ 2026-08-27 세영: 「이 부분 검은 배경 삭제」. 레퍼런스는 어두운 바탕(#151515)에
+   주황 글자였지만, 우리는 바탕 없이 글자만 흐르게 둔다. 흰 바탕 위 브랜드색은 4.19:1 —
+   본문이라면 모자라지만 이 글자는 44px 이상(굵기 800)이라 큰 글자 기준(3:1)을 넘는다. */
+.flowtxt{ overflow:hidden; padding:44px 0; }
+.flowtxt__track{ display:flex; white-space:nowrap; will-change:transform; }
+/* 2026-08-27 세영: 「더 크게, 색은 튀니까 연하게」 — 워터마크처럼 가라앉힌 브랜드색 */
+.flowtxt__part{
+  display:inline-block; flex:none; padding-right:72px;
+  font-size:clamp(56px, 8.2vw, 128px); font-weight:800; line-height:1.15;
+  letter-spacing:-.02em; color:rgba(0,0,250,.18);
+}
+@media screen and (max-width:1024px){ .flowtxt{ padding:30px 0; } }
+
+/* ============================================================
+   스크롤 다운 표시 — miracell.co.kr/kr 실측 이식 (2026-08-27 세영)
+   실측: 래퍼 좌 30 · 하 80 · 원 60×60(4px rgba(255,255,255,.1), 안쪽 세로 flex 가운데) ·
+   점 6px 흰 원 3개(위 두 점 사이 1px), keyframes 10%→.25 / 20%→.5 / 30%→1,
+   1.5s 무한, 딜레이 0 / .2s / .3s · 글 15/500 rgba(255,255,255,.5) · 원과 글 사이 24px.
+   ⚠⚠ 기준은 **사진 박스(video-wrap) 안**이어야 한다. 섹션 기준으로 두면 로드 시(알약이
+     아직 작을 때) 표시가 흰 배경 위에 떠서 흰 점·흰 글자가 통째로 안 보인다(실측).
+     사진 안이면 축소·확대 어느 상태에서도 어두운 사진 위다. */
+/* ⚠ 로드 시에는 히어로 알약 밖 «흰 배경» 위라 흰 점·글자가 통째로 안 보였고,
+   사진 박스 안에 넣으면 알약 곡선(overflow)에 잘렸다(둘 다 실측).
+   → 섹션 기준으로 두고 **배경 상태에 따라 색을 바꾼다** — 기본 먹색,
+   히어로가 펼쳐지면(.mv-ix_visual_box.on) 흰색(실측값 그대로). */
+.scrolldown{
+  position:absolute; left:30px; bottom:80px; z-index:5;
+  display:flex; align-items:center; gap:24px; pointer-events:none;
+}
+.scrolldown__ring{
+  width:60px; height:60px; border:4px solid rgba(11,16,38,.12); border-radius:50%;
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+  transition:border-color .4s ease;
+}
+.scrolldown__dot{
+  width:6px; height:6px; border-radius:6px; background:#0b1026; opacity:.25;
+  animation:sd_dotfade 1.5s infinite; transition:background-color .4s ease;
+}
+section.visual:has(.mv-ix_visual_box.on) .scrolldown__ring{ border-color:rgba(255,255,255,.1); }
+section.visual:has(.mv-ix_visual_box.on) .scrolldown__dot{ background:#fff; }
+section.visual:has(.mv-ix_visual_box.on) .scrolldown__txt{ color:rgba(255,255,255,.5); }
+.scrolldown__dot + .scrolldown__dot{ margin-top:1px; }
+.scrolldown__dot:nth-child(2){ animation-delay:.2s; }
+.scrolldown__dot:nth-child(3){ animation-delay:.3s; }
+@keyframes sd_dotfade{ 10%{ opacity:.25; } 20%{ opacity:.5; } 30%{ opacity:1; } }
+.scrolldown__txt{ font-size:15px; font-weight:500; color:rgba(11,16,38,.5); margin:0; transition:color .4s ease; }
+@media screen and (max-width:1024px){ .scrolldown{ left:20px; bottom:40px; } }
+
+/* ============================================================
+   등장 모션 — 기존 하오웹 것을 그대로 (2026-08-27 세영: 「서브페이지에 모션 좀 넣어줘, 다양하게」)
+   2026-08-27 sub.css → main.css 이동: 옛 하오웹(haoweb/index) 타이틀 모션 이식으로
+   index 에도 걸린다. 재생은 anim.js — 완전히 벗어나면 리셋, 재진입마다 다시 재생
+   (세영: 「스크롤을 내릴때마다 모션이 있는 타이틀」). 리셋이 스냅백인 이유:
+   트랜지션이 played 상태에만 선언돼 있어 속성을 지우면 즉시 원위치다.
+   ⚠ 마크업에는 `data-anim`·`data-anim="lines"`·`data-fade` 가 **이미 붙어 있었다.**
+     파나시아에 이 규칙과 JS 가 없어 **아무 일도 일어나지 않고** 있었을 뿐이다.
+   세 갈래로 다르게 들어온다:
+     · `data-anim`        글자 단위 — 오른쪽에서 하나씩 (제목)
+     · `data-anim="lines"` 줄 단위 — 마스크 아래에서 위로 (문단)
+     · `data-fade`        블록 통째 — 아래에서 24px 올라오며 (카드·이미지)
+   ============================================================ */
+.ta-char, .ta-line{ display:inline-block; will-change:transform, opacity; }
+[data-anim] .ta-char{ opacity:0; transform:translateX(20px); }
+[data-anim][data-played='true'] .ta-char{
+  opacity:1; transform:none;
+  transition:opacity .7s cubic-bezier(0,0,.2,1), transform .7s cubic-bezier(0,0,.2,1); }
+.ta-mask{ display:block; overflow:hidden; }
+[data-anim] .ta-mask .ta-line{ opacity:0; transform:translateY(105%); }
+[data-anim][data-played='true'] .ta-mask .ta-line{
+  opacity:1; transform:none;
+  transition:opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1); }
+[data-fade]{ opacity:0; transform:translateY(24px); }
+[data-fade][data-played='true']{
+  opacity:1; transform:none;
+  transition:opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1); }
+/* 소제목은 조금 짧고 빠르게 — 질문이 먼저 들어오고 제목이 뒤따르는 순서가 보이게 */
+.askq[data-fade], .eyebrow[data-fade], .bluetext[data-fade]{ opacity:0; transform:translateY(14px); }
+.askq[data-fade][data-played='true'], .eyebrow[data-fade][data-played='true'],
+.bluetext[data-fade][data-played='true']{
+  opacity:1; transform:none;
+  transition:opacity .62s cubic-bezier(.19,1,.22,1), transform .62s cubic-bezier(.19,1,.22,1); }
+
+@media (prefers-reduced-motion: reduce){
+  [data-anim] .ta-char, [data-anim] .ta-mask .ta-line, [data-fade]{
+    opacity:1 !important; transform:none !important; }
+  .tstep{ opacity:1 !important; transform:none !important; }
+}
+
+/* ============================================================
+   숫자 폰트 — 옛 하오웹(haoweb) Space Grotesk 이식 (2026-08-27 세영: 「숫자 폰트도 예뻐」)
+   대상: 카드·단계 번호, 실적 숫자, 플랜 규모, 영문 실적 라벨.
+   크기·굵기·색은 각 컴포넌트 기존 값 그대로 — 서체만 바꾼다(폰트·크기 고정 원칙).
+   국문이 섞인 값(「20페이지」)은 스택 폴백으로 국문만 Pretendard 가 받는다.
+   ⚠ 워드마크 밴드(.txtsec__line)는 Poppins 유지 — campton 대체로 세영이 확정한 서체다.
+   ============================================================ */
+.perf__no em, .perf__en, .acc__no,
+.step__no, .tstep__no, .biz-incl__no, .biz-band__no, .biz-grid__no,
+.dgr__no, .zig__no, .pcard__nm, .plan__scale b{
+  font-family:var(--font-num);
+}
+
+/* 버튼 hover 리프트 — 옛 하오웹(haoweb) .btn-primary:hover translateY(-2px) 실측 이식.
+   색 전환은 기존 규칙 그대로, 위로 2px 뜨는 움직임만 더한다. */
+.button.add-button{ transition:background .2s, color .2s, border-color .2s, transform .22s cubic-bezier(.22,1,.36,1); }
+.button.add-button:hover{ transform:translateY(-2px); }
+
+/* 실적 숫자 팝 — 옛 하오웹(haoweb) noPop 실측 이식(세기 시작할 때 한 번 튀어오른다).
+   카운트업 자체는 기존 바로웹 이식(main.js) 그대로. */
+@keyframes noPop{ 0%{ transform:scale(.5); } 55%{ transform:scale(1.16); } 100%{ transform:scale(1); } }
+.perf__no em{ display:inline-block; }
+.perf__no em.num-pop{ animation:noPop .55s cubic-bezier(.22,1,.36,1) both; transform-origin:center center; }
+@media (prefers-reduced-motion: reduce){
+  .perf__no em.num-pop{ animation:none; }
+}
+
+/* ============================================================
+   con3 목업 오버레이(.c3m) — 메인 SEO·AEO·GEO (2026-08-28 세영)
+   1차: 브라우저+폰+챗 창 → 2차: 「대부분 모바일로 본다 — 셋 다 폰으로,
+   메인에는 핸드폰 전체가 통으로」. 폰 풀 프레임(노치·상태바·홈바) 3대,
+   장면만 다르다: 검색 결과 / AI 답변 박스 / AI 챗 앱.
+   타이핑 모션은 main.js initCon3Mocks — 링크 전환·재진입마다 재생.
+   ⚠ index 는 sub.css 를 싣지 않아 .svis 재사용 불가(메인 전용 컴포넌트).
+   파란 제목·AI 그라데이션은 목업 재현용 고정색 — 사이트 UI 로 새지 말 것.
+   ============================================================ */
+.mainCon .main-con3 .inner .left .list li{ position:relative; }
+/* 2026-08-28 세영 확정 위치: 폰은 **사진과 흰 면의 경계선에 걸친다**(반은 사진 위).
+   li 안에 두면 와이프 clip-path 에 경계에서 잘리므로, 폰은 .inner 직속 단일 요소
+   (.con3phone)로 빼고 장면 3개를 그 안에서 전환한다. li 의 .con3mock 은 딤 스크림만. */
+.con3mock{ position:absolute; inset:0; background:rgba(11,16,38,.36); }
+.con3phone{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  z-index:5; display:grid; }
+/* 폰이 경계에 걸치는 만큼 우측 텍스트는 오른쪽으로 비켜 선다(세영 스케치의 배치).
+   화면이 좁아지면 폰이 사진 쪽으로 물러나고 텍스트는 원래 중앙으로 복귀.
+   ⚠ 2026-08-28 세영 「이 간격이 이렇게 떨어질 수밖에 없어?」 — 우측 끝(mr24) 고정이던
+   것을 폰 옆 고정 간격으로 변경. 폰은 중앙선에서 151px 침범하므로 ml 231 = 간격 80 고정.
+   (우측 끝 고정이면 간격이 화면폭/2−717 로 늘어나 1920 에서 243px 였다) */
+.mainCon .main-con3 .inner .right .right-box{ margin-left:231px; margin-right:auto; }
+@media screen and (max-width:1440px){
+  .con3phone{ left:42%; }
+  .mainCon .main-con3 .inner .right .right-box{ margin-right:auto; }
+}
+@media screen and (max-width:1200px){
+  .con3phone{ left:auto; right:51%; transform:translateY(-50%); }
+}
+.con3phone .c3m-phone{ grid-area:1 / 1; opacity:0; transform:translateY(14px);
+  transition:opacity .45s cubic-bezier(.22,1,.36,1), transform .45s cubic-bezier(.22,1,.36,1);
+  pointer-events:none; }
+.con3phone .c3m-phone.on{ opacity:1; transform:none; }
+.c3m-phone, .c3m-phone *{ letter-spacing:0; word-break:keep-all; }
+.c3m-phone{ width:min(302px, 23vw); aspect-ratio:9/19;   /* 좁은 데스크톱에서 섹션 높이 초과 방지 */ display:flex; flex-direction:column;
+  background:#fff; border:8px solid #1c1c1e; border-radius:44px;
+  box-shadow:0 30px 80px rgba(10,15,30,.45); text-align:left; color:#202124; overflow:hidden; }
+.c3m-notch{ width:92px; height:22px; margin:8px auto 0; background:#1c1c1e; border-radius:999px; }
+.c3m-status{ display:flex; align-items:center; justify-content:space-between;
+  padding:6px 22px 0; font-size:11px; font-weight:700; }
+.c3m-status svg{ width:38px; height:10px; }
+.c3m-home{ width:104px; height:4px; margin:auto auto 12px;   /* 바닥 고정 */
+  margin-top:auto; margin-left:auto; margin-right:auto; background:#d9dbe1; border-radius:999px; }
+.c3m-spark{ font-style:normal; font-weight:700;
+  background:linear-gradient(120deg,#5b6cff,#b36bff);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.c3m-fav{ width:17px; height:17px; border-radius:50%; background:#eef1f6; color:#5f6368;
+  font-size:9px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+.c3m-pbody{ padding:12px 16px 14px; }
+
+/* 검색 필 (SEO·AEO 공용) */
+.c3m-q{ display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:600;
+  border:1px solid #e3e6eb; border-radius:999px; padding:9px 14px;
+  box-shadow:0 1px 5px rgba(32,33,36,.08); }
+.c3m-q svg{ width:13px; height:13px; flex:none; stroke:#9aa0a6; }
+.c3m-q .mic{ margin-left:auto; display:flex; }
+.c3m-q .mic svg{ stroke:var(--brand); }
+
+/* 검색 결과 (SEO) */
+.c3m-meta{ font-size:10.5px; color:#9aa0a6; margin:11px 2px 1px; }
+.c3m-hit{ padding:10px 2px; }
+.c3m-hit + .c3m-hit{ border-top:1px solid #f1f3f6; }
+.c3m-site{ display:flex; align-items:center; gap:7px; }
+.c3m-hit--top .c3m-fav{ background:var(--brand); color:#fff; }
+.c3m-sname{ font-size:11px; }
+.c3m-u{ font-size:9.5px; color:#5f6368; display:block; }
+.c3m-t{ font-size:14px; font-weight:600; color:#1a53d1; margin-top:4px; line-height:1.4; }
+.c3m-d{ font-size:11.5px; color:#5f6368; line-height:1.55; margin-top:4px; }
+
+/* 관련 검색 (SEO 하단 채움 — 2026-08-28 세영: 「하단이 텅 비어 이상해」) */
+.c3m-rel{ margin-top:12px; padding-top:11px; border-top:1px solid #f1f3f6; }
+.c3m-rel-t{ font-size:10.5px; font-weight:700; color:#9aa0a6; }
+.c3m-rel-chips{ display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.c3m-rel-chips span{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
+  border-radius:999px; padding:5px 11px; font-size:11px; color:#3c4043; background:#fafbfc; white-space:nowrap; }
+
+/* 탭 줄 + AI 답변 박스 (AEO) */
+.c3m-tabs{ display:flex; gap:13px; font-size:11px; color:#5f6368;
+  border-bottom:1px solid #f1f3f6; margin-top:11px; }
+.c3m-tabs b{ font-weight:600; color:#1a53d1; border-bottom:2px solid #1a53d1; padding-bottom:6px; }
+.c3m-tabs span{ padding-bottom:6px; }
+.c3m-aibox{ margin-top:11px; border:1px solid transparent; border-radius:12px; padding:12px 13px;
+  background:linear-gradient(#fff,#fff) padding-box, linear-gradient(120deg,#8a96ff,#c9a0ff) border-box; }
+.c3m-ailabel{ display:flex; align-items:center; gap:5px; font-size:11px; font-weight:800; margin-bottom:7px; }
+.c3m-ailabel b{ background:linear-gradient(120deg,#5b6cff,#b36bff);
+  -webkit-background-clip:text; background-clip:text; color:transparent; }
+.c3m-snipa{ font-size:12px; line-height:1.6; }
+.c3m-snipa b{ background:#f2f3ff; font-weight:700; }
+.c3m-src{ display:flex; align-items:center; gap:7px; margin-top:10px;
+  padding-top:9px; border-top:1px solid #f1f3f6; }
+.c3m-src .c3m-fav{ background:var(--brand); color:#fff; width:14px; height:14px; font-size:8px; }
+.c3m-src span:last-child{ font-size:10px; color:#5f6368; }
+
+/* AI 챗 앱 (GEO) — 앱 헤더 + 대화 */
+.c3m-phead{ display:flex; align-items:center; justify-content:center; gap:6px;
+  font-size:12px; font-weight:700; color:#202124; padding:9px 0 8px; margin:6px 16px 0;
+  border-bottom:2px solid transparent;
+  background:linear-gradient(#fff,#fff) padding-box, linear-gradient(90deg,#8a96ff,#c9a0ff) border-box; }
+.c3m-chat{ padding:12px 16px 4px; display:flex; flex-direction:column; gap:10px; flex:1; }
+.c3m-chat .c3m-input{ margin-top:auto; }
+.c3m-me{ align-self:flex-end; max-width:84%; font-size:12px; line-height:1.5;
+  background:#f1f3f6; padding:8px 13px; border-radius:15px; border-bottom-right-radius:5px; }
+.c3m-ai{ display:flex; gap:8px; align-items:flex-start; }
+.c3m-ava{ width:21px; height:21px; flex:none; border-radius:50%;
+  background:linear-gradient(135deg,#6b7cff,#b36bff); display:flex; align-items:center; justify-content:center; }
+.c3m-ava svg{ width:11px; height:11px; fill:#fff; }
+.c3m-ans{ font-size:12px; line-height:1.62; }
+.c3m-ans b{ color:var(--brand); }
+.c3m-think{ display:inline-flex; gap:4px; padding:6px 2px; }
+.c3m-think i{ width:5px; height:5px; border-radius:50%; background:#b7bdf5; animation:c3mThink 1s infinite; }
+.c3m-think i:nth-child(2){ animation-delay:.16s; }
+.c3m-think i:nth-child(3){ animation-delay:.32s; }
+@keyframes c3mThink{ 0%,100%{ opacity:.35; transform:translateY(0); } 50%{ opacity:1; transform:translateY(-3px); } }
+.c3m-chips{ display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; }
+.c3m-chip{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
+  border-radius:999px; padding:3px 9px; font-size:10px; color:#5f6368; background:#fafbfc; }
+.c3m-chip .c3m-fav{ width:12px; height:12px; font-size:7px; background:var(--brand); color:#fff; }
+.c3m-input{ display:flex; align-items:center; gap:8px; margin-top:2px;
+  border:1px solid #e3e6eb; border-radius:999px; padding:8px 8px 8px 14px; background:#fafbfc; }
+.c3m-input span:first-child{ flex:1; font-size:11.5px; color:#9aa0a6; }
+.c3m-send{ width:25px; height:25px; flex:none; border-radius:50%; background:#0b1026;
+  display:flex; align-items:center; justify-content:center; }
+.c3m-send svg{ width:11px; height:11px; stroke:#fff; }
+
+/* 타이핑 모션 */
+.c3m-caret{ display:inline-block; width:2px; height:1em; margin-left:2px; vertical-align:-2px;
+  background:#202124; opacity:0; }
+.typing-live .c3m-caret{ opacity:1; animation:c3mCaret .8s steps(1) infinite; }
+@keyframes c3mCaret{ 50%{ opacity:0; } }
+[data-tstep]{ opacity:0; transform:translateY(8px);
+  transition:opacity .45s cubic-bezier(.22,1,.36,1), transform .45s cubic-bezier(.22,1,.36,1); }
+[data-tstep].in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion: reduce){
+  [data-tstep]{ opacity:1 !important; transform:none !important; }
+}
+/* 링크 하단 쉬운 설명(2026-08-28 세영: 「호버하면 간략하고 쉽게 내용이」) —
+   현재 켜진 항목의 설명이 목록 아래에 뜨고, 호버 전환 때 살짝 밀려 들어온다. */
+.main-con3 .link-desc{ margin-top:32px; min-height:54px; font-size:17px; line-height:1.6;
+  color:#606060; opacity:0; transform:translateY(6px); }
+.main-con3 .link-desc.in{ opacity:1; transform:none;
+  transition:opacity .4s cubic-bezier(.22,1,.36,1), transform .4s cubic-bezier(.22,1,.36,1); }
+
+@media screen and (max-width:1023px){
+  .con3mock, .con3phone{ display:none; }   /* 모바일은 right-mo 목록이 대신한다 — 원본 구조 유지 */
+  .main-con3 .link-desc{ display:none; }
+}
