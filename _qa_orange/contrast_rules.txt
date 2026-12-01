@@ -1,47 +1,19 @@
 .bluetext
-.btn:hover, .button.add-button:hover
-.btn--brand, .button.add-button.brand-fill-btn
-.btn--brand:hover, .button.add-button.brand-fill-btn:hover
-.invert .btn:not(.btn--brand):hover, .invert .button.add-button:not(.brand-fill-btn):hover
-.gnb_campaign a
-.mainCon .main-con2 .btn-area ul li.active a
-.mainCon .main-con2 .business-swiper .swiper-slide:hover
-.mainCon .main-con4 .tag.brand-tag
 .mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+1) .card .tag
-.chatbotbox .bubble .bubble_box .chatbot_btn
-.chatbotbox .bubble .bubble_box .chatbot_btn a
 .hw-after .hw-step .no
-.hw-viz .viz-tabs button.active
 .hw-viz .viz-node span
 .hw-build .hw-step .no
-.hw-plans .plan .name .tag
 .hw-plans .plan .scale b
 .hw-proposal dt b
 .perf__en
-.tstep.is-on .tstep__no
-.mm__link
-.acc__more
-.acc__item.is-open
-.acc__a b
-.acc__tags span
-.acc__item:nth-child(odd), .acc__item:nth-child(odd).is-open
 .acc__item:nth-child(even) .acc__a b
-.c3m-hit--top .c3m-fav
-.c3m-src .c3m-fav
 .c3m-ans b
-.c3m-chip .c3m-fav
-.panel--fill
-.panel--fill .panel__body
 .step__no
-.faq__q
 .deflist dt b
-.plan__rec
 .plan__scale b
 .work__live
 .viewsw__btn[aria-pressed="true"]
-.drail-head__btn:hover
 .drail-head__t b
-.viz__tab[aria-pressed="true"]
 .viz__node span
 .form__alert
 .form__step
@@ -59,17 +31,7 @@
 .ba--after .ba__tag span
 .ba__result em
 .biz-diag__row .biz-diag__step
-.panel--fill .deflist dd
-.panel--fill .deflist dt b
-.panel--fill .col__body, .panel--fill .note
-.subhero .btn:not(.btn--brand):hover
 .subhero--grad .subhero__crumb
-.subhero--grad .btn:not(.btn--brand):hover
-.pcard__badge
-.svis__hit--top .svis__fav
 .svis__pill i
-.svis__snip-src .svis__fav
 .svis__ans b
-.svis__chip .svis__fav
 .svis-label b
-.svis__phit--top .svis__fav

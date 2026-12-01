@@ -1,0 +1,2040 @@
+{
+ "renewal.html@1440": {
+  "default": {
+   "ok": 3,
+   "bad": [],
+   "items": [
+    {
+     "state": "default",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "default",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "default",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  },
+  "open": {
+   "ok": 31,
+   "bad": [],
+   "items": [
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 제작센터"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "기업 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "병원 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "프랜차이즈 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "쇼핑몰"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "변호사·법률 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "랜딩페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 콘텐츠 제작"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 과정"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 플랜"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작비 안내"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 리뉴얼"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "무료서비스"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "무료 홈페이지 제안"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "포트폴리오"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "고객 인터뷰"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AI 활용 전문 콘텐츠"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "SEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "GEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "몽웹 칼럼"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "유지보수"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "FAQ"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "회사소개"
+    },
+    {
+     "state": "open",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "open",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "open",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  },
+  "hover": {
+   "ok": 38,
+   "bad": [],
+   "items": [
+    {
+     "state": "hover .btn",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.biz-herocta>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "SEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "AEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "GEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "업종별 센터"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "제작비 안내 보기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "제작 플랜 비교"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 홈페이지 제안받기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  }
+ },
+ "column-after.html@1440": {
+  "default": {
+   "ok": 1,
+   "bad": [],
+   "items": [
+    {
+     "state": "default",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  },
+  "open": {
+   "ok": 29,
+   "bad": [],
+   "items": [
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 제작센터"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "기업 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "병원 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "프랜차이즈 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "쇼핑몰"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "변호사·법률 홈페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "랜딩페이지"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 콘텐츠 제작"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 과정"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 플랜"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작비 안내"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "홈페이지 리뉴얼"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "무료서비스"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "무료 홈페이지 제안"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "포트폴리오"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "고객 인터뷰"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AI 활용 전문 콘텐츠"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "SEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "AEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "GEO"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "몽웹 칼럼"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "유지보수"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "FAQ"
+    },
+    {
+     "state": "open",
+     "path": "div.mm__inner>div.mm__grid>a.mm__link",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "400",
+     "txt": "회사소개"
+    },
+    {
+     "state": "open",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  },
+  "hover": {
+   "ok": 15,
+   "bad": [],
+   "items": [
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "유지보수 안내"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "환자는 무엇을 보고 병원을 고르는가"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "칼럼 목록"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "15px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  }
+ },
+ "renewal.html@390": {
+  "default": {
+   "ok": 3,
+   "bad": [],
+   "items": [
+    {
+     "state": "default",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "default",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "default",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  },
+  "open": {
+   "ok": 3,
+   "bad": [],
+   "items": [
+    {
+     "state": "open",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "open",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "open",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  },
+  "hover": {
+   "ok": 38,
+   "bad": [],
+   "items": [
+    {
+     "state": "hover .btn",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.biz-herocta>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "SEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "AEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "GEO"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "업종별 센터"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "제작비 안내 보기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "제작 플랜 비교"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.container>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 홈페이지 제안받기"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div.biz-herocta>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "무료 시안·제안서 받기"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div.container>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "현재 홈페이지 진단"
+    }
+   ]
+  }
+ },
+ "column-after.html@390": {
+  "default": {
+   "ok": 1,
+   "bad": [],
+   "items": [
+    {
+     "state": "default",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  },
+  "open": {
+   "ok": 1,
+   "bad": [],
+   "items": [
+    {
+     "state": "open",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  },
+  "hover": {
+   "ok": 15,
+   "bad": [],
+   "items": [
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "유지보수 안내"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "AI 가시성"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "환자는 무엇을 보고 병원을 고르는가"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div.article>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "칼럼 목록"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(217,71,0)",
+     "cr": 4.33,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .btn",
+     "path": "div>div.btns>a.btn",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "제작 문의"
+    },
+    {
+     "state": "hover .button.add-button",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .acc__more",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .faq__item",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .drail-head__btn",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .business-swiper .swiper-slide",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .tstep",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .nav__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    },
+    {
+     "state": "hover .mm__link",
+     "path": "div>div.btns>a.btn.btn--brand",
+     "prop": "color",
+     "value": "rgb(255, 255, 255)",
+     "bg": "rgb(253,87,0)",
+     "cr": 3.21,
+     "fs": "14px",
+     "fw": "600",
+     "txt": "콘텐츠 운영"
+    }
+   ]
+  }
+ }
+}

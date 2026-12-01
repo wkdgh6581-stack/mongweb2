@@ -164,8 +164,8 @@ main .sec:first-of-type{ padding-top:90px; }
 .panels{ display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-top:64px; }
 .panel{ background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12); padding:34px; border-radius:var(--r-card); }
 .invert .panel{ background:rgba(255,255,255,.18); backdrop-filter:blur(10px); box-shadow:none; }
-.panel--fill{ background:var(--brand); color:#000; }
-.panel--fill .panel__body{ color:rgba(0,0,0,.9); }
+.panel--fill{ background:var(--brand); color:#fff; }
+.panel--fill .panel__body{ color:rgba(255,255,255,.9); }
 .panel__label{ font-size:20px; font-weight:700; margin-bottom:13px; }
 .panel__body{ font-size:16px; color:#606060; line-height:150%; }
 .invert .panel__body{ color:rgba(255,255,255,.8); }
@@ -213,7 +213,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .faq__item:hover summary::after{ transform:translateY(-50%) scale(1.15); }
 .faq__q{
   flex:none; width:30px; height:30px; display:grid; place-items:center; font-size:14px; font-weight:800;
-  border-radius:500px; background:var(--brand); color:#000;
+  border-radius:500px; background:var(--brand); color:#fff;
   transition:transform .3s ease, background .3s ease;
 }
 .faq__item:hover .faq__q{ transform:translateY(-2px); background:var(--brand-hover); }
@@ -362,7 +362,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .plan:hover{ transform:translateY(-6px); box-shadow:0 14px 34px 0 rgba(0,0,0,.16); }
 .plan__name{ font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#999;
   display:flex; align-items:center; gap:10px; margin-bottom:10px; }
-.plan__rec{ display:inline-block; border-radius:500px; font-size:12px; font-weight:700; line-height:24px; padding:0 12px; background:var(--brand); color:#000; letter-spacing:0; }
+.plan__rec{ display:inline-block; border-radius:500px; font-size:12px; font-weight:700; line-height:24px; padding:0 12px; background:var(--brand); color:#fff; letter-spacing:0; }
 .plan__scale{ margin:0 0 8px; }
 .plan__scale b{ font-size:32px; font-weight:800; line-height:1.2; color:var(--brand-text); }
 .plan__scale i{ font-size:14px; font-weight:700; color:#a4a4a4; margin-left:8px; }
@@ -437,7 +437,7 @@ main .sec:first-of-type{ padding-top:90px; }
   font-size:22px; line-height:1; color:#111111; cursor:pointer;
   transition:background-color .3s, color .3s, border-color .3s;
 }
-.drail-head__btn:hover{ background:var(--brand); border-color:var(--brand); color:#000; }
+.drail-head__btn:hover{ background:var(--brand); border-color:var(--brand); color:#fff; }
 .drail-head__t{ font-size:25px; font-weight:700; }
 .drail-head__t b{ color:var(--brand-text); font-weight:700; margin-left:6px; }
 /* 2026-08-27 — 손 스크롤 레일 → 마퀴(anim.js). 스크롤바는 더 이상 없다.
@@ -459,7 +459,7 @@ img.dwork__img{ width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
   padding:10px 20px; border-radius:500px; font-size:15px; background:#f1f4f9; color:#000;
   text-align:left; transition:.2s; cursor:pointer;
 }
-.viz__tab[aria-pressed="true"]{ background:var(--brand); color:#000; }
+.viz__tab[aria-pressed="true"]{ background:var(--brand); color:#fff; }
 .viz__tab b{ font-weight:700; margin-right:8px; }
 .viz__tab i{ font-weight:400; opacity:.75; margin-right:8px; }
 .viz__tab s{ text-decoration:none; display:block; font-size:13px; opacity:.7; margin-top:2px; }
@@ -829,9 +829,9 @@ main .container > .btns:first-child{ margin-top:0; }
 /* ⚠ 브랜드 레드로 채운 패널 안에서 정의목록 설명이 **회색(#606060)** 그대로였다.
    레드 위 회색은 대비 1.5 — 사실상 안 읽힌다(marketing·global 등 2026-08-26 검출).
    ⚠ 레드는 글자용과 채움용을 갈라 써야 한다. 채움면 위에서는 글자를 흰 계열로 되돌린다. */
-.panel--fill .deflist dd{ color:rgba(0,0,0,.85); }
-.panel--fill .deflist dt b{ color:#000; }
-.panel--fill .col__body, .panel--fill .note{ color:rgba(0,0,0,.85); }
+.panel--fill .deflist dd{ color:rgba(255,255,255,.85); }
+.panel--fill .deflist dt b{ color:#fff; }
+.panel--fill .col__body, .panel--fill .note{ color:rgba(255,255,255,.85); }
 
 /* ⚠ 행 리스트의 분류·보조 글자가 `#c4c4c4` 라 흰 바탕에서 대비 1.74 였다(website 등).
    메인의 같은 요소는 `#6e6a60`(4.9:1)를 쓴다 — 그쪽에 맞춘다. */
@@ -937,7 +937,7 @@ main .container > .btns:first-child{ margin-top:0; }
 }
 .subhero .note {color: rgba(255, 255, 255, .72);}
 .subhero .btn:not(.btn--brand) {color: #fff; border-color: rgba(255, 255, 255, .46);}
-.subhero .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #000;}
+.subhero .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #fff;}
 
 @media (max-width: 900px) {
   .subhero__title {font-size: 56px;}
@@ -954,7 +954,7 @@ main .container > .btns:first-child{ margin-top:0; }
 .subhero--grad .subhero__aside,
 .subhero--grad .note {color: color-mix(in srgb, #111111 72%, transparent);}
 .subhero--grad .btn:not(.btn--brand) {color: #111111; border-color: color-mix(in srgb, #111111 28%, transparent);}
-.subhero--grad .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #000;}
+.subhero--grad .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #fff;}
 .subhero__inner {justify-content: center; align-items: center; text-align: center; padding-block: 68px 68px;}
 .subhero__kr, .subhero__aside {margin-inline: auto;}
 .subhero__row {grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 14px;}
@@ -1084,7 +1084,7 @@ html.no-js .hl .step, .hl:not(.hl--armed) .step{ opacity:1; }
 .pcard__badge{
   position:absolute; top:30px; right:40px;
   padding:6px 16px; border-radius:999px; background:var(--brand);
-  color:#000; font-size:14px; font-weight:700; line-height:1.4;
+  color:#fff; font-size:14px; font-weight:700; line-height:1.4;
 }
 .pcard__txt{ position:absolute; top:0; left:0; width:80%; padding:60px 50px; }
 .pcard__label{ font-size:14px; font-weight:600; color:rgba(255,255,255,.7); }
@@ -1232,7 +1232,7 @@ body.lbox-open { overflow: hidden; }
 .svis__site{ display:flex; align-items:center; gap:6px; }
 .svis__fav{ width:16px; height:16px; border-radius:50%; background:#eef1f6; color:#5f6368;
   font-size:9px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
-.svis__hit--top .svis__fav{ background:var(--brand); color:#000; }
+.svis__hit--top .svis__fav{ background:var(--brand); color:#fff; }
 .svis__sname{ font-size:10.5px; color:#202124; }
 .svis__u{ font-size:9.5px; color:#5f6368; font-family:var(--font-num); }
 .svis__t{ font-size:13.5px; font-weight:600; color:#1a53d1; margin-top:3px; }
@@ -1269,7 +1269,7 @@ body.lbox-open { overflow: hidden; }
 .svis__snip-a b{ background:#fff2ea; font-weight:700; }
 .svis__snip-src{ display:flex; align-items:center; gap:7px; margin-top:10px;
   padding-top:9px; border-top:1px solid #f1f3f6; }
-.svis__snip-src .svis__fav{ background:var(--brand); color:#000; width:14px; height:14px; font-size:8px; }
+.svis__snip-src .svis__fav{ background:var(--brand); color:#fff; width:14px; height:14px; font-size:8px; }
 .svis__snip-src span{ font-size:10px; color:#5f6368; font-family:var(--font-num); }
 
 /* ── AI 챗 (GEO) ── */
@@ -1286,7 +1286,7 @@ body.lbox-open { overflow: hidden; }
 .svis__chip{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
   border-radius:999px; padding:3px 9px; font-size:9.5px; color:#5f6368;
   font-family:var(--font-num); background:#fafbfc; }
-.svis__chip .svis__fav{ width:12px; height:12px; font-size:7px; background:var(--brand); color:#000; }
+.svis__chip .svis__fav{ width:12px; height:12px; font-size:7px; background:var(--brand); color:#fff; }
 .svis__input{ display:flex; align-items:center; gap:8px; margin-top:2px;
   border:1px solid #e3e6eb; border-radius:999px; padding:8px 8px 8px 14px; background:#fafbfc; }
 .svis__input span:first-child{ flex:1; font-size:11px; color:#9aa0a6; } /* ⚠ span 전체로 잡으면 전송 버튼까지 flex:1 로 늘어난다(실제로 겪음) */
@@ -1332,7 +1332,7 @@ body.lbox-open { overflow: hidden; }
 .svis__phit{ padding:10px 2px; }
 .svis__phit + .svis__phit{ border-top:1px solid #f1f3f6; }
 .svis__phit .svis__fav{ width:17px; height:17px; font-size:9px; }
-.svis__phit--top .svis__fav{ background:var(--brand); color:#000; }
+.svis__phit--top .svis__fav{ background:var(--brand); color:#fff; }
 .svis__pt{ font-size:14px; font-weight:600; color:#1a53d1; margin-top:4px; line-height:1.4; }
 .svis__pd{ font-size:11.5px; color:#5f6368; line-height:1.55; margin-top:4px; }
 .svis__phead{ display:flex; align-items:center; justify-content:center; gap:6px;
