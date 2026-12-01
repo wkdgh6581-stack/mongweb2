@@ -2,20 +2,24 @@
    MongWeb 브랜드 레이어 (최소)
    - 원본 하오웹 디자인 시스템(main.css / sub.css)을 그대로 쓰고, 브랜드 컬러는
      main.css :root 의 --brand 계열 변수만 몽웹 로고 색으로 바꿨다.
-   - 이 파일은 운영 정보 미확정 표시, 문의 폼 안내, 어두운 배경 위 블루 대비 보정만 담는다.
+   - 이 파일은 운영 정보 미확정 표시, 문의 폼 안내, 헤더 로고 크기, 오렌지 위 글자 대비 보정만 담는다.
    ========================================================================== */
 .mw-tbd{ opacity:.55; }
 .mw-form-note{ margin:16px 0 0; padding:14px 18px; border-radius:var(--r-field, 8px); background:var(--brand-tint);
-  color:#1a1f3d; font-size:15px; line-height:1.6; }
+  color:#111111; font-size:15px; line-height:1.6; }
 .mw-form-note.is-ok{ background:#e9f8ef; color:#0f5132; }
-/* 어두운 배경 위 브랜드 블루 텍스트 — 원본 레드(#e83817)는 검정 위에서도 읽혔지만
-   로고 블루(#0000FA)는 어두운 배경에서 묻히므로 같은 자리에만 밝은 블루로 대응 */
-.mw-on-dark{ color:#8f97ff !important; }
 /* 푸터 사업자 정보: 원본 `.ftList li *{display:block}` · `li span{…}` 규칙이 자리표시 span 에
    걸리지 않도록 — 원본과 같은 한 줄 텍스트로 보이게 한다 */
 #footer .ftList li p [data-mw]{ display:inline; margin:0; font-size:inherit; font-weight:inherit; color:inherit; }
-/* 어두운 섹션(.invert) 안에서 var(--brand) 를 글자색으로 쓰던 자리 — 원본 레드는 검정 위에서
-   대비가 충분했지만 로고 블루는 묻히므로 같은 자리만 밝은 블루로 대응 */
-.invert .proc-item.on .pi-no{ color:#8f97ff; }
-.invert .dgr__badge--warn{ color:#8f97ff; border-color:#8f97ff; }
-.navpanel__link:hover, .navpanel__link[aria-current='page']{ color:#8f97ff; }
+
+/* 헤더 로고 — 신규 로고는 외곽 여백을 정리한 파일(logo-header*.png, 글자 영역 97.6%)을 쓴다.
+   기존 로고는 높이 30px 캔버스 안 실제 글자 높이 13.75px(55/120). 실제 글자 높이 기준
+   PC 135% → 18.56px, 모바일(768px 이하) 120% → 16.5px. 헤더 높이(80px)·메뉴 위치는 그대로. */
+.nav__logo img{ height:19px; }
+@media (max-width: 768px){ .nav__logo img{ height:17px; } }
+
+/* 어두운 섹션에서는 작은 강조 글자도 원래 오렌지(#FD5700, 검정 바탕 6.54:1) — --brand-text 는 main.css :root */
+.invert, .hw-sec--dark{ --brand-text:var(--brand); }
+/* 밝은 히어로(.subhero--grad) 페이지의 메뉴 호버·현재 메뉴 — 흰 바탕 위 16px 글자라 Dark Orange */
+body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__link:hover,
+body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__link[aria-current='page']{ color:var(--brand-text); }

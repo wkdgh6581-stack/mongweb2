@@ -1,0 +1,7220 @@
+{
+ "about.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "MongWeb",
+    "n": 2
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "핵심 가치",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "aeo.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "이렇게 씁니다",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "“제작 기간은 페이지 수와 자료 준비 상태에",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "ai-content.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-after.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "OPERATE",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "콘텐츠 운영",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-company.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-franchise.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-hospital.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-lawyer.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-prepare.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-renewal.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "CHECK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-search.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "CHECK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-shop.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "columns.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "콘텐츠 운영",
+    "n": 1
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "company.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "견적 문의",
+    "n": 1
+   },
+   "div.cardgrid.cardgrid--numbered>div.card>span.card__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 6
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "콘텐츠 구성",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "준비할 것 · 기획할 것",
+    "n": 1
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "content-operation.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "운영이 필요한 이유",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "유지보수와의 관계",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "content-production.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "원고와 일정",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "diagnosis.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "진단 결과 예시",
+    "n": 1
+   },
+   "div.dgr>div.dgr__row>span.dgr__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 6
+   },
+   "div.dgr>div.dgr__row>span.dgr__badge.dgr__badge--warn": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 13,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "우선 개선",
+    "n": 3
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "faq.html@1440": {
+  "blue": {},
+  "contrast": {
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 18
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "ASK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "franchise.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "가맹 문의",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "동선 설계",
+    "n": 3
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.biz-flow>div.biz-flow__step.hin>p.biz-flow__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "Step 01",
+    "n": 3
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "free-proposal.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.split>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "제안서에 담기는 9가지",
+    "n": 1
+   },
+   "div.proc-grid.proc--armed>div.proc-stage>span.proc-cur-no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 136,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "09",
+    "n": 1
+   },
+   "ol.proc-list>li.proc-item.on>span.pi-no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 22,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "09",
+    "n": 1
+   },
+   "div.split>form>p.form__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP 01 / 03",
+    "n": 1
+   },
+   "div.form__group>p.form__label>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 2
+   },
+   "span>span.opt__t>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 1
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "geo.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "연결된 정보",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "서비스 페이지가 관련 사례를 링크하고, 사례",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "hospital.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 8
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상담·예약 문의",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "BEFORE DESIGN",
+    "n": 2
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.biz-grid__grid>div.biz-grid__item.hin>p.biz-grid__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 7
+   },
+   "div.biz-flow>div.biz-flow__step.hin>p.biz-flow__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "Step 01",
+    "n": 3
+   },
+   "div.biz-open>div.biz-open__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "개원 일정 대응",
+    "n": 1
+   },
+   "div.biz-open__steps>div.biz-open__step.hin>p.biz-open__phase": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Phase 01 — 가오픈",
+    "n": 2
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "준비할 것 · 기획할 것",
+    "n": 1
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "included.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "기본 제공",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 22
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "index.html@1440": {
+  "blue": {
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t color rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t outlineColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t textDecorationColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t caretColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t color rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t outlineColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t textDecorationColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t caretColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>p.c3m-tabs>b color rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b outlineColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b caretColor rgb(26, 83, 209)": 1,
+   "div.c3m-phone>div.c3m-pbody>div.c3m-aibox backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-aibox>p.c3m-ailabel>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-aibox>p.c3m-ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.con3phone>div.c3m-phone>p.c3m-phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-phone>p.c3m-phead>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-chat>div.c3m-ai>span.c3m-ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2,
+   "div>span.c3m-think>i backgroundColor rgb(183, 189, 245)": 3
+  },
+  "contrast": {
+   "div.container>div.acc__head>p.acc__badge": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹만의",
+    "n": 1
+   },
+   "div.acc__headrow>a.acc__more>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "더보기",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 112,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "01",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__vert": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도 시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고랑 사진부터 준비해야죠’",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "회사소개서나 카탈로그만 있어도",
+    "n": 1
+   },
+   "div.acc__body>p.acc__a>b": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "충분합니다.",
+    "n": 1
+   },
+   "div.acc__body>div.acc__tags>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 500,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료 분석",
+    "n": 3
+   },
+   "section.flowtxt>div.flowtxt__track>span.flowtxt__part": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 118.08,
+    "fw": 800,
+    "fg": "rgba(253, 87, 0, 0.18)",
+    "bg": "rgb(255,255,255)",
+    "txt": "MONGWEB · YOUR DREAM, CR",
+    "n": 1
+   },
+   "div.container>div.hw-biz__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별로 달라야 하나요?",
+    "n": 1
+   },
+   "div.inner>div.text-banner>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 몽웹인가요?",
+    "n": 1
+   },
+   "ul>li.active>a": {
+    "cr": 3.21,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성 홈페이지 제작",
+    "n": 1
+   },
+   "div.hw-steps>div.hw-step>span.no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.container>div.perf__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "고객이 준비할 것",
+    "n": 1
+   },
+   "li>div.in>p.perf__en": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Company Materials",
+    "n": 3
+   },
+   "div.hw-sec.hw-renewal>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "홈페이지가 오래되셨나요?",
+    "n": 1
+   },
+   "div.container>div.hw-btns>a.button.add-button": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 3
+   },
+   "div.c3m-hit.c3m-hit--top>div.c3m-site>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 2
+   },
+   "div.c3m-aibox>p.c3m-src>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 8,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "p.c3m-chips>span.c3m-chip>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.right>div.right-box>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO·AEO·GEO, 왜 필요한가요?",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 900,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "SEO",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>i": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "발견 — 검색엔진이 페이지를 찾고 주제를 이",
+    "n": 1
+   },
+   "div.viz-panel.active>div.viz-node>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "검색어",
+    "n": 3
+   },
+   "div.hw-sec.hw-build>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "How We Build",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--gray>div.container>p.bluetext": {
+    "cr": 5.14,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "비용은 얼마나 드나요?",
+    "n": 1
+   },
+   "div.plan>p.scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 32,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 3
+   },
+   "div.plan>p.name>span.tag": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.grid>div.plan>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--dark>div.container>p.bluetext": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시안 먼저 받아볼 수 있나요?",
+    "n": 1
+   },
+   "div>dt>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.container.news-swiper-container>div.inner>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹 칼럼",
+    "n": 1
+   },
+   "div.inner>div.txt2>span": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 50,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "칼럼",
+    "n": 1
+   },
+   "div.card>div.top-content>span.tag": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "제작 준비",
+    "n": 3
+   },
+   "div.hw-sec.hw-getstarted>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "inquiry.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.split>form>p.form__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP 01 / 02",
+    "n": 1
+   },
+   "div.form__group>p.form__label>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 2
+   },
+   "span>span.opt__t>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 1
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "제작 문의 보내기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "interview.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "landing.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "설계 원칙",
+    "n": 2
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "기본 제공",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "lawyer.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상담 전화",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "전환 구조",
+    "n": 3
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "maintenance.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "유지보수 플랜",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "콘텐츠 운영이 하는 일",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "주제 기획과 자료 조사, 원고 작성, 사실 ",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SUPPORT",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "유지보수 문의",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "notice.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "NOTICE",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "제작 문의",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "plan.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.sec--flush>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "제작 플랜",
+    "n": 1
+   },
+   "div.plan>p.plan__scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 32,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 2
+   },
+   "div.plan.plan--rec>div.plan__name>span.plan__rec": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.plan.plan--rec>p.plan__scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 32,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "10—15",
+    "n": 1
+   },
+   "div.plans>div.plan.plan--rec>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "가격 기준",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "portfolio.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "공개 기준",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "price-guide.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "기준 금액",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 5
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "process.html@1440": {
+  "blue": {},
+  "contrast": {
+   "div.proc-grid.proc--armed>div.proc-stage>span.proc-cur-no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 136,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "05",
+    "n": 1
+   },
+   "ol.proc-list>li.proc-item.on>span.pi-no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 22,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "05",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "오픈 전 검수",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "renewal.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 시안·제안서 받기",
+    "n": 1
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 지금인가",
+    "n": 1
+   },
+   "div.panels>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "구조까지 다시 본 리뉴얼",
+    "n": 1
+   },
+   "div.panels>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "페이지 구성과 콘텐츠를 함께 정리해야 검색과",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "자가 점검",
+    "n": 2
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "그래서 어떻게",
+    "n": 3
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "div.crg>div.crg__item>p.crg__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 3
+   },
+   "div.crg>div.crg__item>a.crg__link.footer__ul": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "진단받기 →",
+    "n": 3
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "search-ai.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>p.svis__tabs.svis-step>b color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b caretColor rgb(26, 83, 209)": 1,
+   "div.svis__phone>div.svis__pbody>div.svis__snip.svis__snip--ai backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__snip.svis__snip--ai>p.svis__ailabel>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__snip.svis__snip--ai>p.svis__ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "검색 환경의 변화",
+    "n": 2
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 2
+   },
+   "div.col__label.svis-label>span>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO",
+    "n": 3
+   },
+   "div.svis__snip.svis__snip--ai>p.svis__snip-src>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 8,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "seo.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "지역 검색",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "리뉴얼",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "기존 페이지의 제목·구조·링크를 점검해 고치",
+    "n": 1
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "shop.html@1440": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 40,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상품 구매",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "자사몰",
+    "n": 2
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 11
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "시작 단계",
+    "n": 2
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "website.html@1440": {
+  "blue": {},
+  "contrast": {
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별 센터",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시작 방법",
+    "n": 2
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "별도 범위로 협의",
+    "n": 1
+   },
+   "dl.deflist>div>dt": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "기존 홈페이지 전체 진단",
+    "n": 3
+   },
+   "dl.deflist>div>dd": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.85)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 상태 점검과 개선 항목 정리",
+    "n": 3
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "about.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "MongWeb",
+    "n": 2
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "핵심 가치",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "aeo.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "이렇게 씁니다",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "“제작 기간은 페이지 수와 자료 준비 상태에",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "ai-content.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-after.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "OPERATE",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "콘텐츠 운영",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-company.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-franchise.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-hospital.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-lawyer.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-prepare.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-renewal.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "CHECK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-search.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "CHECK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "column-shop.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.container>div.article>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "관련 서비스",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "columns.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "콘텐츠 운영",
+    "n": 1
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "company.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "견적 문의",
+    "n": 1
+   },
+   "div.cardgrid.cardgrid--numbered>div.card>span.card__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 6
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "콘텐츠 구성",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "준비할 것 · 기획할 것",
+    "n": 1
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "content-operation.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "운영이 필요한 이유",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "유지보수와의 관계",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "content-production.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "원고와 일정",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "diagnosis.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "진단 결과 예시",
+    "n": 1
+   },
+   "div.dgr>div.dgr__row>span.dgr__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 6
+   },
+   "div.dgr>div.dgr__row>span.dgr__badge.dgr__badge--warn": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 13,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "우선 개선",
+    "n": 3
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "faq.html@390": {
+  "blue": {},
+  "contrast": {
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 18
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "ASK",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "franchise.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "가맹 문의",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "동선 설계",
+    "n": 3
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.biz-flow>div.biz-flow__step.hin>p.biz-flow__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "Step 01",
+    "n": 3
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "free-proposal.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.split>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "제안서에 담기는 9가지",
+    "n": 1
+   },
+   "ol.proc-list>li.proc-item.on>span.pi-no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 22,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "05",
+    "n": 1
+   },
+   "div.split>form>p.form__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP 01 / 03",
+    "n": 1
+   },
+   "div.form__group>p.form__label>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 2
+   },
+   "span>span.opt__t>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 1
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.timeline.timeline--4>div.tstep.is-on>span.tstep__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "01",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "geo.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "연결된 정보",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "서비스 페이지가 관련 사례를 링크하고, 사례",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "hospital.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 8
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상담·예약 문의",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "BEFORE DESIGN",
+    "n": 2
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.biz-grid__grid>div.biz-grid__item.hin>p.biz-grid__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 7
+   },
+   "div.biz-flow>div.biz-flow__step.hin>p.biz-flow__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "Step 01",
+    "n": 3
+   },
+   "div.biz-open>div.biz-open__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "개원 일정 대응",
+    "n": 1
+   },
+   "div.biz-open__steps>div.biz-open__step.hin>p.biz-open__phase": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Phase 01 — 가오픈",
+    "n": 2
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "준비할 것 · 기획할 것",
+    "n": 1
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "included.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "기본 제공",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 22
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "index.html@390": {
+  "blue": {
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t color rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t outlineColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t textDecorationColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t caretColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t color rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t outlineColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t textDecorationColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t caretColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>p.c3m-tabs>b color rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b outlineColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b caretColor rgb(26, 83, 209)": 1,
+   "div.c3m-phone>div.c3m-pbody>div.c3m-aibox backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-aibox>p.c3m-ailabel>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-aibox>p.c3m-ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.con3phone>div.c3m-phone>p.c3m-phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-phone>p.c3m-phead>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-chat>div.c3m-ai>span.c3m-ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2,
+   "div>span.c3m-think>i backgroundColor rgb(183, 189, 245)": 3
+  },
+  "contrast": {
+   "div.container>div.acc__head>p.acc__badge": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹만의",
+    "n": 1
+   },
+   "div.acc__headrow>a.acc__more>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "더보기",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 112,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "01",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고랑 사진부터 준비해야죠’",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "회사소개서나 카탈로그만 있어도",
+    "n": 1
+   },
+   "div.acc__body>p.acc__a>b": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "충분합니다.",
+    "n": 9
+   },
+   "div.acc__body>div.acc__tags>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 500,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료 분석",
+    "n": 16
+   },
+   "ul.acc__list>li.acc__item>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 64,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "03",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "페이지에 들어갈원고까지 작성합니다",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고는 저희가 써야죠’",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "원고까지 몽웹이 씁니다.",
+    "n": 4
+   },
+   "section.flowtxt>div.flowtxt__track>span.flowtxt__part": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 56,
+    "fw": 800,
+    "fg": "rgba(253, 87, 0, 0.18)",
+    "bg": "rgb(255,255,255)",
+    "txt": "MONGWEB · YOUR DREAM, CR",
+    "n": 1
+   },
+   "div.container>div.hw-biz__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별로 달라야 하나요?",
+    "n": 1
+   },
+   "div.inner>div.text-banner>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 몽웹인가요?",
+    "n": 1
+   },
+   "ul>li.active>a": {
+    "cr": 3.21,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성 홈페이지 제작",
+    "n": 1
+   },
+   "div.hw-steps>div.hw-step>span.no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.container>div.perf__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "고객이 준비할 것",
+    "n": 1
+   },
+   "li>div.in>p.perf__en": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Company Materials",
+    "n": 3
+   },
+   "div.hw-sec.hw-renewal>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "홈페이지가 오래되셨나요?",
+    "n": 1
+   },
+   "div.container>div.hw-btns>a.button.add-button": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 3
+   },
+   "div.right-mo.m>div.right-box>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO·AEO·GEO, 왜 필요한가요?",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 900,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "SEO",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>i": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "발견 — 검색엔진이 페이지를 찾고 주제를 이",
+    "n": 1
+   },
+   "div.viz-panel.active>div.viz-node>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "검색어",
+    "n": 3
+   },
+   "div.hw-sec.hw-build>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "How We Build",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--gray>div.container>p.bluetext": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "비용은 얼마나 드나요?",
+    "n": 1
+   },
+   "div.plan>p.scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 34,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 3
+   },
+   "div.plan>p.name>span.tag": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.grid>div.plan>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--dark>div.container>p.bluetext": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시안 먼저 받아볼 수 있나요?",
+    "n": 1
+   },
+   "div>dt>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.container.news-swiper-container>div.inner>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹 칼럼",
+    "n": 1
+   },
+   "div.inner>div.txt2>span": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 26,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "칼럼",
+    "n": 1
+   },
+   "div.card>div.top-content>span.tag": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "제작 준비",
+    "n": 3
+   },
+   "div.hw-sec.hw-getstarted>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "inquiry.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.split>form>p.form__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP 01 / 02",
+    "n": 1
+   },
+   "div.form__group>p.form__label>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 2
+   },
+   "span>span.opt__t>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "*",
+    "n": 1
+   },
+   "div.split>form>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "제작 문의 보내기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "interview.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "landing.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "설계 원칙",
+    "n": 2
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "기본 제공",
+    "n": 1
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "lawyer.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상담 전화",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "전환 구조",
+    "n": 3
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "maintenance.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "유지보수 플랜",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "콘텐츠 운영이 하는 일",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "주제 기획과 자료 조사, 원고 작성, 사실 ",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SUPPORT",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "유지보수 문의",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "notice.html@390": {
+  "blue": {},
+  "contrast": {
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "NOTICE",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "제작 문의",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "plan.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.sec--flush>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "제작 플랜",
+    "n": 1
+   },
+   "div.plan>p.plan__scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 34,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 2
+   },
+   "div.plan.plan--rec>div.plan__name>span.plan__rec": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.plan.plan--rec>p.plan__scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 34,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "10—15",
+    "n": 1
+   },
+   "div.plans>div.plan.plan--rec>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "가격 기준",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "portfolio.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "공개 기준",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "price-guide.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "기준 금액",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 5
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "process.html@390": {
+  "blue": {},
+  "contrast": {
+   "ol.proc-list>li.proc-item.on>span.pi-no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 22,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "06",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "오픈 전 검수",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "renewal.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 시안·제안서 받기",
+    "n": 1
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 지금인가",
+    "n": 1
+   },
+   "div.panels>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "구조까지 다시 본 리뉴얼",
+    "n": 1
+   },
+   "div.panels>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "페이지 구성과 콘텐츠를 함께 정리해야 검색과",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "자가 점검",
+    "n": 2
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "그래서 어떻게",
+    "n": 3
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "div.crg>div.crg__item>p.crg__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 3
+   },
+   "div.crg>div.crg__item>a.crg__link.footer__ul": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "진단받기 →",
+    "n": 3
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "search-ai.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 2,
+   "div.svis__pbody>p.svis__tabs.svis-step>b color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>p.svis__tabs.svis-step>b caretColor rgb(26, 83, 209)": 1,
+   "div.svis__phone>div.svis__pbody>div.svis__snip.svis__snip--ai backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__snip.svis__snip--ai>p.svis__ailabel>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__snip.svis__snip--ai>p.svis__ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis-step>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "검색 환경의 변화",
+    "n": 2
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 2
+   },
+   "div.col__label.svis-label>span>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO",
+    "n": 3
+   },
+   "div.svis__snip.svis__snip--ai>p.svis__snip-src>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 8,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "seo.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "지역 검색",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "리뉴얼",
+    "n": 1
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__body": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.9)",
+    "bg": "rgb(253,87,0)",
+    "txt": "기존 페이지의 제목·구조·링크를 점검해 고치",
+    "n": 1
+   },
+   "div.container>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 1
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 2
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "shop.html@390": {
+  "blue": {
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt color rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt outlineColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt textDecorationColor rgb(26, 83, 209)": 1,
+   "div.svis__pbody>div.svis__phit.svis__phit--top>p.svis__pt caretColor rgb(26, 83, 209)": 1,
+   "div.svis>div.svis__phone>p.svis__phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.svis__phone>p.svis__phead>i.svis__spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.svis__pchat>div.svis__ai.svis-step>span.svis__ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2
+  },
+  "contrast": {
+   "div.biz-herocta>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-bands>article.biz-band.hin>span.biz-band__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 28,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.mockrow>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01 · SEO",
+    "n": 1
+   },
+   "div.svis__phit.svis__phit--top>div.svis__site>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.mockrow.mockrow--rev>div.mockrow__txt>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "02 · AEO · GEO",
+    "n": 1
+   },
+   "p.svis__chips>span.svis__chip>span.svis__fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "o",
+    "n": 1
+   },
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "이렇게 노출되면",
+    "n": 2
+   },
+   "div.eqrow>div.eqbox.eqbox--out>p.eqbox__t": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "상품 구매",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "자사몰",
+    "n": 2
+   },
+   "div.biz-incl__item.hin>div.biz-incl__head>span.biz-incl__no": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 11
+   },
+   "section.sec.sec--tight>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "시작 단계",
+    "n": 2
+   },
+   "div.steps>div.step>p.step__no": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "00",
+    "n": 4
+   },
+   "div.biz-diag>div.biz-diag__aside>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "무료 진단",
+    "n": 1
+   },
+   "div.biz-diag__aside>form.biz-quick>button.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 진단 신청하기",
+    "n": 1
+   },
+   "div.biz-diag__rows>div.biz-diag__row.hin>p.biz-diag__step": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "STEP",
+    "n": 4
+   },
+   "div.biz-diag__row.hin>p.biz-diag__step>b": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 900,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "01",
+    "n": 4
+   },
+   "details.faq__item>summary>span.faq__q": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "Q",
+    "n": 6
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "website.html@390": {
+  "blue": {},
+  "contrast": {
+   "section.sec>div.container>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별 센터",
+    "n": 1
+   },
+   "section.sec.invert>div.container>p.eyebrow": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시작 방법",
+    "n": 2
+   },
+   "div.panels.panels--even>div.panel.panel--fill>p.panel__label": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "별도 범위로 협의",
+    "n": 1
+   },
+   "dl.deflist>div>dt": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "기존 홈페이지 전체 진단",
+    "n": 3
+   },
+   "dl.deflist>div>dd": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 400,
+    "fg": "rgba(0, 0, 0, 0.85)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 상태 점검과 개선 항목 정리",
+    "n": 3
+   },
+   "div.oneline__stick>div>p.eyebrow": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div>div.btns>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ }
+}

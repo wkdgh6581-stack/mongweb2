@@ -1,0 +1,794 @@
+{
+ "index.html@1440": {
+  "blue": {
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t color rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t outlineColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t textDecorationColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t caretColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t color rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t outlineColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t textDecorationColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t caretColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>p.c3m-tabs>b color rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b outlineColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b caretColor rgb(26, 83, 209)": 1,
+   "div.c3m-phone>div.c3m-pbody>div.c3m-aibox backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-aibox>p.c3m-ailabel>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-aibox>p.c3m-ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.con3phone>div.c3m-phone>p.c3m-phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-phone>p.c3m-phead>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-chat>div.c3m-ai>span.c3m-ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2,
+   "div>span.c3m-think>i backgroundColor rgb(183, 189, 245)": 3
+  },
+  "contrast": {
+   "div.container>div.acc__head>p.acc__badge": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹만의",
+    "n": 1
+   },
+   "div.acc__headrow>a.acc__more>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "더보기",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 112,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "01",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__vert": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도 시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고랑 사진부터 준비해야죠’",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "회사소개서나 카탈로그만 있어도",
+    "n": 1
+   },
+   "div.acc__body>p.acc__a>b": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "충분합니다.",
+    "n": 1
+   },
+   "div.acc__body>div.acc__tags>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 500,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료 분석",
+    "n": 3
+   },
+   "section.flowtxt>div.flowtxt__track>span.flowtxt__part": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 118.08,
+    "fw": 800,
+    "fg": "rgba(253, 87, 0, 0.18)",
+    "bg": "rgb(255,255,255)",
+    "txt": "MONGWEB · YOUR DREAM, CR",
+    "n": 1
+   },
+   "div.container>div.hw-biz__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별로 달라야 하나요?",
+    "n": 1
+   },
+   "div.inner>div.text-banner>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 몽웹인가요?",
+    "n": 1
+   },
+   "ul>li.active>a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성 홈페이지 제작",
+    "n": 1
+   },
+   "div.hw-steps>div.hw-step>span.no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.container>div.perf__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "고객이 준비할 것",
+    "n": 1
+   },
+   "li>div.in>p.perf__en": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Company Materials",
+    "n": 3
+   },
+   "div.hw-sec.hw-renewal>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "홈페이지가 오래되셨나요?",
+    "n": 1
+   },
+   "div.container>div.hw-btns>a.button.add-button": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 3
+   },
+   "div.c3m-hit.c3m-hit--top>div.c3m-site>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 9,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 2
+   },
+   "div.c3m-aibox>p.c3m-src>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 8,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "p.c3m-chips>span.c3m-chip>span.c3m-fav": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 7,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "○",
+    "n": 1
+   },
+   "div.right>div.right-box>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO·AEO·GEO, 왜 필요한가요?",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 900,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "SEO",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>i": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "발견 — 검색엔진이 페이지를 찾고 주제를 이",
+    "n": 1
+   },
+   "div.viz-panel.active>div.viz-node>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "검색어",
+    "n": 3
+   },
+   "div.hw-sec.hw-build>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "How We Build",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--gray>div.container>p.bluetext": {
+    "cr": 5.14,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "비용은 얼마나 드나요?",
+    "n": 1
+   },
+   "div.plan>p.scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 32,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 3
+   },
+   "div.plan>p.name>span.tag": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.grid>div.plan>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--dark>div.container>p.bluetext": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시안 먼저 받아볼 수 있나요?",
+    "n": 1
+   },
+   "div>dt>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.container.news-swiper-container>div.inner>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹 칼럼",
+    "n": 1
+   },
+   "div.inner>div.txt2>span": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 50,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "칼럼",
+    "n": 1
+   },
+   "div.card>div.top-content>span.tag": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "제작 준비",
+    "n": 3
+   },
+   "div.hw-sec.hw-getstarted>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 33,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ },
+ "index.html@390": {
+  "blue": {
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t color rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t outlineColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t textDecorationColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit.c3m-hit--top>p.c3m-t caretColor rgb(26, 83, 209)": 2,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t color rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t outlineColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t textDecorationColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>div.c3m-hit>p.c3m-t caretColor rgb(26, 83, 209)": 3,
+   "div.c3m-pbody>p.c3m-tabs>b color rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b borderBottomColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b outlineColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b textDecorationColor rgb(26, 83, 209)": 1,
+   "div.c3m-pbody>p.c3m-tabs>b caretColor rgb(26, 83, 209)": 1,
+   "div.c3m-phone>div.c3m-pbody>div.c3m-aibox backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-aibox>p.c3m-ailabel>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-aibox>p.c3m-ailabel>b backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.con3phone>div.c3m-phone>p.c3m-phead backgroundImage linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255)), lin": 1,
+   "div.c3m-phone>p.c3m-phead>i.c3m-spark backgroundImage linear-gradient(120deg, rgb(91, 108, 255), rgb(179, 107, 255": 1,
+   "div.c3m-chat>div.c3m-ai>span.c3m-ava backgroundImage linear-gradient(135deg, rgb(107, 124, 255), rgb(179, 107, 25": 2,
+   "div>span.c3m-think>i backgroundColor rgb(183, 189, 245)": 3
+  },
+  "contrast": {
+   "div.container>div.acc__head>p.acc__badge": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹만의",
+    "n": 1
+   },
+   "div.acc__headrow>a.acc__more>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "더보기",
+    "n": 1
+   },
+   "ul.acc__list>li.acc__item.is-open>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 112,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "01",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료가 없어도시작합니다",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고랑 사진부터 준비해야죠’",
+    "n": 1
+   },
+   "li.acc__item.is-open>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "회사소개서나 카탈로그만 있어도",
+    "n": 1
+   },
+   "div.acc__body>p.acc__a>b": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "충분합니다.",
+    "n": 9
+   },
+   "div.acc__body>div.acc__tags>span": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 500,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "자료 분석",
+    "n": 16
+   },
+   "ul.acc__list>li.acc__item>span.acc__no": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 64,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "03",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>h3.acc__ct": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 30,
+    "fw": 800,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "페이지에 들어갈원고까지 작성합니다",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>p.acc__q": {
+    "cr": 6.54,
+    "need": 3,
+    "fs": 19,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "‘원고는 저희가 써야죠’",
+    "n": 4
+   },
+   "li.acc__item>div.acc__body>p.acc__a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 19,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "원고까지 몽웹이 씁니다.",
+    "n": 4
+   },
+   "section.flowtxt>div.flowtxt__track>span.flowtxt__part": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 56,
+    "fw": 800,
+    "fg": "rgba(253, 87, 0, 0.18)",
+    "bg": "rgb(255,255,255)",
+    "txt": "MONGWEB · YOUR DREAM, CR",
+    "n": 1
+   },
+   "div.container>div.hw-biz__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "업종별로 달라야 하나요?",
+    "n": 1
+   },
+   "div.inner>div.text-banner>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "왜 몽웹인가요?",
+    "n": 1
+   },
+   "ul>li.active>a": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "AI 가시성 홈페이지 제작",
+    "n": 1
+   },
+   "div.hw-steps>div.hw-step>span.no": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 4
+   },
+   "div.container>div.perf__head>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "고객이 준비할 것",
+    "n": 1
+   },
+   "li>div.in>p.perf__en": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "Company Materials",
+    "n": 3
+   },
+   "div.hw-sec.hw-renewal>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "홈페이지가 오래되셨나요?",
+    "n": 1
+   },
+   "div.container>div.hw-btns>a.button.add-button": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "현재 홈페이지 진단",
+    "n": 3
+   },
+   "div.right-mo.m>div.right-box>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "SEO·AEO·GEO, 왜 필요한가요?",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 900,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "SEO",
+    "n": 1
+   },
+   "div.viz-tabs>button.active>i": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 15,
+    "fw": 400,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "발견 — 검색엔진이 페이지를 찾고 주제를 이",
+    "n": 1
+   },
+   "div.viz-panel.active>div.viz-node>span": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "검색어",
+    "n": 3
+   },
+   "div.hw-sec.hw-build>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "How We Build",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--gray>div.container>p.bluetext": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "비용은 얼마나 드나요?",
+    "n": 1
+   },
+   "div.plan>p.scale>b": {
+    "cr": 5.67,
+    "need": 3,
+    "fs": 34,
+    "fw": 800,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "5—8",
+    "n": 3
+   },
+   "div.plan>p.name>span.tag": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 12,
+    "fw": 700,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "추천",
+    "n": 1
+   },
+   "div.grid>div.plan>a.btn.btn--brand": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 14,
+    "fw": 600,
+    "fg": "rgb(0, 0, 0)",
+    "bg": "rgb(253,87,0)",
+    "txt": "무료 홈페이지 제안받기",
+    "n": 1
+   },
+   "div.hw-sec.hw-sec--dark>div.container>p.bluetext": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "시안 먼저 받아볼 수 있나요?",
+    "n": 1
+   },
+   "div>dt>b": {
+    "cr": 6.54,
+    "need": 4.5,
+    "fs": 18,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(0,0,0)",
+    "txt": "01",
+    "n": 9
+   },
+   "div.container.news-swiper-container>div.inner>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "몽웹 칼럼",
+    "n": 1
+   },
+   "div.inner>div.txt2>span": {
+    "cr": 3.21,
+    "need": 3,
+    "fs": 26,
+    "fw": 800,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "칼럼",
+    "n": 1
+   },
+   "div.card>div.top-content>span.tag": {
+    "cr": 5.14,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(241,244,249)",
+    "txt": "제작 준비",
+    "n": 3
+   },
+   "div.hw-sec.hw-getstarted>div.container>p.bluetext": {
+    "cr": 5.67,
+    "need": 4.5,
+    "fs": 16,
+    "fw": 700,
+    "fg": "rgb(184, 61, 0)",
+    "bg": "rgb(255,255,255)",
+    "txt": "GET STARTED",
+    "n": 1
+   },
+   "div.ftMain>p>em": {
+    "cr": 3.05,
+    "need": 3,
+    "fs": 20,
+    "fw": 700,
+    "fg": "rgb(253, 87, 0)",
+    "bg": "rgb(249,249,249)",
+    "txt": "가치로.",
+    "n": 1
+   }
+  }
+ }
+}

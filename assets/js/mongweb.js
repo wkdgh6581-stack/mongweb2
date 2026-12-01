@@ -59,28 +59,7 @@
       .then(function () { if (btn) btn.disabled = false; });
   }, true);
 
-  // 어두운 배경 위 브랜드 블루 텍스트 대비 보정(안전망) — CSS 로 잡지 못한 경우만 클래스 부여
-  function fixContrast() {
-    var BLUE = 'rgb(0, 0, 250)';
-    function darkBg(el) {
-      while (el && el !== document.documentElement) {
-        var cs = getComputedStyle(el), m = cs.backgroundColor.match(/rgba?\(([^)]+)\)/);
-        if (m) {
-          var p = m[1].split(',').map(parseFloat);
-          if ((p.length < 4 || p[3] > 0.5)) return (0.2126 * p[0] + 0.7152 * p[1] + 0.0722 * p[2]) < 60;
-        }
-        el = el.parentElement;
-      }
-      return false;
-    }
-    var all = document.querySelectorAll('p, span, b, i, em, strong, h2, h3, h4, small, a');
-    for (var i = 0; i < all.length; i++) {
-      var el = all[i];
-      if (getComputedStyle(el).color === BLUE && darkBg(el)) el.classList.add('mw-on-dark');
-    }
-  }
-
-  function start() { bind(); fixContrast(); }
+  function start() { bind(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();

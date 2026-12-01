@@ -132,7 +132,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .cols:not(.zig):not(.cols--2):not(.cols--lines) > .col:hover{
   transform:translateY(-6px); box-shadow:0 14px 30px 0 rgba(0,0,0,.16);
 }
-.invert .cols:not(.zig):not(.cols--2):not(.cols--lines) > .col{ color:#0b1026; }
+.invert .cols:not(.zig):not(.cols--2):not(.cols--lines) > .col{ color:#111111; }
 .invert .cols:not(.zig):not(.cols--2):not(.cols--lines) > .col .col__body{ color:#555; }
 
 /* 라인형(잔존 2할) — 기본 회색 선은 배경 1px(zig 와 같은 기법), 채움 선은 ::after */
@@ -164,8 +164,8 @@ main .sec:first-of-type{ padding-top:90px; }
 .panels{ display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-top:64px; }
 .panel{ background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12); padding:34px; border-radius:var(--r-card); }
 .invert .panel{ background:rgba(255,255,255,.18); backdrop-filter:blur(10px); box-shadow:none; }
-.panel--fill{ background:var(--brand); color:#fff; }
-.panel--fill .panel__body{ color:rgba(255,255,255,.9); }
+.panel--fill{ background:var(--brand); color:#000; }
+.panel--fill .panel__body{ color:rgba(0,0,0,.9); }
 .panel__label{ font-size:20px; font-weight:700; margin-bottom:13px; }
 .panel__body{ font-size:16px; color:#606060; line-height:150%; }
 .invert .panel__body{ color:rgba(255,255,255,.8); }
@@ -175,7 +175,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .step{ border-top:1px solid #d9d9d9; padding-top:24px; }
 .invert .step{ border-top-color:rgba(255,255,255,.25); }
 .step .rule{ display:none; }
-.step__no{ font-size:16px; font-weight:700; color:var(--brand); margin-bottom:13px; }
+.step__no{ font-size:16px; font-weight:700; color:var(--brand-text); margin-bottom:13px; }
 .step__t{ font-size:28px; font-weight:700; margin-bottom:13px; }
 .step__d{ font-size:16px; color:#606060; line-height:150%; }
 .invert .step__d{ color:rgba(255,255,255,.75); }
@@ -195,7 +195,7 @@ main .sec:first-of-type{ padding-top:90px; }
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M15 8v14M8 15h14' stroke='%23a4a4a4' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/cover no-repeat;
 }
 .faq__item[open] summary::after{
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M8 15h14' stroke='%230000fa' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30' fill='none'%3E%3Cpath d='M8 15h14' stroke='%23fd5700' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 .faq__item summary i{ display:none; }
 /* 2026-08-28 세영 「호버했을 때 모션 좀 넣어줘 — 모션을 아끼지 마」:
@@ -213,7 +213,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .faq__item:hover summary::after{ transform:translateY(-50%) scale(1.15); }
 .faq__q{
   flex:none; width:30px; height:30px; display:grid; place-items:center; font-size:14px; font-weight:800;
-  border-radius:500px; background:var(--brand); color:#fff;
+  border-radius:500px; background:var(--brand); color:#000;
   transition:transform .3s ease, background .3s ease;
 }
 .faq__item:hover .faq__q{ transform:translateY(-2px); background:var(--brand-hover); }
@@ -223,7 +223,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .deflist div{ border-bottom:1px solid #d9d9d9; padding:20px 0; }
 .invert .deflist div{ border-bottom-color:rgba(255,255,255,.25); }
 .deflist dt{ font-size:18px; font-weight:700; }
-.deflist dt b{ color:var(--brand); font-weight:700; margin-right:14px; }
+.deflist dt b{ color:var(--brand-text); font-weight:700; margin-right:14px; }
 .deflist dd{ margin:6px 0 0; font-size:16px; color:#606060; line-height:150%; }
 .invert .deflist dd{ color:rgba(255,255,255,.7); }
 
@@ -257,7 +257,7 @@ main .sec:first-of-type{ padding-top:90px; }
 /* 2026-08-27 세영: 「아이콘 더 크게+컬러」.
    ⚠⚠ 처음에 마스크(background=색)로 했다가 되돌렸다 — 마스크 이미지는 브라우저 보안
      정책상 file:// (폴더에서 직접 열기)에서 차단돼 **아이콘이 통째로 투명**이 된다
-     (세영이 발견, 픽셀로 확인). 색은 SVG 파일 안에 fill="#0000fa" 로 직접 넣었다 —
+     (세영이 발견, 픽셀로 확인). 색은 SVG 파일 안에 fill="#fd5700" 로 직접 넣었다 —
      <img> 는 어디서 열어도 그대로 보인다. 브랜드색을 바꾸면 SVG 50개도 같이 바꿔야 한다.
    ⚠ hover 흰 반전은 filter(브라이트니스 0 → 반전) — 바로웹 원문과 같은 문법. */
 .biz-incl__ic{
@@ -270,7 +270,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .biz-incl__t{ font-size:24px; font-weight:700; }
 .biz-incl__d{ font-size:16px; color:#555; line-height:1.5; }
 /* 다크 섹션(included 22칸)에서도 카드가 희므로 글색 규칙이 뒤집히지 않게 명시 */
-.invert .biz-incl__item{ color:#0b1026; }
+.invert .biz-incl__item{ color:#111111; }
 .invert .biz-incl__item .biz-incl__d{ color:#555; }
 /* ⚠ 이식 때 아이콘 SVG 가 없어 숨겨 두었던 자리다(2026-08-26 원본에서 18개 복사해 살림).
    <img> 로 넣지 않는다 — 원본 SVG 에 fill 이 없어 검정으로 굳는다. mask + currentColor 라야
@@ -362,9 +362,9 @@ main .sec:first-of-type{ padding-top:90px; }
 .plan:hover{ transform:translateY(-6px); box-shadow:0 14px 34px 0 rgba(0,0,0,.16); }
 .plan__name{ font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#999;
   display:flex; align-items:center; gap:10px; margin-bottom:10px; }
-.plan__rec{ display:inline-block; border-radius:500px; font-size:12px; font-weight:700; line-height:24px; padding:0 12px; background:var(--brand); color:#fff; letter-spacing:0; }
+.plan__rec{ display:inline-block; border-radius:500px; font-size:12px; font-weight:700; line-height:24px; padding:0 12px; background:var(--brand); color:#000; letter-spacing:0; }
 .plan__scale{ margin:0 0 8px; }
-.plan__scale b{ font-size:32px; font-weight:800; line-height:1.2; color:var(--brand); }
+.plan__scale b{ font-size:32px; font-weight:800; line-height:1.2; color:var(--brand-text); }
 .plan__scale i{ font-size:14px; font-weight:700; color:#a4a4a4; margin-left:8px; }
 .plan__scale s{ display:inline; text-decoration:none; font-size:14px; color:#a4a4a4; margin-left:8px; }
 .plan__price{ margin:0 0 8px; }
@@ -394,7 +394,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .work__name{ font-size:20px; font-weight:700; }
 .work__name i, .work__name span{ font-style:normal; }
 .work__meta{ font-size:14px; color:#a4a4a4; margin-top:4px; }
-.work__live{ color:var(--brand); font-weight:700; }
+.work__live{ color:var(--brand-text); font-weight:700; }
 .fullbleed{ margin-top:40px; }
 .rows .row{ position:relative; border-bottom:1px solid #d9d9d9; }
 /* ⚠ `.rows` 는 마크업상 `</section>` 밖에 있어 화면 전체 폭이다(website·global·columns·
@@ -417,7 +417,7 @@ main .sec:first-of-type{ padding-top:90px; }
 .viewsw-wrap{ display:flex; justify-content:flex-end; margin-top:24px; }
 .viewsw{ display:flex; gap:8px; }
 .viewsw__btn{ width:44px; height:44px; border:1px solid #eaeaea; border-radius:500px; display:grid; place-items:center; color:#a4a4a4; }
-.viewsw__btn[aria-pressed="true"]{ border-color:var(--brand); color:var(--brand); }
+.viewsw__btn[aria-pressed="true"]{ border-color:var(--brand); color:var(--brand-text); }
 .viewsw__btn svg{ width:20px; height:20px; }
 [data-view="grid"] .rows{ display:none; }
 [data-view="list"] .work{ display:none; }
@@ -434,12 +434,12 @@ main .sec:first-of-type{ padding-top:90px; }
 .drail-head__nav{ display:flex; gap:10px; }
 .drail-head__btn{
   width:44px; height:44px; border-radius:50%; border:1px solid #d9d9d9; background:#fff;
-  font-size:22px; line-height:1; color:#0b1026; cursor:pointer;
+  font-size:22px; line-height:1; color:#111111; cursor:pointer;
   transition:background-color .3s, color .3s, border-color .3s;
 }
-.drail-head__btn:hover{ background:var(--brand); border-color:var(--brand); color:#fff; }
+.drail-head__btn:hover{ background:var(--brand); border-color:var(--brand); color:#000; }
 .drail-head__t{ font-size:25px; font-weight:700; }
-.drail-head__t b{ color:var(--brand); font-weight:700; margin-left:6px; }
+.drail-head__t b{ color:var(--brand-text); font-weight:700; margin-left:6px; }
 /* 2026-08-27 — 손 스크롤 레일 → 마퀴(anim.js). 스크롤바는 더 이상 없다.
    트랙(.drail__track)은 JS 가 만든다 — 이동은 트랙이, 관찰은 레일이 맡는다. */
 .drail{ display:block; overflow:hidden; padding-bottom:16px; }
@@ -459,7 +459,7 @@ img.dwork__img{ width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
   padding:10px 20px; border-radius:500px; font-size:15px; background:#f1f4f9; color:#000;
   text-align:left; transition:.2s; cursor:pointer;
 }
-.viz__tab[aria-pressed="true"]{ background:var(--brand); color:#fff; }
+.viz__tab[aria-pressed="true"]{ background:var(--brand); color:#000; }
 .viz__tab b{ font-weight:700; margin-right:8px; }
 .viz__tab i{ font-weight:400; opacity:.75; margin-right:8px; }
 .viz__tab s{ text-decoration:none; display:block; font-size:13px; opacity:.7; margin-top:2px; }
@@ -467,7 +467,7 @@ img.dwork__img{ width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
 .viz__panel[data-on="true"], .viz__panel.active{ display:block; }
 .viz__cap{ font-size:16px; font-weight:700; color:#606060; margin-bottom:24px; }
 .viz__node{ border:1px solid #eaeaea; padding:20px 30px; margin-bottom:10px; background:#fff; }
-.viz__node span{ display:inline-block; font-size:14px; font-weight:700; color:var(--brand); margin-right:14px; }
+.viz__node span{ display:inline-block; font-size:14px; font-weight:700; color:var(--brand-text); margin-right:14px; }
 .viz__node b{ font-size:18px; font-weight:700; }
 .viz__node em{ font-size:16px; color:#606060; margin-left:10px; }
 .viz__node p{ font-size:16px; color:#606060; line-height:150%; margin-top:8px; }
@@ -521,8 +521,8 @@ img.dwork__img{ width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
 .form__group textarea{ min-height:160px; resize:vertical; }
 .form__group input:focus, .form__group textarea:focus, .form__group select:focus{ border-color:var(--brand); outline:none; }
 .form__note, .form__hint{ font-size:14px; color:#a4a4a4; margin-top:6px; line-height:1.5; }
-.form__alert{ border:1px solid var(--brand); color:var(--brand); font-size:14px; padding:12px 16px; margin-top:16px; }
-.form__step{ font-size:16px; font-weight:700; color:var(--brand); margin-bottom:8px; }
+.form__alert{ border:1px solid var(--brand); color:var(--brand-text); font-size:14px; padding:12px 16px; margin-top:16px; }
+.form__step{ font-size:16px; font-weight:700; color:var(--brand-text); margin-bottom:8px; }
 .form__q{ font-size:20px; font-weight:700; margin-bottom:16px; }
 .split{ display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
 .split__title{ font-size:25px; font-weight:700; margin-bottom:16px; }
@@ -592,7 +592,7 @@ main .container > .btns:first-child{ margin-top:0; }
 /* 카드 라운드 — 세영 지시(버튼·카드 모두 파이값) */
 .card{ border-radius:var(--r-card); }
 .invert .card{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
-.card__no{ font-size:14px; font-weight:700; color:var(--brand); letter-spacing:.04em; }
+.card__no{ font-size:14px; font-weight:700; color:var(--brand-text); letter-spacing:.04em; }
 
 /* ---------- 카드 그리드 ---------- */
 .cardgrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:56px; }
@@ -608,7 +608,7 @@ main .container > .btns:first-child{ margin-top:0; }
   position:relative; display:flex; gap:14px; padding:30px 28px;
   background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12); border-radius:var(--r-card); }
 .invert .dgr__row{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
-.dgr__no{ flex:none; font-size:14px; font-weight:700; color:var(--brand); line-height:1.7; }
+.dgr__no{ flex:none; font-size:14px; font-weight:700; color:var(--brand-text); line-height:1.7; }
 .dgr__body{ flex:1; min-width:0; padding-right:78px; }
 .dgr__en{ font-size:14px; font-weight:700; letter-spacing:.04em; color:#a4a4a4; }
 .invert .dgr__en{ color:rgba(255,255,255,.55); }
@@ -620,8 +620,8 @@ main .container > .btns:first-child{ margin-top:0; }
   font-size:13px; font-weight:700; padding:5px 12px;
   border-radius:999px; border:1px solid #d9d9d9; color:#606060; }
 .invert .dgr__badge{ border-color:rgba(255,255,255,.3); color:rgba(255,255,255,.8); }
-.dgr__badge--warn, .invert .dgr__badge--warn{ border-color:var(--brand); color:var(--brand); }
-.dgr__badge--ok{ border-color:#0b1026; color:#0b1026; }
+.dgr__badge--warn, .invert .dgr__badge--warn{ border-color:var(--brand); color:var(--brand-text); }
+.dgr__badge--ok{ border-color:#111111; color:#111111; }
 .invert .dgr__badge--ok{ border-color:rgba(255,255,255,.6); color:#fff; }
 
 /* ---------- 리뉴얼 3단계 ---------- */
@@ -630,12 +630,12 @@ main .container > .btns:first-child{ margin-top:0; }
   border-radius:var(--r-card); }
 .invert .crg__item{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
 .crg__item > .rule{ display:none; }   /* 카드 테두리가 윗선을 대신한다 */
-.crg__no{ font-size:14px; font-weight:700; color:var(--brand); letter-spacing:.04em; }
+.crg__no{ font-size:14px; font-weight:700; color:var(--brand-text); letter-spacing:.04em; }
 .crg__key{ margin-top:6px; font-size:14px; font-weight:700; letter-spacing:.06em; color:#a4a4a4; }
 .crg__t{ margin-top:14px; font-size:20px; font-weight:700; line-height:1.35; }
 .crg__d{ margin-top:10px; font-size:16px; line-height:1.6; color:#606060; }
 .invert .crg__d{ color:rgba(255,255,255,.7); }
-.crg__link{ display:inline-block; margin-top:18px; font-size:16px; font-weight:700; color:var(--brand); }
+.crg__link{ display:inline-block; margin-top:18px; font-size:16px; font-weight:700; color:var(--brand-text); }
 
 /* ---------- 무료 진단(11개 업종 페이지) — 좌 안내 / 우 단계 카드 ---------- */
 .biz-diag{ display:grid; grid-template-columns:440px 1fr; gap:60px; align-items:start; }
@@ -651,7 +651,7 @@ main .container > .btns:first-child{ margin-top:0; }
 .biz-flow__step{ padding:34px 28px; background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12);
   border-radius:var(--r-card); }
 .invert .biz-flow__step{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
-.biz-flow__no{ font-size:14px; font-weight:700; color:var(--brand); letter-spacing:.04em; }
+.biz-flow__no{ font-size:14px; font-weight:700; color:var(--brand-text); letter-spacing:.04em; }
 .biz-flow__t{ margin-top:12px; font-size:20px; font-weight:700; line-height:1.35; }
 .biz-flow__d{ margin-top:10px; font-size:16px; line-height:1.6; color:#606060; }
 .invert .biz-flow__d{ color:rgba(255,255,255,.7); }
@@ -661,7 +661,7 @@ main .container > .btns:first-child{ margin-top:0; }
 .biz-grid__item{ display:flex; align-items:baseline; gap:12px; padding:24px;
   background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12); border-radius:var(--r-card); }
 .invert .biz-grid__item{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
-.biz-grid__no{ flex:none; font-size:14px; font-weight:700; color:var(--brand); }
+.biz-grid__no{ flex:none; font-size:14px; font-weight:700; color:var(--brand-text); }
 .biz-grid__t{ font-size:18px; font-weight:700; }
 
 /* ---------- 개원 일정(병원) ---------- */
@@ -671,7 +671,7 @@ main .container > .btns:first-child{ margin-top:0; }
 .biz-open__step{ padding:30px 28px; background:#fff; box-shadow:0 0 20px 0 rgba(0,0,0,.12);
   border-radius:var(--r-card); }
 .invert .biz-open__step{ background:rgba(255,255,255,.06); box-shadow:none; border:1px solid rgba(255,255,255,.14); }
-.biz-open__phase{ font-size:14px; font-weight:700; color:var(--brand); letter-spacing:.04em; }
+.biz-open__phase{ font-size:14px; font-weight:700; color:var(--brand-text); letter-spacing:.04em; }
 .biz-open__t{ margin-top:10px; font-size:20px; font-weight:700; line-height:1.35; }
 .biz-open__d{ margin-top:8px; font-size:16px; line-height:1.6; color:#606060; }
 .invert .biz-open__d{ color:rgba(255,255,255,.7); }
@@ -688,9 +688,9 @@ main .container > .btns:first-child{ margin-top:0; }
 .mockrow{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
 .mockrow--rev .mockrow__txt{ order:2; }
 .mock__head{ font-size:14px; font-weight:700; color:#a4a4a4; letter-spacing:.04em; }
-.mock__head i{ font-style:normal; color:var(--brand); margin-left:6px; }
+.mock__head i{ font-style:normal; color:var(--brand-text); margin-left:6px; }
 .mock__q{ margin-top:14px; font-size:18px; font-weight:700; }
-.mock__row--top .mock__t{ color:var(--brand); }
+.mock__row--top .mock__t{ color:var(--brand-text); }
 .mock__rank{ flex:none; width:22px; font-size:14px; font-weight:700; color:#a4a4a4; }
 .mock__ask{ margin-top:14px; font-size:16px; font-weight:700; }
 .mock__ans{ margin-top:8px; font-size:16px; line-height:1.6; color:#606060; }
@@ -711,8 +711,8 @@ main .container > .btns:first-child{ margin-top:0; }
 .ba__tag span{ margin-left:8px; padding:3px 9px; border-radius:999px;
   font-size:12px; font-weight:700; border:1px solid #d9d9d9; color:#a4a4a4; }
 .invert .ba__tag span{ border-color:rgba(255,255,255,.3); color:rgba(255,255,255,.6); }
-.ba--after .ba__tag{ color:var(--brand); }
-.ba--after .ba__tag span{ border-color:var(--brand); color:var(--brand); }
+.ba--after .ba__tag{ color:var(--brand-text); }
+.ba--after .ba__tag span{ border-color:var(--brand); color:var(--brand-text); }
 .sitemap{ margin-top:16px; display:grid; gap:8px; }
 .sitemap__row--sub{ padding-left:22px; color:#606060; }
 .invert .sitemap__row--sub{ color:rgba(255,255,255,.7); }
@@ -725,7 +725,7 @@ main .container > .btns:first-child{ margin-top:0; }
 .ba__result{ margin-top:22px; padding:18px 20px; border-radius:var(--r-card);
   background:#f7f7f7; font-size:16px; line-height:1.6; }
 .invert .ba__result{ background:rgba(255,255,255,.06); }
-.ba__result em{ font-style:normal; font-weight:700; color:var(--brand); }
+.ba__result em{ font-style:normal; font-weight:700; color:var(--brand-text); }
 
 /* ---------- 칼럼 본문 항목 — 카드 2열 ---------- */
 .article__items:not(.hl){ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
@@ -741,8 +741,8 @@ main .container > .btns:first-child{ margin-top:0; }
   border-radius:999px; border:1px solid #d9d9d9; background:#fff; color:#606060;
   transition:border-color .2s, color .2s, background-color .2s; }
 .chip b{ margin-left:5px; opacity:.5; }
-.chip:hover{ border-color:#0b1026; color:#0b1026; }
-.chip[aria-pressed="true"]{ background:#0b1026; border-color:#0b1026; color:#fff; }
+.chip:hover{ border-color:#111111; color:#111111; }
+.chip[aria-pressed="true"]{ background:#111111; border-color:#111111; color:#fff; }
 .chip[aria-pressed="true"] b{ opacity:.7; }
 
 /* ---------- 잔여 ---------- */
@@ -785,7 +785,7 @@ main .container > .btns:first-child{ margin-top:0; }
    윗선이 카드 테두리와 겹쳐 두 번 그어졌다(2026-08-26). 카드 문맥에서만 되돌린다. */
 .biz-diag__row .biz-diag__step{
   flex:none; border-top:0; padding-top:0;
-  font-size:14px; font-weight:700; letter-spacing:.04em; color:var(--brand); }
+  font-size:14px; font-weight:700; letter-spacing:.04em; color:var(--brand-text); }
 .biz-diag__row .biz-diag__t{ margin-top:10px; margin-bottom:8px; }
 .eqbox{ border-radius:var(--r-card); }
 @media screen and (max-width:768px){
@@ -797,11 +797,11 @@ main .container > .btns:first-child{ margin-top:0; }
    상속된다 — 흰 바탕에 흰 글자. 색을 지정하지 않은 요소만 사라져서 「검색 결과 SEO」는
    보이고 「정밀 부품 가공 소량 제작」·「△△테크」는 안 보이는 상태였다.
    ⚠ 밝은 면을 만들었으면 **글자색도 같이 정해야 한다.** 상속에 맡기면 안 된다. */
-.mock{ color:#0b1026; border-radius:var(--r-card); }
-.invert .mock{ color:#0b1026; }
-.mock__t{ color:#0b1026; }
+.mock{ color:#111111; border-radius:var(--r-card); }
+.invert .mock{ color:#111111; }
+.mock__t{ color:#111111; }
 .mock__q{ color:#606060; }
-.mock__ask{ color:#0b1026; }
+.mock__ask{ color:#111111; }
 .invert .mock__head{ color:#a4a4a4; }
 .invert .mock__ans, .invert .mock__q{ color:#606060; }
 .invert .mock__src{ color:#a4a4a4; }
@@ -812,26 +812,26 @@ main .container > .btns:first-child{ margin-top:0; }
    조각의 인라인 스타일이 `color:color-mix(in srgb,var(--on) 55%,transparent)` 처럼
    쓰는데, 토큰이 없으면 **선언 전체가 무효**가 되어 색·테두리가 통째로 상속으로 떨어진다.
 
-   ⚠ 원본 하오웹의 `--on` 은 `#0b1026`(먹색) 하나다. 원본의 `.invert` 는 크림빛
+   ⚠ 원본 하오웹의 `--on` 은 `#111111`(먹색) 하나다. 원본의 `.invert` 는 크림빛
    **밝은 면**이라 그 위에 먹색을 얹는 게 맞았다. 파나시아는 `.invert{background:#000}`
    **검정**으로 바꿨으므로, 어두운 면에서는 흰색으로 뒤집어야 한다.
    이 한 줄이 없으면 어두운 면의 잔글씨·테두리가 전부 먹색으로 깔려 사라진다.
    ============================================================ */
-:root{ --on:#0b1026; }
+:root{ --on:#111111; }
 .invert, main .invert, main .sec.invert, .hw-sec--dark, .darkzone{ --on:#ffffff; }
 
 /* ⚠ 밝은 면을 쓰는 컴포넌트는 어두운 섹션 안에서도 **스스로 글자색을 정한다.**
    `.eqbox{background:#fff}` 가 `.invert` 안에 들어가면 흰 바탕에 흰 글자가 된다
    (company 「검색 상위노출」이 실제로 안 보였다 — 대비 1.00). */
-.invert .eqbox{ color:#0b1026; }
+.invert .eqbox{ color:#111111; }
 .invert .eqbox__d{ color:#606060; }
 
 /* ⚠ 브랜드 레드로 채운 패널 안에서 정의목록 설명이 **회색(#606060)** 그대로였다.
    레드 위 회색은 대비 1.5 — 사실상 안 읽힌다(marketing·global 등 2026-08-26 검출).
    ⚠ 레드는 글자용과 채움용을 갈라 써야 한다. 채움면 위에서는 글자를 흰 계열로 되돌린다. */
-.panel--fill .deflist dd{ color:rgba(255,255,255,.85); }
-.panel--fill .deflist dt b{ color:#fff; }
-.panel--fill .col__body, .panel--fill .note{ color:rgba(255,255,255,.85); }
+.panel--fill .deflist dd{ color:rgba(0,0,0,.85); }
+.panel--fill .deflist dt b{ color:#000; }
+.panel--fill .col__body, .panel--fill .note{ color:rgba(0,0,0,.85); }
 
 /* ⚠ 행 리스트의 분류·보조 글자가 `#c4c4c4` 라 흰 바탕에서 대비 1.74 였다(website 등).
    메인의 같은 요소는 `#6e6a60`(4.9:1)를 쓴다 — 그쪽에 맞춘다. */
@@ -908,13 +908,13 @@ main .container > .btns:first-child{ margin-top:0; }
    ============================================================ */
 .subhero {position: relative; width: 100%; height: 82svh; min-height: 560px; overflow: hidden; background: #ffffff;}
 .subhero__img {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none;}
-.subhero__dots {position: absolute; inset: 0; background-image: radial-gradient(#0b1026 1px, transparent 1px); background-size: 14px 14px; -webkit-mask-image: radial-gradient(ellipse 34% 42% at 50% 48%, #000 10%, transparent 72%); mask-image: radial-gradient(ellipse 34% 42% at 50% 48%, #000 10%, transparent 72%); opacity: .5;}
+.subhero__dots {position: absolute; inset: 0; background-image: radial-gradient(#111111 1px, transparent 1px); background-size: 14px 14px; -webkit-mask-image: radial-gradient(ellipse 34% 42% at 50% 48%, #000 10%, transparent 72%); mask-image: radial-gradient(ellipse 34% 42% at 50% 48%, #000 10%, transparent 72%); opacity: .5;}
 .subhero__scrim {position: absolute; inset: 0; background: linear-gradient(to top, rgba(23,21,15,.78) 0%, rgba(23,21,15,.82) 34%, rgba(23,21,15,.84) 62%, rgba(23,21,15,.84) 86%, rgba(23,21,15,.62) 100%);}
 .subhero__inner {position: relative; z-index: 10; height: 100%; max-width: 1400px; margin-inline: auto; display: flex; flex-direction: column; justify-content: flex-end; padding-block: 68px 56px; padding-inline: 0px;}
 .subhero__title {font-family: inherit; font-weight: 600; text-transform: uppercase; font-size: clamp(52px, 7.8vw, 118px); line-height: 1.05; letter-spacing: -.025em; color: #fff;}
 .subhero__kr {margin-top: 30px; font-size: 16px; font-weight: 400; line-height: 1.75; color: rgba(255,255,255,.88); max-width: 720px;}
 .subhero__crumb {font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #fff; margin-bottom: 12px; text-shadow: 0 1px 3px rgba(0,0,0,.55);}
-.h1__ko {margin-top: 14px; font-size: clamp(18px, 1.953vw, 28px); font-weight: 500; line-height: 1.5; letter-spacing: -.02em; color: #0b1026;}
+.h1__ko {margin-top: 14px; font-size: clamp(18px, 1.953vw, 28px); font-weight: 500; line-height: 1.5; letter-spacing: -.02em; color: #111111;}
 .subhero .h1__ko {color: #fff;}
 /* ⚠ 2026-08-27 세영: 「검은 글자가 잘 안보여」. 칼럼 9장은 히어로 제목에 본문용
    `.article__title` 을 쓰고 있어서 위의 `.h1__ko` 흰색 규칙에 걸리지 않았다 —
@@ -922,7 +922,7 @@ main .container > .btns:first-child{ margin-top:0; }
    클래스 이름에 기대지 말고 «히어로 안의 h1» 을 통째로 흰색으로 둔다.
  ⚠ 밝은 그라데이션 히어로(`--grad`)만 예외다. 특정도가 같으므로 **반드시 뒤에** 적는다. */
 .subhero h1 {color: #fff;}
-.subhero--grad h1 {color: #0b1026;}
+.subhero--grad h1 {color: #111111;}
 .subhero--full {height: 100svh;}
 .subhero__row {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 64px; align-items: start; margin-top: 18px;}
 .subhero__row .subhero__kr {margin-top: 0;}
@@ -937,24 +937,24 @@ main .container > .btns:first-child{ margin-top:0; }
 }
 .subhero .note {color: rgba(255, 255, 255, .72);}
 .subhero .btn:not(.btn--brand) {color: #fff; border-color: rgba(255, 255, 255, .46);}
-.subhero .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #fff;}
+.subhero .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #000;}
 
 @media (max-width: 900px) {
   .subhero__title {font-size: 56px;}
   .subhero__kr {font-size: 16px;}
 }
-.subhero--grad {background: linear-gradient(200deg, #fafbfc 0%, #f3f4f8 34%, #eaedf6 68%, #e3e7f3 100%);}
-.subhero--grad .subhero__scrim {background: radial-gradient(46% 52% at 88% 6%, rgba(0,0,250,.10), rgba(0,0,250,0) 62%), radial-gradient(56% 50% at 6% 30%, rgba(255,255,255,.94), rgba(255,255,255,0) 58%), radial-gradient(70% 62% at 18% 112%, rgba(0,0,250,.07), rgba(0,0,250,0) 60%);}
-.subhero--grad .subhero__dots {inset: -32% -22%; background-image: radial-gradient(closest-side at 22% 52%, rgba(255,255,255,0) 66%, rgba(255,255,255,.90) 67%, rgba(255,255,255,0) 71%), radial-gradient(closest-side at 12% 38%, rgba(255,255,255,0) 57%, rgba(255,255,255,.66) 58%, rgba(255,255,255,0) 62%), radial-gradient(closest-side at 34% 64%, rgba(0,0,250,0) 74%, rgba(0,0,250,.10) 75%, rgba(0,0,250,0) 78%); background-size: auto; -webkit-mask-image: none; mask-image: none; transform: rotate(-12deg);}
+.subhero--grad {background: linear-gradient(200deg, #fbfaf9 0%, #f6f3f1 34%, #f2e9e6 68%, #efdfda 100%);}
+.subhero--grad .subhero__scrim {background: radial-gradient(46% 52% at 88% 6%, rgba(253,87,0,.10), rgba(253,87,0,0) 62%), radial-gradient(56% 50% at 6% 30%, rgba(255,255,255,.94), rgba(255,255,255,0) 58%), radial-gradient(70% 62% at 18% 112%, rgba(253,87,0,.07), rgba(253,87,0,0) 60%);}
+.subhero--grad .subhero__dots {inset: -32% -22%; background-image: radial-gradient(closest-side at 22% 52%, rgba(255,255,255,0) 66%, rgba(255,255,255,.90) 67%, rgba(255,255,255,0) 71%), radial-gradient(closest-side at 12% 38%, rgba(255,255,255,0) 57%, rgba(255,255,255,.66) 58%, rgba(255,255,255,0) 62%), radial-gradient(closest-side at 34% 64%, rgba(253,87,0,0) 74%, rgba(253,87,0,.10) 75%, rgba(253,87,0,0) 78%); background-size: auto; -webkit-mask-image: none; mask-image: none; transform: rotate(-12deg);}
 .subhero--grad::after {content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(130% 92% at 50% -26%, rgba(255,255,255,0) 54%, rgba(255,255,255,.46) 100%);}
-.subhero--grad .subhero__title {color: #0b1026;}
-.subhero--grad .h1__ko {color: #0b1026;}
-.subhero--grad .subhero__crumb {color: var(--brand);}
+.subhero--grad .subhero__title {color: #111111;}
+.subhero--grad .h1__ko {color: #111111;}
+.subhero--grad .subhero__crumb {color: var(--brand-text);}
 .subhero--grad .subhero__kr,
 .subhero--grad .subhero__aside,
-.subhero--grad .note {color: color-mix(in srgb, #0b1026 72%, transparent);}
-.subhero--grad .btn:not(.btn--brand) {color: #0b1026; border-color: color-mix(in srgb, #0b1026 28%, transparent);}
-.subhero--grad .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #fff;}
+.subhero--grad .note {color: color-mix(in srgb, #111111 72%, transparent);}
+.subhero--grad .btn:not(.btn--brand) {color: #111111; border-color: color-mix(in srgb, #111111 28%, transparent);}
+.subhero--grad .btn:not(.btn--brand):hover {background: var(--brand); border-color: var(--brand); color: #000;}
 .subhero__inner {justify-content: center; align-items: center; text-align: center; padding-block: 68px 68px;}
 .subhero__kr, .subhero__aside {margin-inline: auto;}
 .subhero__row {grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 14px;}
@@ -968,7 +968,7 @@ main .container > .btns:first-child{ margin-top:0; }
 /* 좁은 화면에서 좌우가 붙지 않게 — 원본은 `--gutter:48px` 이었다 */
 .subhero__inner{ padding-inline:30px; }
 
-/* ⚠ 어두운 섹션의 단계 진행선이 먹색(#0b1026)이라 **안 보인다**. 차오를수록 배경선을 덮어
+/* ⚠ 어두운 섹션의 단계 진행선이 먹색(#111111)이라 **안 보인다**. 차오를수록 배경선을 덮어
    오히려 어두워졌다(2026-08-27 세영: 「모션 끝나고 흰 선이 보여야 해」).
    밝은 면은 그대로 두고 어두운 면에서만 뒤집는다. */
 .invert .timeline__line{ background:rgba(255,255,255,.22); }
@@ -1084,7 +1084,7 @@ html.no-js .hl .step, .hl:not(.hl--armed) .step{ opacity:1; }
 .pcard__badge{
   position:absolute; top:30px; right:40px;
   padding:6px 16px; border-radius:999px; background:var(--brand);
-  color:#fff; font-size:14px; font-weight:700; line-height:1.4;
+  color:#000; font-size:14px; font-weight:700; line-height:1.4;
 }
 .pcard__txt{ position:absolute; top:0; left:0; width:80%; padding:60px 50px; }
 .pcard__label{ font-size:14px; font-weight:600; color:rgba(255,255,255,.7); }
@@ -1232,7 +1232,7 @@ body.lbox-open { overflow: hidden; }
 .svis__site{ display:flex; align-items:center; gap:6px; }
 .svis__fav{ width:16px; height:16px; border-radius:50%; background:#eef1f6; color:#5f6368;
   font-size:9px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; flex:none; }
-.svis__hit--top .svis__fav{ background:var(--brand); color:#fff; }
+.svis__hit--top .svis__fav{ background:var(--brand); color:#000; }
 .svis__sname{ font-size:10.5px; color:#202124; }
 .svis__u{ font-size:9.5px; color:#5f6368; font-family:var(--font-num); }
 .svis__t{ font-size:13.5px; font-weight:600; color:#1a53d1; margin-top:3px; }
@@ -1257,7 +1257,7 @@ body.lbox-open { overflow: hidden; }
   border:1px solid #e3e6eb; border-radius:999px; box-shadow:0 1px 5px rgba(32,33,36,.08);
   font-size:13.5px; font-weight:600; color:#202124; padding:9px 14px; }
 .svis__pill svg{ width:13px; height:13px; flex:none; stroke:#9aa0a6; }
-.svis__pill i{ margin-left:auto; font-style:normal; color:var(--brand); display:flex; }
+.svis__pill i{ margin-left:auto; font-style:normal; color:var(--brand-text); display:flex; }
 .svis__pill i svg{ stroke:var(--brand); }
 .svis__tabs{ display:flex; gap:13px; font-size:11px; color:#5f6368;
   border-bottom:1px solid #f1f3f6; margin-top:11px; }
@@ -1266,10 +1266,10 @@ body.lbox-open { overflow: hidden; }
 .svis__snip{ margin-top:11px; border:1px solid #e8eaee; border-radius:12px; padding:12px 13px;
   box-shadow:0 1px 5px rgba(32,33,36,.05); }
 .svis__snip-a{ font-size:12px; line-height:1.6; color:#202124; }
-.svis__snip-a b{ background:#f2f3ff; font-weight:700; }
+.svis__snip-a b{ background:#fff2ea; font-weight:700; }
 .svis__snip-src{ display:flex; align-items:center; gap:7px; margin-top:10px;
   padding-top:9px; border-top:1px solid #f1f3f6; }
-.svis__snip-src .svis__fav{ background:var(--brand); color:#fff; width:14px; height:14px; font-size:8px; }
+.svis__snip-src .svis__fav{ background:var(--brand); color:#000; width:14px; height:14px; font-size:8px; }
 .svis__snip-src span{ font-size:10px; color:#5f6368; font-family:var(--font-num); }
 
 /* ── AI 챗 (GEO) ── */
@@ -1281,12 +1281,12 @@ body.lbox-open { overflow: hidden; }
   background:linear-gradient(135deg,#6b7cff,#b36bff); display:flex; align-items:center; justify-content:center; }
 .svis__ava svg{ width:11px; height:11px; fill:#fff; }
 .svis__ans{ font-size:11.5px; line-height:1.6; color:#202124; }
-.svis__ans b{ color:var(--brand); }
+.svis__ans b{ color:var(--brand-text); }
 .svis__chips{ display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; }
 .svis__chip{ display:inline-flex; align-items:center; gap:5px; border:1px solid #e3e6eb;
   border-radius:999px; padding:3px 9px; font-size:9.5px; color:#5f6368;
   font-family:var(--font-num); background:#fafbfc; }
-.svis__chip .svis__fav{ width:12px; height:12px; font-size:7px; background:var(--brand); color:#fff; }
+.svis__chip .svis__fav{ width:12px; height:12px; font-size:7px; background:var(--brand); color:#000; }
 .svis__input{ display:flex; align-items:center; gap:8px; margin-top:2px;
   border:1px solid #e3e6eb; border-radius:999px; padding:8px 8px 8px 14px; background:#fafbfc; }
 .svis__input span:first-child{ flex:1; font-size:11px; color:#9aa0a6; } /* ⚠ span 전체로 잡으면 전송 버튼까지 flex:1 로 늘어난다(실제로 겪음) */
@@ -1297,7 +1297,7 @@ body.lbox-open { overflow: hidden; }
 /* 라벨 강조 (2026-08-28 세영: 「SEO — 발견 … 눈에 더 띄게」) —
    영문 약어는 Space Grotesk+브랜드, 전체 28px(카드 제목급 스케일, 기존 토큰). */
 .svis-label{ font-size:28px; font-weight:800; letter-spacing:-.01em; margin-bottom:14px; }
-.svis-label b{ font-family:var(--font-num); font-weight:700; color:var(--brand); }
+.svis-label b{ font-family:var(--font-num); font-weight:700; color:var(--brand-text); }
 
 /* 업종 페이지 mockrow 안에서(2026-08-28 세영: 「업종별 페이지 목업도」) —
    평면 .mock 카드 12개를 svis 로 교체. 칸이 3열(452)보다 넓어(≈672) 창 폭을 묶는다. */
@@ -1332,7 +1332,7 @@ body.lbox-open { overflow: hidden; }
 .svis__phit{ padding:10px 2px; }
 .svis__phit + .svis__phit{ border-top:1px solid #f1f3f6; }
 .svis__phit .svis__fav{ width:17px; height:17px; font-size:9px; }
-.svis__phit--top .svis__fav{ background:var(--brand); color:#fff; }
+.svis__phit--top .svis__fav{ background:var(--brand); color:#000; }
 .svis__pt{ font-size:14px; font-weight:600; color:#1a53d1; margin-top:4px; line-height:1.4; }
 .svis__pd{ font-size:11.5px; color:#5f6368; line-height:1.55; margin-top:4px; }
 .svis__phead{ display:flex; align-items:center; justify-content:center; gap:6px;
