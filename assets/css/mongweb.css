@@ -26,8 +26,19 @@ body:has(.subhero--grad) .nav:not(.is-stuck):not(.is-open) .nav__link[aria-curre
 
 /* 푸터 브랜드 슬로건 — 「꿈」「가치」 두 단어만 브랜드 오렌지. 3행 em 의 크기·굵기(33px/700)는 원본 그대로 두고 색만 본문색으로 */
 #footer .ftMain p em{ color:inherit; }
-#footer .ftMain .mw-pt{ color:var(--brand); }
+#footer .ftMain .mw-pt{ color:var(--brand); font-weight:700; }   /* 2026-12-01: 「꿈」도 「가치」와 같은 굵은 포인트(700). 글자 크기는 줄별 원래 값 유지 */
 
 /* 테두리 버튼의 인라인 글자색(color:var(--on)) 때문에 호버 시 오렌지 면 위에 먹색 글자가 남던 자리 —
    호버·포커스 때만 흰색. 인라인 스타일을 이기려면 !important 가 필요해 이 셀렉터에만 쓴다. */
 .btn[style*="color:var(--on)"]:hover, .btn[style*="color:var(--on)"]:focus-visible{ color:#fff !important; }
+
+/* 포트폴리오 메뉴 임시 비활성화 — 노출 여부는 assets/js/mongweb-config.js 의 portfolioEnabled 하나로 정한다.
+   설정이 true 면 <html class="mw-portfolio-on"> 이 붙어 이 규칙이 꺼지고, 원래 스타일 그대로 보인다.
+   (탭 카드 묶음의 인라인 display 를 이기려면 !important 가 필요해 이 표시에만 쓴다) */
+html:not(.mw-portfolio-on) [data-mw-portfolio]{ display:none !important; }
+/* 전체 메뉴(햄버거) 6열 구분선: 원본은 6n+1 번째 그룹의 왼쪽 선을 뺀다. 포트폴리오 그룹이 빠지면
+   뒤 그룹이 한 칸씩 당겨지므로 같은 규칙을 한 칸 밀어 적용(PC만 — 900px 이하는 원래 선 없음) */
+@media (min-width: 901px){
+  html:not(.mw-portfolio-on) .navpanel__group[data-mw-portfolio] ~ .navpanel__group:nth-child(6n+1){ border-left:1px solid rgba(255, 255, 255, .1); }
+  html:not(.mw-portfolio-on) .navpanel__group[data-mw-portfolio] ~ .navpanel__group:nth-child(6n+2){ border-left:0; }
+}

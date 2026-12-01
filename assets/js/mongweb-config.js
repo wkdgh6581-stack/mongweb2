@@ -14,5 +14,21 @@ window.MONGWEB_CONFIG = {
   email: '',            // 대표 이메일
   // 문의 폼 전송 주소(POST). 비워 두면 폼은 실제로 전송되지 않고 '준비 중' 안내만 표시합니다.
   // 예: Formspree·Google Apps Script·자체 API 등 실제 수신처를 연결한 뒤 입력하세요.
-  inquiryEndpoint: ''
+  inquiryEndpoint: '',
+
+  /* ── 포트폴리오 메뉴 노출 설정 ───────────────────────────────
+   * false : 포트폴리오 메뉴와 관련 링크를 모든 페이지에서 숨깁니다(현재 상태).
+   *         숨기는 곳 — PC 상단 메뉴·메가메뉴(포트폴리오 / 고객 인터뷰), 햄버거 전체 메뉴,
+   *         푸터 사이트맵, 메인 '서비스 탭'의 포트폴리오 탭, 본문의 '포트폴리오 보기' 버튼.
+   * true  : 위 메뉴와 링크가 원래 순서·위치·디자인 그대로 다시 보입니다.
+   *
+   * ▶ 다시 켜는 방법: 아래 값을 true 로 바꾸고 저장 → 배포. (HTML 파일은 고칠 필요 없음)
+   * ▶ 검색엔진 공개도 함께 하려면 portfolio.html · interview.html 의
+   *   <meta name="robots" content="noindex, nofollow" data-mw-portfolio-robots> 를
+   *   content="index, follow" 로 바꾸고, sitemap.xml 을 쓰는 경우 두 주소를 추가하세요.
+   * ─────────────────────────────────────────────────────── */
+  portfolioEnabled: false
 };
+
+// 포트폴리오 노출 스위치 — <head> 에서 바로 적용해 화면 깜빡임이 없도록 한다(수정 불필요)
+document.documentElement.classList.toggle('mw-portfolio-on', window.MONGWEB_CONFIG.portfolioEnabled === true);
