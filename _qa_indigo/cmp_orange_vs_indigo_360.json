@@ -1,0 +1,614 @@
+{
+ "about.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   183,
+   186
+  ]
+ ],
+ "aeo.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "ai-content.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-after.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-company.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-franchise.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-hospital.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-lawyer.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-prepare.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-renewal.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-search.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "column-shop.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "columns.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   185,
+   197
+  ]
+ ],
+ "company.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   188,
+   185
+  ]
+ ],
+ "content-operation.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "content-production.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   185,
+   188
+  ]
+ ],
+ "diagnosis.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "faq.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "franchise.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "free-proposal.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "geo.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   186,
+   182
+  ]
+ ],
+ "hospital.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "included.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "index.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "inquiry.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "interview.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   185,
+   182
+  ]
+ ],
+ "landing.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   185,
+   188
+  ]
+ ],
+ "lawyer.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "maintenance.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   194,
+   184
+  ]
+ ],
+ "notice.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "plan.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "portfolio.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   188,
+   185
+  ]
+ ],
+ "price-guide.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "process.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "renewal.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   188,
+   185
+  ]
+ ],
+ "search-ai.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "seo.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "shop.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ]
+ ],
+ "website.html@360": [
+  [
+   ".nav__logo",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".nav__logo img",
+   "width",
+   "82.4375px",
+   "83.125px"
+  ],
+  [
+   ".h1__ko",
+   "top",
+   190,
+   185
+  ]
+ ]
+}

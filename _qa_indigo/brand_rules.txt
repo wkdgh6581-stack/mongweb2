@@ -1,0 +1,82 @@
+.bluetext
+.btn:hover, .button.add-button:hover
+.btn--brand, .button.add-button.brand-fill-btn
+.invert .btn:not(.btn--brand):hover, .invert .button.add-button:not(.brand-fill-btn):hover
+.mainCon .main-con2 .business-swiper .swiper-slide:hover
+.mainCon .main-con4 .title-wrap .txt2 span
+.mainCon .main-con5 .txt2 span
+.mainCon .main-con5 .news-swiper .swiper-slide:nth-child(4n+1) .card .tag
+.news-scrollbar__thumb
+#footer .ftMain p em
+.hw-after .hw-step .no
+.hw-viz .viz-node span
+.hw-build .hw-step .no
+.hw-plans .plan .scale b
+.hw-plans .plan ul li::before
+.hw-plans .grid > .plan:nth-child(2)
+.hw-proposal dt b
+.perf__en
+.hw-sec .viewsw__btn:focus-visible
+.tstep.is-on .tstep__no
+.timeline .tstep:hover::before
+.nav__link:hover, .nav__link[aria-current='page']
+.mm::before
+.navpanel__link:hover, .navpanel__link[aria-current='page']
+.acc__badge
+.acc__more
+.acc__item.is-open
+.acc__item:nth-child(odd), .acc__item:nth-child(odd).is-open
+.acc__item:nth-child(even) .acc__a b
+.c3m-q .mic svg
+.c3m-ans b
+.subMainTab .subTabbar li.on a
+.eyebrow, .askq
+.steps > .step::after, .cols--2 > .col::after, .cols--lines > .col::after
+.panel--fill
+.step__no
+.faq__item::after
+.deflist dt b
+.biz-incl__no
+.biz-band__no
+.plan__scale b
+.plan__list li::before
+.plan--rec
+.work__live
+.viewsw__btn[aria-pressed="true"]
+.drail-head__btn:hover
+.drail-head__t b
+.viz__node span
+.field input:focus, .field textarea:focus, .field select:focus
+.form__group input:focus, .form__group textarea:focus, .form__group select:focus
+.form__alert
+.form__step
+.card__no
+.dgr__no
+.dgr__badge--warn, .invert .dgr__badge--warn
+.crg__no
+.crg__link
+.biz-flow__no
+.biz-grid__no
+.biz-open__phase
+.mock__head i
+.mock__row--top .mock__t
+.eqbox--out
+.eqbox--out .eqbox__t
+.ba--after .ba__tag
+.ba--after .ba__tag span
+.ba--after .sitemap__row--sub::before
+.ba--after .ba__notes li::before
+.ba__result em
+.biz-diag__row .biz-diag__step
+.subhero .btn:not(.btn--brand):hover
+.subhero--grad .subhero__crumb
+.subhero--grad .btn:not(.btn--brand):hover
+.lbox__btn:focus-visible, .lbox__close:focus-visible
+.proc-cur-no
+.proc-track-fill
+.proc-item.on .pi-no
+.invert .proc-item.on .pi-no
+.svis__pill i
+.svis__pill i svg
+.svis__ans b
+.svis-label b

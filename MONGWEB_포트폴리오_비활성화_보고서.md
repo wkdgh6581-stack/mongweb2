@@ -89,6 +89,7 @@ HTML 은 고칠 필요가 없습니다. 메뉴 순서·위치·디자인은 원�
 
 `header_1920`, `header_1440`, `header_390`, `megamenu_all_1440`, `navpanel_1440`, `navpanel_390`, `footer_1440`, `interview_btns_1440`, `index_tabs_1440`, `footer_slogan_bold_1440`, `footer_slogan_bold_390`
 
+
 ## 슬로건 「로.」 크기 (추가 요청, 2026-12-01 18:46)
 
 「로.」를 「당신의」「을,」「웹사이트라는」과 같은 글자로 바꿨습니다.
