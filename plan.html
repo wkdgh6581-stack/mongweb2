@@ -14,13 +14,13 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body class="sub">
+<body class="sub pg-plan cat-price">
 <div id="wrap">
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
 <div class="chatbotbox">
@@ -39,7 +39,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -108,6 +108,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -146,15 +147,16 @@
 </div>
 <main>
 <div class="subMainWrap">
-  <section class="subhero subhero--full">
-  <img class="subhero__img" src="assets/img/subhero/hero-plan.jpg" alt="제작 범위를 정리하는 모습" fetchpriority="high">
-<div class="subhero__scrim" aria-hidden="true"></div>
-  <div class="subhero__dots" aria-hidden="true"></div>
-  <div class="subhero__inner">
-    <p class="subhero__title" data-anim data-anim-hero>Plan</p>
-    <h1 class="h1__ko" data-fade data-anim-hero data-delay=".06">제작 플랜</h1>
-    <p class="subhero__kr" data-fade data-anim-hero>As much as you need — 베이직·프리미엄·엔터프라이즈 플랜의 범위를 비교합니다.</p>
-    <p class="subhero__aside" data-fade data-anim-hero data-delay=".16">플랜은 고객이 범위를 쉽게 가늠하기 위한 기준입니다. 실제 견적은 페이지 수와 콘텐츠·기능 범위에 따라 달라지며, 상담에서 확인한 범위로 안내합니다.</p>
+  <section class="mph mph--band" data-mph>
+  <div class="mph__wrap">
+    <nav class="mph__crumb" aria-label="현재 위치"><a href="index.html">홈</a><i aria-hidden="true"></i><span>AI 가시성 홈페이지 제작</span><i aria-hidden="true"></i><b>제작 플랜</b></nav>
+    <div class="mph__txt">
+      <p class="mph__en">Plan</p>
+      <h1 class="mph__title">제작 플랜</h1>
+      <p class="mph__lead">As much as you need — 베이직·프리미엄·엔터프라이즈 플랜의 범위를 비교합니다.</p>
+      <p class="mph__aside">플랜은 고객이 범위를 쉽게 가늠하기 위한 기준입니다. 실제 견적은 페이지 수와 콘텐츠·기능 범위에 따라 달라지며, 상담에서 확인한 범위로 안내합니다.</p>
+    </div>
+    <figure class="mph__img"><img src="assets/img/subhero/hero-plan.jpg" alt="제작 범위를 정리하는 모습" fetchpriority="high"></figure>
   </div>
 </section>
 </div>
@@ -166,12 +168,12 @@
   <div class="container">
     <p class="eyebrow">제작 플랜</p>
     <div class="sechead" style="margin-top:28px">
-      <h2 class="sechead__title" data-anim="lines">보유 자료와 제작 범위에 따라 플랜이 달라집니다.</h2>
-      <p class="sechead__lead" data-anim="lines">패키지 가격에 맞추지 않습니다. 필요한 범위만 산정해 불필요한 제작 항목을 줄입니다.</p>
+      <h2 class="sechead__title">보유 자료와 제작 범위에 따라 플랜이 달라집니다.</h2>
+      <p class="sechead__lead">패키지 가격에 맞추지 않습니다. 필요한 범위만 산정해 불필요한 제작 항목을 줄입니다.</p>
     </div>
     <p class="note" style="margin-top:32px">표시된 금액은 모두 <b>부가세 별도</b>이며, 범위에 따라 달라집니다.</p>
     <div class="plans" style="margin-top:80px">
-      <div class="plan" data-fade>
+      <div class="plan">
         <div class="plan__name">Basic</div>
         <p class="plan__scale"><b>5—8</b><i>PAGES</i></p>
         <p class="plan__price"><b>250만원부터</b><i>제작 기간 4—6주</i></p>
@@ -185,7 +187,7 @@
         </ul>
         <a class="btn  btn--block" style="margin-top:28px" href="inquiry.html">제작 문의</a>
       </div>
-      <div class="plan plan--rec" data-fade data-delay=".08">
+      <div class="plan plan--rec">
         <div class="plan__name">Premium <span class="plan__rec">추천</span></div>
         <p class="plan__scale"><b>10—15</b><i>PAGES</i></p>
         <p class="plan__price"><b>600만원부터</b><i>제작 기간 6—10주</i></p>
@@ -200,7 +202,7 @@
         </ul>
         <a class="btn btn--brand btn--block" style="margin-top:28px" href="free-proposal.html">무료 홈페이지 제안받기</a>
       </div>
-      <div class="plan" data-fade data-delay=".16">
+      <div class="plan">
         <div class="plan__name">Enterprise</div>
         <p class="plan__scale"><b>20+</b><i>PAGES</i><s>또는 복합 구조</s></p>
         <p class="plan__price"><b>1,200만원부터</b><i>제작 기간 10주부터</i></p>
@@ -222,8 +224,8 @@
   <div class="container">
     <p class="eyebrow">가격 기준</p>
     <div class="sechead sechead--stack sechead--center" style="margin-top:28px">
-      <h2 class="sechead__title" data-anim="lines">제작비는 무엇에 따라 달라지나요?</h2>
-      <p class="sechead__lead" data-anim="lines">가격은 페이지 수 하나로 정해지지 않습니다. 기준을 알면 견적을 비교하기도 쉬워집니다.</p>
+      <h2 class="sechead__title">제작비는 무엇에 따라 달라지나요?</h2>
+      <p class="sechead__lead">가격은 페이지 수 하나로 정해지지 않습니다. 기준을 알면 견적을 비교하기도 쉬워집니다.</p>
     </div>
     <div class="btns" style="margin-top:40px">
       <a class="btn" href="price-guide.html" style="border-color:color-mix(in srgb,var(--on) 30%,transparent);color:var(--on)">제작비 결정 기준 보기</a>
@@ -235,8 +237,8 @@
 <section class="sec sec--wide">
   <div class="container">
     <div class="bighead">
-      <h2 class="bighead__title" data-anim>Four Steps</h2>
-      <p class="bighead__lead" data-anim="lines">가격을 숨기지 않습니다. 결정 기준을 공개하고 예상 견적을 먼저 드립니다. 상담까지 이 순서로 진행됩니다.</p>
+      <h2 class="bighead__title">Four Steps</h2>
+      <p class="bighead__lead">가격을 숨기지 않습니다. 결정 기준을 공개하고 예상 견적을 먼저 드립니다. 상담까지 이 순서로 진행됩니다.</p>
     </div>
     <div class="timeline timeline--4" style="margin-top:96px" data-timeline>
       <div class="timeline__line"><i></i></div>
@@ -264,7 +266,7 @@
   <div class="oneline__stick">
     <div style="text-align:center">
       <p class="eyebrow" style="margin-bottom:24px">GET STARTED</p>
-      <p class="oneline__t" data-anim>제작 범위 확인하기</p>
+      <p class="oneline__t">제작 범위 확인하기</p>
       <div class="btns" style="justify-content:center;margin-top:48px">
         <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
         <a class="btn" href="inquiry.html">제작 문의</a>
@@ -342,13 +344,9 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>

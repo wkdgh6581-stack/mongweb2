@@ -14,13 +14,13 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body class="sub">
+<body class="sub pg-free-proposal cat-help">
 <div id="wrap">
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
 <div class="chatbotbox">
@@ -39,7 +39,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -108,6 +108,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -146,13 +147,13 @@
 </div>
 <main>
 <div class="subMainWrap">
-  <section class="subhero subhero--full">
-  <img class="subhero__img" src="assets/img/subhero/hero-free-proposal.jpg" alt="자료를 놓고 상담하는 모습" fetchpriority="high">
-  <div class="subhero__scrim" aria-hidden="true"></div>
-  <div class="subhero__dots" aria-hidden="true"></div>
-  <div class="subhero__inner">
-    <p class="subhero__title" data-anim data-anim-hero>Free Proposal.</p>
-    <h1 class="h1__ko" data-fade data-anim-hero data-delay=".06">무료 홈페이지 제안</h1>
+  <section class="mph mph--plain" data-mph>
+  <div class="mph__wrap">
+    <nav class="mph__crumb" aria-label="현재 위치"><a href="index.html">홈</a><i aria-hidden="true"></i><span>무료서비스</span><i aria-hidden="true"></i><b>무료 홈페이지 제안</b></nav>
+    <div class="mph__txt">
+      <p class="mph__en">Free Proposal.</p>
+      <h1 class="mph__title">무료 홈페이지 제안</h1>
+    </div>
   </div>
 </section>
 </div>
@@ -166,8 +167,8 @@
         <!-- 자매 페이지(inquiry·diagnosis)와 달리 여기만 큰 타이틀이 없어 20px 인용문이
              섹션 머리처럼 보였다(2026-08-27 세영: 「이 부분만 타이틀이 작고 이상하네」).
              표준 섹션 타이틀(sechead 50px/800 + lead 18px)로 승격 — 기존 토큰만 사용. -->
-        <h2 class="sechead__title" data-anim="lines">제작을 결정하기 전에,<br>구조와 범위부터.</h2>
-        <p class="sechead__lead" data-anim="lines">신규 제작과 기존 홈페이지 리뉴얼 모두 신청할 수 있습니다. 신청 내용을 확인한 뒤 사이트 구조와 핵심 메시지, 제작 범위와 예상 견적을 정리해 드립니다. 디자인 방향 시안도 함께 드립니다.</p>
+        <h2 class="sechead__title">제작을 결정하기 전에,<br>구조와 범위부터.</h2>
+        <p class="sechead__lead">신규 제작과 기존 홈페이지 리뉴얼 모두 신청할 수 있습니다. 신청 내용을 확인한 뒤 사이트 구조와 핵심 메시지, 제작 범위와 예상 견적을 정리해 드립니다. 디자인 방향 시안도 함께 드립니다.</p>
 
       </div>
 
@@ -276,8 +277,8 @@
 <section class="sec invert sec--wide">
   <div class="container">
     <div class="bighead">
-      <h2 class="bighead__title" data-anim>How</h2>
-      <p class="bighead__lead" data-anim="lines">신청 후 이렇게 진행됩니다. 모든 신청이 진행되는 것은 아니며, 검토 후 개별적으로 안내드립니다.</p>
+      <h2 class="bighead__title">How</h2>
+      <p class="bighead__lead">신청 후 이렇게 진행됩니다. 모든 신청이 진행되는 것은 아니며, 검토 후 개별적으로 안내드립니다.</p>
     </div>
     <div class="timeline timeline--4" style="margin-top:96px" data-timeline>
       <div class="timeline__line"><i></i></div>
@@ -370,13 +371,9 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>

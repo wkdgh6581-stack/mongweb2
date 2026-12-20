@@ -14,8 +14,6 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"MongWeb","alternateName":"몽웹",
@@ -23,9 +21,10 @@
  "slogan":"당신의 꿈을, 웹사이트라는 가치로.","knowsAbout":["홈페이지 제작","홈페이지 리뉴얼","SEO","AEO","GEO","AI 가시성"]}
 </script>
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body>
+<body class="pg-index cat-home">
 <div id="wrap">
 
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
@@ -45,7 +44,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -114,6 +113,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -151,1082 +151,436 @@
   </div>
 </div>
 <!-- 비주얼(히어로) -->
-<section id="mv-ix" class="visual">
-  <div class="tit-box" data-aos="fade-up" data-aos-duration="2000">
-    <div class="tit">
-      <!-- 메인 대표 메시지를 H1 로 (2026-08-27 콘텐츠 검토 ⑥ — 메인에 H1 이 없었다).
-           스타일은 클래스 기반이라 태그 교체로 렌더 변화 없음(리셋이 h1 margin 0). -->
-      <h1 class="tit__header">당신의 꿈을,<br>웹사이트라는 가치로.</h1>
-      <div class="tit__des">
-        고객의 사업을 이해하는 기획부터 브랜드의 가치를 담는 디자인, 완성도 높은 개발까지.<br>
-        몽웹은 고객의 꿈이 비즈니스의 가치로 이어지는 홈페이지를 만듭니다.
+<!-- ============================================================
+     메인 — 2026-12 리뉴얼
+     히어로는 정적 배너(영상·확대·글자 등장·스크롤 반응 없음).
+     섹션마다 다른 구성: 분할 · 번호 목록 · 이미지 모자이크 · 비교표 · 숫자 · 어두운 인셋 · 와이드 CTA
+     ============================================================ -->
+<main class="hm">
+
+<!-- 1. HERO — 비대칭 정적 배너 -->
+<section class="hm-hero" aria-labelledby="hm-hero-t">
+  <div class="hm-wrap hm-hero__grid">
+    <div class="hm-hero__txt">
+      <p class="hm-label">MongWeb · Website · SEO · AEO · GEO</p>
+      <h1 class="hm-hero__t" id="hm-hero-t">당신의 <em>꿈</em>을,<br>웹사이트라는 가치로.</h1>
+      <p class="hm-hero__d">고객의 사업을 이해하는 기획부터 브랜드의 가치를 담는 디자인, 완성도 높은 개발까지.<br>몽웹은 고객의 꿈이 비즈니스의 가치로 이어지는 홈페이지를 만듭니다.</p>
+      <div class="btns hm-hero__btns">
+        <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
+        <a class="btn" href="website.html">홈페이지 제작 알아보기</a>
       </div>
     </div>
+    <figure class="hm-hero__img">
+      <img src="assets/img/hero-main.jpg" alt="홈페이지 제작 작업 장면" fetchpriority="high">
+      <figcaption class="hm-hero__badge"><b>One-stop</b><span>기획 · 디자인 · 개발 · 운영</span></figcaption>
+    </figure>
   </div>
-  <div class="mv-ix_visual_wrap s-inner" data-aos="fade-up" data-aos-duration="2000">
-    <div class="mv-ix_visual_box">
-      <div class="sec-inner mv-ix_visual">
-        <div class="txt-video-wrap">
-          <div class="txt-wrap">
-            <div class="txt-wrap-inner">
-              <div class="txt-video__tit">당신의 꿈을,<br>웹사이트라는 가치로.</div>
-              <div class="txt-video__des">
-                고객의 사업을 이해하는 기획부터 브랜드의 가치를 담는 디자인, 완성도 높은 개발까지.<br>
-                몽웹은 고객의 꿈이 비즈니스의 가치로 이어지는 홈페이지를 만듭니다.
-              </div>
-            </div>
-          </div>
-          <div class="video-wrap">
-            <!-- 히어로 비주얼 — 기존 몽웹(design-preview)의 메인 히어로 사진을 그대로 가져왔다
-                 (2026-08-25 세영 지시). 원본은 `Desktop\히어로 이미지 모음\메인페이지.jpg`,
-                 2400x1600 187KB 로 줄인 것. 영상 대신 이 사진이 확대 박스 안을 채운다.
-                 ⚠ 스크림은 레퍼런스 실측값 그대로다 — 사진이 중간~어두운 톤이라 흰 글자를
-                   받치려면 필요하다(레퍼런스도 같은 이유로 .72~.82 를 깔았다). -->
-            <img class="hero-still" src="assets/img/hero-main.jpg" alt="" aria-hidden="true">
-            <div class="hero-scrim" aria-hidden="true"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- 스크롤 다운 표시 — miracell.co.kr/kr 실측 이식 (2026-08-27 세영).
-       원 60×60(테두리 4px) 안에 점 3개가 위→아래로 차례로 밝아진다(1.5s, 딜레이 0/.2/.3).
-       색은 배경 상태에 따라 — 기본 먹색, 히어로 펼침(.on) 후 흰색. -->
-  <div class="scrolldown" aria-hidden="true">
-    <div class="scrolldown__ring">
-      <span class="scrolldown__dot"></span>
-      <span class="scrolldown__dot"></span>
-      <span class="scrolldown__dot"></span>
-    </div>
-    <p class="scrolldown__txt">Scroll down</p>
-  </div>
-</section>
-
-<!-- 차별화된 서비스 — 기존 몽웹(design-preview) .diff 섹션 실측 이식 (2026-08-25)
-     좌 40 글 + 우 60 카드 트랙 / 카드 398x554 gap15 / transform .8s cubic-bezier(.4,0,.2,1)
-     5초 자동재생 무한루프 + 진행바. 컨테이너만 파나시아 1400 에 맞춰 뷰포트 758 고정 -->
-<!-- 차별화된 서비스 — soijeong.com 「Award Winner」 아코디언을 **실측해서** 옮겼다
-     (2026-08-27 세영: 「이 부분에 적용 가능할거 같은데? 모션을 똑같이」).
-     실측값: 펼침 384 / 접힘 105 · transition `width .4s` · **얹으면 펼쳐진다**(자동 전환 없음)
-     ⚠ 글자 크기는 레퍼런스 px(제목 19.8 / 설명 11.88)을 그대로 옮기지 않는다 —
-       「폰트·크기는 기존 토큰을 유지」가 우리 원칙이다. 구조와 모션만 그대로 가져왔다. -->
-<section class="acc">
-  <div class="container">
-    <div class="acc__head">
-      <p class="acc__badge">몽웹만의</p>
-      <div class="acc__headrow">
-        <h2 class="acc__title" data-fade>차별화된 서비스</h2>
-        <a class="acc__more" href="about.html">
-          <span>더보기</span>
-          <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M495 273l17-17-17-17L359 103l-17-17L308.1 120l17 17 95 95L24 232 0 232l0 48 24 0 396.1 0-95 95-17 17 33.9 33.9 17-17L495 273z"/></svg>
-        </a>
-      </div>
-      <p class="acc__sub" data-fade>제작사는 많습니다.<br>무엇이 다른지부터 보여드립니다</p>
-    </div>
-
-    <ul class="acc__list" data-acc>
-      <li class="acc__item is-open" data-acc-item>
-        <span class="acc__no" aria-hidden="true">01</span>
-        <span class="acc__vert" aria-hidden="true">자료가 없어도 시작합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">자료가 없어도<br>시작합니다</h3>
-          <p class="acc__q">&#8216;원고랑 사진부터 준비해야죠&#8217;</p>
-          <p class="acc__a">회사소개서나 카탈로그만 있어도 <b>충분합니다.</b></p>
-          <div class="acc__tags"><span>자료 분석</span><span>사업 이해</span><span>콘텐츠 정리</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">02</span>
-        <span class="acc__vert" aria-hidden="true">홈페이지의 구성부터 기획합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">홈페이지의 구성부터<br>기획합니다</h3>
-          <p class="acc__q">&#8216;메뉴는 어떻게 나눠야 하죠&#8217;</p>
-          <p class="acc__a">어떤 메뉴가 필요한지 <b>고객이 고민하지 않아도</b> 됩니다.</p>
-          <div class="acc__tags"><span>사이트맵</span><span>메뉴 구성</span><span>페이지 설계</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">03</span>
-        <span class="acc__vert" aria-hidden="true">페이지에 들어갈 원고까지 작성합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">페이지에 들어갈<br>원고까지 작성합니다</h3>
-          <p class="acc__q">&#8216;원고는 저희가 써야죠&#8217;</p>
-          <p class="acc__a"><b>방문자가 쉽게 이해하는</b> 원고까지 몽웹이 씁니다.</p>
-          <div class="acc__tags"><span>카피라이팅</span><span>콘텐츠 기획</span><span>원고 작성</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">04</span>
-        <span class="acc__vert" aria-hidden="true">기획부터 개발까지 한 번에 진행합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">기획부터 개발까지<br>한 번에 진행합니다</h3>
-          <p class="acc__q">&#8216;기획·디자인·개발은 따로 맡겨야죠&#8217;</p>
-          <p class="acc__a"><b>하나의 제작 프로세스로</b> 일관성 있게 완성합니다.</p>
-          <div class="acc__tags"><span>기획</span><span>디자인</span><span>개발</span><span>원스톱</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">05</span>
-        <span class="acc__vert" aria-hidden="true">홈페이지 제작 이후도 함께합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">홈페이지 제작 이후도<br>함께합니다</h3>
-          <p class="acc__q">&#8216;만들고 나면 끝이죠&#8217;</p>
-          <p class="acc__a">오픈 이후 <b>수정과 운영, 유지보수</b>까지 지원합니다.</p>
-          <div class="acc__tags"><span>유지보수</span><span>콘텐츠 관리</span><span>오류 점검</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">06</span>
-        <span class="acc__vert" aria-hidden="true">제작 과정을 문서로 공유합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">제작 과정을<br>문서로 공유합니다</h3>
-          <p class="acc__q">&#8216;알아서 잘해 주시겠죠&#8217;</p>
-          <p class="acc__a">구조와 콘텐츠 방향을 <b>기획안으로</b> 정리해 공유합니다.</p>
-          <div class="acc__tags"><span>기획안</span><span>사이트맵</span><span>산출물</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">07</span>
-        <span class="acc__vert" aria-hidden="true">검색과 AI가 이해하는 홈페이지를 만듭니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">검색과 AI가 이해하는<br>홈페이지를 만듭니다</h3>
-          <p class="acc__q">&#8216;검색은 광고로 하면 되죠&#8217;</p>
-          <p class="acc__a">검색엔진과 생성형 AI가 <b>이해하는 구조</b>로 설계합니다.</p>
-          <div class="acc__tags"><span>SEO</span><span>AEO</span><span>GEO</span><span>AI 가시성</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">08</span>
-        <span class="acc__vert" aria-hidden="true">경쟁사와 고객을 먼저 분석합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">경쟁사와 고객을<br>먼저 분석합니다</h3>
-          <p class="acc__q">&#8216;우리 회사 것만 잘 만들면 되죠&#8217;</p>
-          <p class="acc__a"><b>고객이 궁금해하는 정보부터</b> 구성합니다.</p>
-          <div class="acc__tags"><span>경쟁사 분석</span><span>업종 분석</span><span>고객 분석</span></div>
-        </div>
-      </li>
-      <li class="acc__item" data-acc-item>
-        <span class="acc__no" aria-hidden="true">09</span>
-        <span class="acc__vert" aria-hidden="true">제작 방향을 먼저 제안합니다</span>
-        <div class="acc__body">
-          <h3 class="acc__ct">제작 방향을<br>먼저 제안합니다</h3>
-          <p class="acc__q">&#8216;견적부터 받아야 알죠&#8217;</p>
-          <p class="acc__a">금액보다 먼저 <b>제작 방향과 범위</b>를 제안합니다.</p>
-          <div class="acc__tags"><span>무료 제안</span><span>화면 구성</span><span>제작 상담</span></div>
-        </div>
-      </li>
-</ul>
-  </div>
-</section>
-
-<!-- 흐르는 문구 — 레퍼런스와 같은 자리(아코디언 바로 아래).
-     실측 초당 23px 인데 세영 지시로 조금 빠르게(35). 색은 몽웹 포인트 컬러. -->
-<section class="flowtxt" aria-hidden="true">
-  <div class="flowtxt__track" data-flowtxt>
-    <span class="flowtxt__part">MONGWEB &#183; YOUR DREAM, CRAFTED INTO WEB VALUE &#183; SEO &#183; AEO &#183; GEO</span>
-  </div>
-</section>
-
-
-<!-- (복원) 업종별 — 좌 이미지 교체 + 행 리스트 문법 -->
-<!-- 업종별 — 기존 몽웹 `.wrows` 를 그대로 가져왔다(2026-08-26 세영 지시).
-     행에 마우스를 올리면 아래에서 검은 띠가 올라오고 그 안에서 영문과 원형 사진이 흐른다.
-     ⚠ 제목부는 파나시아 표준(bluetext·txt2·txt3) 가운데정렬로 맞췄다 — 원본은 askq 22 /
-       sechead__title 54 이지만 「글자 크기는 파나시아 값을 유지」가 원칙이다. -->
-<div class="hw-sec hw-biz">
-  <div class="container">
-    <div class="hw-biz__head">
-      <p class="bluetext" data-fade>업종별로 달라야 하나요?</p>
-      <p class="txt2" data-anim="lines">업종이 다르면, 고객이<br>확인하는 순서도 다릅니다.</p>
-      <p class="txt3" data-anim="lines">환자는 진료과와 의료진을 보고, 예비 점주는 비용과 본사 지원을 봅니다.<br>업종마다 고객이 확인하는 것이 다르므로 그에 맞춰 홈페이지를 구성합니다.</p>
-    </div>
-  </div>
-    <div class="wrows">
-      <a class="wrow" href="hospital.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(hospital)</span>
-          <span class="wrow__title">병원 홈페이지 제작</span>
-          <span class="wrow__meta">01</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Hospital Website Production</span><img class="wrow__mqi" src="assets/img/biz/hospital.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <a class="wrow" href="franchise.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(franchise)</span>
-          <span class="wrow__title">프랜차이즈 홈페이지 제작</span>
-          <span class="wrow__meta">02</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Franchise Website Production</span><img class="wrow__mqi" src="assets/img/biz/franchise.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <a class="wrow" href="company.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(company)</span>
-          <span class="wrow__title">기업 홈페이지 제작</span>
-          <span class="wrow__meta">03</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Company Website Production</span><img class="wrow__mqi" src="assets/img/biz/company.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <a class="wrow" href="shop.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(shop)</span>
-          <span class="wrow__title">쇼핑몰 제작</span>
-          <span class="wrow__meta">04</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Shop & Commerce Production</span><img class="wrow__mqi" src="assets/img/biz/shop.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <a class="wrow" href="lawyer.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(lawyer)</span>
-          <span class="wrow__title">변호사·법률 홈페이지 제작</span>
-          <span class="wrow__meta">05</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Law Firm Website Production</span><img class="wrow__mqi" src="assets/img/biz/lawyer.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <a class="wrow" href="landing.html" data-wrow>
-        <span class="wrow__base">
-          <span class="wrow__label">(landing)</span>
-          <span class="wrow__title">랜딩페이지 제작</span>
-          <span class="wrow__meta">06</span>
-        </span>
-        <span class="wrow__mq" aria-hidden="true"><span class="wrow__shift"><span class="wrow__track"><span class="wrow__part"><span class="wrow__mqt">Landing Page Production</span><img class="wrow__mqi" src="assets/img/biz/landing.jpg" alt="" loading="lazy"></span></span></span></span>
-      </a>
-      <!-- ⛔ 「앱 제작」 07 은 2026-08-17 삭제. 아이디어 시트에도 미팅 녹음본에도 근거가 없는
-             유일한 서비스였고, 포트폴리오 22곳에도 앱 실적이 없다. 목록 끝이라 번호는 안 밀린다. -->
-    </div>
-  <!-- 업종 행 아래 CTA — 마지막 행 선 아래가 한 칸 비어 보이던 자리다
-       (2026-08-27 세영: 「맨 하단에 빈칸이 있는 오류」 + 「CTA를 넣어줘」).
-       ⚠ 기존 몽웹 라이브에는 이 섹션에 CTA 가 없다 — 세영 지시로 새로 넣는다. -->
-  <!-- 업종 행 아래 CTA — 기존 몽웹 원본 그대로다(2026-08-27 세영이 캡처로 지정).
-       원본은 `.wrows` 섹션 **다음** 섹션 맨 위에 `padding-top:56px` 로 버튼 둘만 둔다.
-       ⚠ 앞서 「원본에 CTA 가 없다」고 본 것은 내 오독이었다 — wrows 뒤에 이어지는
-         「홈페이지 제작센터 / 글로벌 홈페이지」를 다음 섹션 본문으로 착각했다. -->
-  <div class="container hw-biz__cta">
-    <div class="hw-btns">
-      <a class="button add-button ink-border-btn" href="website.html">홈페이지 제작센터</a>
-      <a class="button add-button ink-border-btn" href="process.html">제작 과정</a>
-    </div>
-  </div>
-</div>
-
-<!-- GSAP 핀 구간: con1(소개) → con2(서비스 탭) -->
-<div class="container mainCon mainCon-gsap-wrap">
-  <div class="main-con1">
-    <div class="inner">
-      <div class="text-banner">
-        <p class="bluetext" data-fade>왜 몽웹인가요?</p>
-        <p class="txt2" data-anim="lines">홈페이지 제작,<br>준비부터 어려우셨나요?</p>
-        <p class="txt3" data-anim="lines">
-          무엇을 넣어야 할지, 어떻게 구성해야 할지 고민하지 마세요.<br>
-          보유하고 계신 회사 자료를 전달해 주시면 몽웹이 사업과 서비스를 이해하고 홈페이지에 필요한 메뉴 구성과 콘텐츠를 기획합니다.
-        </p>
-        <a href="free-proposal.html" class="button add-button brand-border-btn">무료 홈페이지 제안받기</a>
-        <a href="website.html" class="button add-button brand-border-btn">홈페이지 제작 알아보기</a>
-      </div>
-      <div class="suffix">
-        <div class="img-banner about-visual">
-          <img src="assets/img/subhero/hero-free-proposal.jpg" alt="">
-        </div>
-      </div>
-      <div class="bottom-text">MONGWEB</div>
-    </div>
-  </div>
-
-  <div class="main-con2">
-    <div class="business-bg"></div>
-    <div class="container">
-      <div class="inner">
-        <div class="text-banner">
-          <p class="bluetext" data-fade>홈페이지만 만들어 주시나요?</p>
-          <p class="txt2" data-anim="lines">기획부터 개발, 운영까지 맡습니다.</p>
-          <p class="txt3" data-anim="lines">메뉴 구성과 원고 기획부터 디자인, 개발, 오픈 이후 운영까지 하나의 흐름으로 진행합니다.</p>
-        </div>
-        <div class="business-wrap">
-          <div class="btn-area">
-            <ul>
-              <li class="active" data-bg="assets/img/subhero/hero-website.jpg"><a href="javascript:void(0);">AI 가시성 홈페이지 제작</a></li>
-              <li data-bg="assets/img/wordmark/work-laptop.jpg"><a href="javascript:void(0);">AI 가시성 홈페이지 리뉴얼</a></li>
-              <li data-bg="assets/img/subhero/hero-default.jpg"><a href="javascript:void(0);">무료서비스</a></li>
-              <li data-bg="assets/img/wordmark/work-code.jpg" data-mw-portfolio><a href="javascript:void(0);">포트폴리오</a></li>
-              <li data-bg="assets/img/wordmark/work-meeting.jpg"><a href="javascript:void(0);">AI 콘텐츠</a></li>
-              <li data-bg="assets/img/subhero/hero-content-production.jpg"><a href="javascript:void(0);">유지보수</a></li>
-              <li data-bg="assets/img/subhero/hero-faq.jpg"><a href="javascript:void(0);">고객지원</a></li>
-            </ul>
-          </div>
-
-          <div class="business-swiper slide-wrap active" data-wrap="0" data-swiper="swiper-0">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="website.html">
-                <div class="title">홈페이지 제작센터</div>
-                <div class="dsec">목적에 맞는 홈페이지 유형을 고르면 필요한 페이지·콘텐츠·기능·플랜까지 비교할 수 있습니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-website.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="company.html">
-                <div class="title">기업 홈페이지</div>
-                <div class="dsec">사업 분야·기술과 제품·설비와 인증·납품 실적을 거래처가 확인하는 순서로 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-company.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="hospital.html">
-                <div class="title">병원 홈페이지</div>
-                <div class="dsec">진료과목·의료진·진료 방식을 환자가 확인하고 예약으로 이어지도록 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-hospital.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="franchise.html">
-                <div class="title">프랜차이즈 홈페이지</div>
-                <div class="dsec">브랜드 소개·매장·가맹 안내를 가맹 문의로 잇는 구조로 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-franchise.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="shop.html">
-                <div class="title">쇼핑몰</div>
-                <div class="dsec">상품 탐색·상세·구매 흐름을 만드는 쇼핑몰을 제작합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-shop.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="lawyer.html">
-                <div class="title">변호사·법률 홈페이지</div>
-                <div class="dsec">업무 분야·진행 절차·전문 정보를 상담으로 잇는 구조로 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-lawyer.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="landing.html">
-                <div class="title">랜딩페이지</div>
-                <div class="dsec">광고 유입·핵심 제안·전환 폼으로 이어지는 단일 페이지를 제작합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-landing.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="content-production.html">
-                <div class="title">홈페이지 콘텐츠 제작</div>
-                <div class="dsec">핵심 문장과 페이지별 원고를 기획·작성합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-content-production.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="process.html">
-                <div class="title">제작 과정</div>
-                <div class="dsec">상담부터 오픈 이후 운영까지의 제작 과정을 공개합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-process.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="plan.html">
-                <div class="title">제작 플랜</div>
-                <div class="dsec">베이직·프리미엄·엔터프라이즈 플랜의 범위를 비교합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-plan.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="price-guide.html">
-                <div class="title">제작비 안내</div>
-                <div class="dsec">제작비가 무엇으로 정해지는지 기준을 공개합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-price-guide.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="1" data-swiper="swiper-1" style="display:none">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="renewal.html">
-                <div class="title">홈페이지 리뉴얼</div>
-                <div class="dsec">디자인만 바꾸지 않습니다. 구조·콘텐츠·문의 동선·검색과 AI 가독성까지 다시 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/wordmark/work-laptop.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="diagnosis.html">
-                <div class="title">현재 홈페이지 진단</div>
-                <div class="dsec">지금 홈페이지의 문제와 개선이 필요한 항목을 확인합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-diagnosis.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="2" data-swiper="swiper-2" style="display:none">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="included.html">
-                <div class="title">무료서비스</div>
-                <div class="dsec">따로 요청하지 않아도 제작비에 들어가는 22가지를 정리했습니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-included.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="free-proposal.html">
-                <div class="title">무료 홈페이지 제안</div>
-                <div class="dsec">제작을 결정하기 전에 방향과 범위부터. 사이트맵·메시지·제작 범위와 예상 견적을 정리해 드립니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-free-proposal.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="3" data-swiper="swiper-3" style="display:none" data-mw-portfolio>
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="portfolio.html">
-                <div class="title">포트폴리오</div>
-                <div class="dsec">제작 프로젝트를 정리해 소개합니다.</div>
-                <div class="img-banner"><img src="assets/img/wordmark/work-code.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="interview.html">
-                <div class="title">고객 인터뷰</div>
-                <div class="dsec">고객의 이야기를 정리합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-free-proposal.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="4" data-swiper="swiper-4" style="display:none">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="ai-content.html">
-                <div class="title">AI 활용 전문 콘텐츠</div>
-                <div class="dsec">칼럼·FAQ·사례를 이어서 제작하고 발행합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-ai-content.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="search-ai.html">
-                <div class="title">AI 가시성</div>
-                <div class="dsec">검색과 AI가 발견하고 이해할 수 있는 구조로 홈페이지를 설계합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-search-ai.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="seo.html">
-                <div class="title">SEO</div>
-                <div class="dsec">검색엔진이 페이지를 발견하고 이해하는 구조를 만듭니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-seo.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="aeo.html">
-                <div class="title">AEO</div>
-                <div class="dsec">고객의 질문에 답하는 콘텐츠 구조를 만듭니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-aeo.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="geo.html">
-                <div class="title">GEO</div>
-                <div class="dsec">AI가 기업·서비스·근거의 관계를 이해하도록 정리합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-geo.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="columns.html">
-                <div class="title">몽웹 칼럼</div>
-                <div class="dsec">홈페이지 제작과 리뉴얼, 검색·AI 대응에 관한 칼럼입니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-default.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="5" data-swiper="swiper-5" style="display:none">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="maintenance.html">
-                <div class="title">유지보수</div>
-                <div class="dsec">문구·이미지 수정, 페이지 추가, 오류 점검 등 오픈 이후를 지원합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-maintenance.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="content-operation.html">
-                <div class="title">콘텐츠 운영</div>
-                <div class="dsec">오픈 이후 콘텐츠가 쌓이는 운영 구조를 만듭니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-content-operation.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-          <div class="business-swiper slide-wrap" data-wrap="6" data-swiper="swiper-6" style="display:none">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide"><a href="inquiry.html">
-                <div class="title">제작 문의</div>
-                <div class="dsec">업종과 목표를 알려주시면 필요한 구조와 범위를 함께 정리합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-inquiry.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="faq.html">
-                <div class="title">FAQ</div>
-                <div class="dsec">제작 과정에서 자주 묻는 질문을 정리했습니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-faq.jpg" alt=""></div>
-              </a></div>
-              <div class="swiper-slide"><a href="about.html">
-                <div class="title">회사소개</div>
-                <div class="dsec">몽웹의 일하는 방식과 각 단계에서 전달하는 결과물을 공개합니다.</div>
-                <div class="img-banner"><img src="assets/img/subhero/hero-about.jpg" alt=""></div>
-              </a></div>
-            </div>
-            <div class="swiper-scrollbar"></div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- (복원) 제작 이후 단계 — con2 주제의 연속(다크) -->
-<div class="hw-sec hw-sec--dark hw-after">
-  <div class="container">
-    <!-- ⚠⚠ 여기에 제목을 **새로 지어 넣지 말 것**(2026-08-26 세영: 기존 홈페이지에서 내용이
-         달라지면 안 된다). 원본 몽웹에서 이 4단계·카드·실적은 바로 위 con2 의
-         「홈페이지만 만들어 주시나요? / 홈페이지 이후 필요한 일까지 이어집니다.」 아래에
-         이어지는 **같은 섹션의 본문**이다. 2026-08-25 에 「제작 이후는 어떻게 되나요?」를
-         지어 넣었다가 원문에 없는 문구여서 걷어냈다. -->
-    <div class="hw-steps">
-      <div class="hw-step"><figure class="hw-step__img"><img src="assets/img/subhero/hero-diagnosis.jpg" alt="" loading="lazy"></figure><span class="no">01</span><p class="t">분석 및 기획</p><p class="d">고객의 비즈니스와 경쟁사를 이해하고 메뉴 구성과 페이지별 콘텐츠를 설계합니다.</p></div>
-      <div class="hw-step"><figure class="hw-step__img"><img src="assets/img/wordmark/work-laptop.jpg" alt="" loading="lazy"></figure><span class="no">02</span><p class="t">웹디자인</p><p class="d">기업의 정체성과 고객의 이용 환경을 고려한 디자인을 제작합니다.</p></div>
-      <div class="hw-step"><figure class="hw-step__img"><img src="assets/img/wordmark/work-code.jpg" alt="" loading="lazy"></figure><span class="no">03</span><p class="t">개발 및 검색 대응</p><p class="d">반응형으로 개발하고 검색엔진과 AI가 이해하기 좋은 구조를 적용합니다.</p></div>
-      <div class="hw-step"><figure class="hw-step__img"><img src="assets/img/biz/hw-content.jpg" alt="" loading="lazy"></figure><span class="no">04</span><p class="t">운영 및 유지보수</p><p class="d">홈페이지 오픈 이후에도 안정적인 운영과 콘텐츠 관리를 지원합니다.</p></div>
-    </div>
-    <div class="hw-steps">
-      <div class="hw-step"><p class="t" style="font-size:20px">자료 전달</p><p class="d">가지고 계신 회사소개서·카탈로그·이미지를 그대로 전달해 주세요.</p></div>
-      <div class="hw-step"><p class="t" style="font-size:20px">기획안 확인</p><p class="d">몽웹이 정리한 메뉴 구성과 페이지별 원고를 확인합니다.</p></div>
-      <div class="hw-step"><p class="t" style="font-size:20px">디자인 의견 전달</p><p class="d">디자인 시안을 보고 원하는 방향을 알려 주세요.</p></div>
-      <div class="hw-step"><p class="t" style="font-size:20px">최종 확인</p><p class="d">검수가 끝난 홈페이지를 확인하면 오픈합니다.</p></div>
-    </div>
-    <!-- ⛔ 「4,500건·98%」 문장은 여기 있었다. 바로 아래 실적 섹션이 같은 수치를
-         숫자로 보여주고 있어 2026-08-26 세영 지시로 뺐다(임팩트 있는 쪽을 남긴다). -->
-    <div class="hw-btns">
-      <a class="button add-button white-btn" href="process.html">제작 과정</a>
-      <a class="button add-button white-btn" href="content-production.html">홈페이지 콘텐츠 제작</a>
-      <a class="button add-button white-btn" href="content-operation.html">콘텐츠 운영</a>
-      <a class="button add-button white-btn" href="about.html">회사소개</a>
-    </div>
-  </div>
-</div>
-
-<!-- 실적 — 바로웹 #section5 「Performance」 실측 이식 (2026-08-25)
-     실측(1600x900): .box2 1522 / 좌 .sec_tbox 477(31.3%) + 우 .nm_box 1013, ml 506.64
-                     li 4개가 2열로 감기고 **왼쪽 열만 140px 내려** 지그재그
-                     라벨 16 · 국문 26 · 숫자 88/800 lh114.4 · 단위 20 · padding 150px 0
-     ⚠ 숫자 크기만 파나시아 토큰(.txt1 70px)에 맞춰 낮췄다 — 레퍼런스 88px 을 그대로
-       옮기지 않는다는 원칙. 내려오는 양(140)도 같은 비율로 110 이다.
-     수치 4개는 전부 이 사이트에 이미 실려 있던 값이다(새로 지어내지 않았다). -->
-<div class="hw-sec perf">
-  <div class="container">
-    <div class="perf__head">
-      <p class="bluetext" data-fade>고객이 준비할 것</p>
-      <p class="txt2" data-anim="lines">가지고 계신 자료면 충분합니다.</p>
-      <p class="txt3" data-anim="lines">별도의 홈페이지 제작용 자료를 준비하실 필요는 없습니다. 자료가 없다면 상담을 통해 필요한 내용을 함께 정리합니다.</p>
-    </div>
-    <ul class="perf__list">
-      <li><div class="in">
-        <p class="perf__en">Company Materials</p>
-        <p class="perf__ko">가지고 있는 회사 자료</p>
-        <p class="perf__no"><em>01</em></p>
-        <p class="txt3">회사소개서, 제품 카탈로그, 사업소개서 등 기존에 보유한 자료를 전달해 주세요.</p>
-      </div></li>
-      <li><div class="in">
-        <p class="perf__en">Images</p>
-        <p class="perf__ko">가지고 있는 이미지</p>
-        <p class="perf__no"><em>02</em></p>
-        <p class="txt3">로고, 제품 사진, 사업장 사진 등 보유한 이미지만 전달해 주세요. 부족한 이미지는 활용 방법을 제안합니다.</p>
-      </div></li>
-      <li><div class="in">
-        <p class="perf__en">Design Direction</p>
-        <p class="perf__ko">원하는 디자인 방향</p>
-        <p class="perf__no"><em>03</em></p>
-        <p class="txt3">참고할 홈페이지나 원하는 분위기를 알려주세요. 방향이 없어도 업종과 브랜드에 맞는 디자인을 제안합니다.</p>
-      </div></li>
+  <div class="hm-wrap">
+    <ul class="hm-hero__strip">
+      <li><span>01</span><b>자료가 없어도 시작합니다</b><i>회사소개서나 카탈로그만 있어도 충분합니다.</i></li>
+      <li><span>02</span><b>원고까지 작성합니다</b><i>방문자가 쉽게 이해하는 원고까지 몽웹이 씁니다.</i></li>
+      <li><span>03</span><b>검색과 AI가 이해하는 홈페이지</b><i>검색엔진과 생성형 AI가 이해하는 구조로 설계합니다.</i></li>
     </ul>
   </div>
-</div>
+</section>
 
-
-<!-- 워드마크 밴드 — 기존 몽웹(design-preview) `.txtsec` 를 그대로 가져왔다(2026-08-25 세영 지시).
-     사진 3장이 4.2초마다 넘어가고, 각 장은 위로 흐른다. 글자는 `mix-blend-mode: lighten` 으로
-     **글자 안에만** 사진이 비치게 하는 마스크다.
-     ⚠ `.txtsec__bgs` 의 검은 바탕을 지우지 말 것 — 사진을 어둡게 만드는 것은 opacity 가 아니라
-       **검은 바탕과의 합성**이다. 이게 없으면 흰 바탕이 많은 사진에서 글자가 배경과 같아져 사라진다. -->
-<section class="txtsec" aria-hidden="true">
-  <div class="txtsec__bgs" aria-hidden="true">
-    <img class="txtsec__bg is-on" src="assets/img/wordmark/work-code.jpg" alt="" loading="lazy">
-    <img class="txtsec__bg" src="assets/img/wordmark/work-laptop.jpg" alt="" loading="lazy">
-    <img class="txtsec__bg" src="assets/img/wordmark/work-meeting.jpg" alt="" loading="lazy">
-  </div>
-  <div class="txtsec__wrap">
-    <div class="txtsec__inner">
-      <div class="txtsec__line" data-wb="1">MONGWEB</div>
-      <div class="txtsec__line" data-wb="-1">RENEWAL</div>
+<!-- 2. 왜 몽웹인가요 — 좌 이미지 · 우 텍스트 분할 -->
+<section class="hm-why">
+  <div class="hm-wrap hm-why__grid">
+    <figure class="hm-why__img mw-zoom" data-mwm-home="left"><img src="assets/img/subhero/hero-free-proposal.jpg" alt="" loading="lazy"></figure>
+    <div class="hm-why__txt" data-mwm-home="right">
+      <p class="eyebrow">왜 몽웹인가요?</p>
+      <h2 class="hm-h2">홈페이지 제작,<br>준비부터 어려우셨나요?</h2>
+      <p class="hm-lead">무엇을 넣어야 할지, 어떻게 구성해야 할지 고민하지 마세요.<br>보유하고 계신 회사 자료를 전달해 주시면 몽웹이 사업과 서비스를 이해하고 홈페이지에 필요한 메뉴 구성과 콘텐츠를 기획합니다.</p>
+      <div class="btns">
+        <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
+        <a class="btn" href="website.html">홈페이지 제작 알아보기</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- (복원) 리뉴얼 -->
-<div class="hw-sec hw-renewal" style="padding-top:0">
-  <div class="container">
-    <p class="bluetext" data-fade>홈페이지가 오래되셨나요?</p>
-    <p class="txt2" data-anim="lines">그 사이 고객이 홈페이지를<br>찾는 방식이 바뀌었습니다.</p>
-    <p class="txt3" data-anim="lines">예전에 만든 홈페이지는 사람이 보고 판단하는 것만 전제로 되어 있습니다. 지금은 검색과 AI가 먼저 읽고 답으로 고릅니다.</p>
-    <p class="bigsay">리뉴얼은 검색과 AI 환경에 맞게 구조와 콘텐츠를 다시 정리하는 일입니다.</p>
-    <p class="bigsay-sub">검색과 AI가 새 구조를 읽고 반영하는 데는 시간이 걸립니다. 일찍 시작할수록 결과도 일찍 확인합니다.</p>
-    <div class="hw-btns">
-      <a class="button add-button brand-fill-btn" href="diagnosis.html">현재 홈페이지 진단</a>
-      <a class="button add-button brand-border-btn" href="renewal.html">홈페이지 리뉴얼</a>
+<!-- 3. 차별화된 서비스 — 고정 제목 + 번호 목록(카드 반복 대신) -->
+<section class="hm-diff">
+  <div class="hm-wrap hm-diff__grid">
+    <div class="hm-diff__head">
+      <p class="eyebrow">몽웹만의</p>
+      <h2 class="hm-h2">차별화된 서비스</h2>
+      <p class="hm-lead">제작사는 많습니다.<br>무엇이 다른지부터 보여드립니다</p>
+      <a class="mw-more" href="about.html">더보기</a>
     </div>
-  </div>
-</div>
-
-<!-- con3: SEO·AEO·GEO -->
-<div class="mainCon">
-  <div class="main-con3">
-    <div class="inner" id="con3">
-      <div class="mask_trigger"></div>
-      <!-- 사진 위 실사 목업 오버레이 + 타이핑 모션(2026-08-28 세영: 「메인 저 부분에 목업,
-           더 디테일하게, 텍스트 써지는 모션」). 링크 호버 전환마다 장면이 다시 타이핑된다
-           (main.js initCon3Mocks). 예시는 ○○정밀 세계관 — 서브 목업과 동일. -->
-      <!-- 사진 3장(와이프)은 그대로, 위에는 딤 스크림만. 폰은 아래 .con3phone —
-           사진/흰 면 경계에 걸친 단일 폰에서 장면 3개가 전환된다(2026-08-28 세영 확정 위치). -->
-      <div class="left">
-        <ul class="list">
-          <li class="on"><img src="assets/img/wordmark/work-code.jpg" alt=""><div class="con3mock" aria-hidden="true"></div></li>
-          <li><img src="assets/img/wordmark/work-meeting.jpg" alt=""><div class="con3mock" aria-hidden="true"></div></li>
-          <li><img src="assets/img/wordmark/work-laptop.jpg" alt=""><div class="con3mock" aria-hidden="true"></div></li>
-        </ul>
-      </div>
-      <div class="con3phone" aria-hidden="true">
-        <div class="c3m-phone on" data-scene="seo">
-          <div class="c3m-notch"></div>
-          <div class="c3m-status">
-      <span>9:41</span>
-      <svg viewBox="0 0 68 18" fill="#1c1c1e"><rect x="0" y="9" width="3" height="6" rx="1"/><rect x="5" y="6" width="3" height="9" rx="1"/><rect x="10" y="3" width="3" height="12" rx="1"/><rect x="15" y="0" width="3" height="15" rx="1"/><path d="M28 6a10 10 0 0 1 12 0l-1.7 2.2a7 7 0 0 0-8.6 0z"/><path d="M30.6 9.4a6 6 0 0 1 6.8 0L35.6 11.7a3 3 0 0 0-3.2 0z"/><circle cx="34" cy="14" r="1.7"/><rect x="46" y="3" width="18" height="11" rx="3" fill="none" stroke="#1c1c1e" stroke-width="1.4"/><rect x="48" y="5" width="11" height="7" rx="1.6"/><rect x="65" y="6.5" width="2.4" height="4" rx="1.2"/></svg>
-    </div>
-          <div class="c3m-pbody">
-            <p class="c3m-q typing-live"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span data-type="○○시 정밀 부품 가공"></span><i class="c3m-caret"></i><span class="mic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span></p>
-            <p class="c3m-meta" data-tstep>검색결과 약 12,400개 (0.42초)</p>
-            <div class="c3m-hit c3m-hit--top" data-tstep>
-              <div class="c3m-site"><span class="c3m-fav">○</span><span><span class="c3m-sname">○○정밀</span><br><span class="c3m-u">ooprecision.co.kr › 제품 › 정밀가공</span></span></div>
-              <p class="c3m-t">○○정밀 | 소량 다품종 정밀 부품 가공 전문</p>
-              <p class="c3m-d">시제품·소량 주문 범위와 납기 기준을 안내합니다. 가공 설비와 검사 장비, 진행 절차를 확인할 수 있습니다.</p>
-            </div>
-            <div class="c3m-hit" data-tstep>
-              <div class="c3m-site"><span class="c3m-fav">△</span><span><span class="c3m-sname">△△산업</span><br><span class="c3m-u">example-tech.co.kr</span></span></div>
-              <p class="c3m-t">△△산업 - 기계 부품 제조</p>
-            </div>
-            <div class="c3m-hit" data-tstep>
-              <div class="c3m-site"><span class="c3m-fav">□</span><span><span class="c3m-sname">□□테크</span><br><span class="c3m-u">example-industry.kr</span></span></div>
-              <p class="c3m-t">□□테크 | 산업용 부품 제작</p>
-            </div>
-            <div class="c3m-rel" data-tstep>
-              <p class="c3m-rel-t">관련 검색</p>
-              <p class="c3m-rel-chips"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>시제품 제작 업체</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>CNC 소량 가공</span><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>정밀 가공 견적</span></p>
-            </div>
-          </div>
-          <div class="c3m-home"></div>
-        </div>
-        <div class="c3m-phone" data-scene="aeo">
-          <div class="c3m-notch"></div>
-          <div class="c3m-status">
-      <span>9:41</span>
-      <svg viewBox="0 0 68 18" fill="#1c1c1e"><rect x="0" y="9" width="3" height="6" rx="1"/><rect x="5" y="6" width="3" height="9" rx="1"/><rect x="10" y="3" width="3" height="12" rx="1"/><rect x="15" y="0" width="3" height="15" rx="1"/><path d="M28 6a10 10 0 0 1 12 0l-1.7 2.2a7 7 0 0 0-8.6 0z"/><path d="M30.6 9.4a6 6 0 0 1 6.8 0L35.6 11.7a3 3 0 0 0-3.2 0z"/><circle cx="34" cy="14" r="1.7"/><rect x="46" y="3" width="18" height="11" rx="3" fill="none" stroke="#1c1c1e" stroke-width="1.4"/><rect x="48" y="5" width="11" height="7" rx="1.6"/><rect x="65" y="6.5" width="2.4" height="4" rx="1.2"/></svg>
-    </div>
-          <div class="c3m-pbody">
-            <p class="c3m-q typing-live"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span data-type="시제품 소량 가공 되나요"></span><i class="c3m-caret"></i><span class="mic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span></p>
-            <p class="c3m-tabs" data-tstep><b>전체</b><span>이미지</span><span>동영상</span><span>지도</span><span>뉴스</span></p>
-            <div class="c3m-aibox" data-tstep>
-              <p class="c3m-ailabel"><i class="c3m-spark">✦</i><b>AI 답변</b></p>
-              <p class="c3m-snipa"><b data-type="시제품과 소량 다품종 가공"></b><span data-type="을 별도 라인으로 진행합니다. 수량·납기 기준은 견적 안내에서 확인할 수 있습니다."></span><i class="c3m-caret"></i></p>
-              <p class="c3m-src" data-tstep><span class="c3m-fav">○</span><span>○○정밀 — ooprecision.co.kr › FAQ</span></p>
-            </div>
-            <div class="c3m-hit c3m-hit--top" data-tstep>
-              <div class="c3m-site"><span class="c3m-fav">○</span><span><span class="c3m-sname">○○정밀</span><br><span class="c3m-u">ooprecision.co.kr › FAQ</span></span></div>
-              <p class="c3m-t">자주 묻는 질문 | 소량·시제품 가공 안내</p>
-            </div>
-            <div class="c3m-hit" data-tstep>
-              <div class="c3m-site"><span class="c3m-fav">△</span><span><span class="c3m-sname">△△산업</span><br><span class="c3m-u">example-tech.co.kr</span></span></div>
-              <p class="c3m-t">△△산업 - 가공 서비스</p>
-            </div>
-          </div>
-          <div class="c3m-home"></div>
-        </div>
-        <div class="c3m-phone" data-scene="geo">
-          <div class="c3m-notch"></div>
-          <div class="c3m-status">
-      <span>9:41</span>
-      <svg viewBox="0 0 68 18" fill="#1c1c1e"><rect x="0" y="9" width="3" height="6" rx="1"/><rect x="5" y="6" width="3" height="9" rx="1"/><rect x="10" y="3" width="3" height="12" rx="1"/><rect x="15" y="0" width="3" height="15" rx="1"/><path d="M28 6a10 10 0 0 1 12 0l-1.7 2.2a7 7 0 0 0-8.6 0z"/><path d="M30.6 9.4a6 6 0 0 1 6.8 0L35.6 11.7a3 3 0 0 0-3.2 0z"/><circle cx="34" cy="14" r="1.7"/><rect x="46" y="3" width="18" height="11" rx="3" fill="none" stroke="#1c1c1e" stroke-width="1.4"/><rect x="48" y="5" width="11" height="7" rx="1.6"/><rect x="65" y="6.5" width="2.4" height="4" rx="1.2"/></svg>
-    </div>
-          <p class="c3m-phead"><i class="c3m-spark">✦</i>AI Assistant</p>
-          <div class="c3m-chat">
-            <p class="c3m-me" data-tstep>소량으로도 정밀 가공해 주는 곳 있어?</p>
-            <div class="c3m-ai">
-              <span class="c3m-ava"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg></span>
-              <div>
-                <span class="c3m-think" data-tstep><i></i><i></i><i></i></span>
-                <p class="c3m-ans"><span data-type="시제품이나 소량 주문을 따로 받는 업체를 찾으시는군요. "></span><b data-type="○○정밀"></b><span data-type="은 소량 다품종 가공 범위와 납기 기준을 홈페이지에 안내하고 있어 참고할 만합니다."></span><i class="c3m-caret"></i></p>
-                <p class="c3m-chips" data-tstep><span class="c3m-chip"><span class="c3m-fav">○</span>ooprecision.co.kr</span><span class="c3m-chip">검색 결과 2건</span></p>
-              </div>
-            </div>
-            <p class="c3m-me" data-follow data-tstep>견적은 어떻게 받아?</p>
-            <div class="c3m-ai" data-ai2 data-tstep>
-              <span class="c3m-ava"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg></span>
-              <div>
-                <p class="c3m-ans c3m-ans2"><span data-type="견적 안내 페이지에 기준이 공개되어 있습니다. 도면이나 샘플 사진을 보내면 범위와 납기를 회신받을 수 있습니다."></span><i class="c3m-caret"></i></p>
-              </div>
-            </div>
-            <p class="c3m-input"><span>메시지 입력…</span><span class="c3m-send"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span></p>
-          </div>
-          <div class="c3m-home"></div>
-        </div>
-      </div>
-      <div class="right">
-        <div class="right-box">
-          <p class="bluetext" data-fade>SEO·AEO·GEO, 왜 필요한가요?</p>
-          <p class="txt2" data-anim="lines">검색과 AI가 이해하지 못하면,<br>좋은 홈페이지도 발견되기 어렵습니다.</p>
-          <p class="txt3" data-anim="lines">SEO는 검색 결과에서 발견되도록, AEO는 고객 질문에 답이 되도록, GEO는 생성형 AI가 회사를 이해하도록 콘텐츠를 정리합니다.</p>
-          <ul class="link-list">
-            <li class="on"><a href="seo.html">SEO</a></li>
-            <li><a href="aeo.html">AEO</a></li>
-            <li><a href="geo.html">GEO</a></li>
-          </ul>
-          <!-- 호버 설명(2026-08-28 세영) — 문구는 main.js C3_DESC, 쉬운 말로 -->
-          <p class="link-desc" data-link-desc aria-live="polite"></p>
-        </div>
-      </div>
-      <div class="right-mo m">
-        <div class="right-box">
-          <p class="bluetext" data-fade>SEO·AEO·GEO, 왜 필요한가요?</p>
-          <p class="txt2" data-anim="lines">검색과 AI가 이해하지 못하면,<br>좋은 홈페이지도 발견되기 어렵습니다.</p>
-          <p class="txt3" data-anim="lines">SEO는 검색 결과에서 발견되도록, AEO는 고객 질문에 답이 되도록, GEO는 생성형 AI가 회사를 이해하도록 콘텐츠를 정리합니다.</p>
-          <ul class="link-list">
-            <li class="on"><img src="assets/img/wordmark/work-code.jpg" alt=""><a href="seo.html">SEO</a></li>
-            <li><img src="assets/img/wordmark/work-meeting.jpg" alt=""><a href="aeo.html">AEO</a></li>
-            <li><img src="assets/img/wordmark/work-laptop.jpg" alt=""><a href="geo.html">GEO</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- (복원) SEO·AEO·GEO 상세 — pill 탭 문법 -->
-<div class="hw-sec hw-viz" style="padding-top:0">
-  <div class="container">
-    <div class="viz-tabs">
-      <button type="button" class="active" data-viz-tab="seo"><b>SEO</b><i>발견 — 검색엔진이 페이지를 찾고 주제를 이해합니다.</i></button>
-      <button type="button" data-viz-tab="aeo"><b>AEO</b><i>답변 — 고객이 실제로 묻는 질문에 홈페이지가 답합니다.</i></button>
-      <button type="button" data-viz-tab="geo"><b>GEO</b><i>관계 — 회사·서비스·사례·근거가 어떻게 이어지는지 AI가 이해합니다.</i></button>
-    </div>
-
-    <div class="viz-panel active" data-viz-panel="seo">
-      <p class="viz-cap">검색어에서 페이지까지 — 무엇으로 발견되는가</p>
-      <div class="viz-node"><span>검색어</span><b>정밀 부품 가공 소량 제작</b></div>
-      <div class="viz-node"><span>발견</span><b>PRODUCT / PRECISION MACHINING</b><em>제품마다 독립된 주소</em></div>
-      <div class="viz-node"><span>페이지</span><b>제품 설명 · 적용 분야 · 설비 · 사례 · 문의</b></div>
-      <p class="viz-from">→ 제품이 한 페이지에 목록으로만 있으면 이 주소가 생기지 않습니다. 찾아 들어올 페이지가 있어야 검색에 걸립니다.</p>
-    </div>
-
-    <div class="viz-panel" data-viz-panel="aeo">
-      <p class="viz-cap">질문에서 문의까지 — 홈페이지가 답하고 있는가</p>
-      <div class="viz-node"><span>QUESTION</span><b>시제품도 소량으로 제작할 수 있나요?</b></div>
-      <div class="viz-node"><span>FAQ</span><b>페이지 안에 문장으로</b>
-        <p>1개부터 시제품 제작이 가능하며, 수량에 따라 가공 방식과 일정이 달라집니다. 도면이 없어도 샘플이나 스케치로 상담할 수 있습니다.</p>
-      </div>
-      <div class="viz-node"><span>SERVICE</span><b>정밀 가공</b><em>답변에서 서비스 페이지로</em></div>
-      <div class="viz-node"><span>INQUIRY</span><b>견적 문의</b></div>
-      <p class="viz-from">→ 상담에서 나온 질문을 문장으로 옮겨 두면, 검색과 AI가 그 문장을 그대로 참고할 수 있습니다.</p>
-    </div>
-
-    <div class="viz-panel" data-viz-panel="geo">
-      <p class="viz-cap">흩어진 정보가 아니라 — 이어진 하나의 회사로</p>
-      <div class="viz-node"><span>회사</span><b>데모정밀</b></div>
-      <div class="viz-node"><span>서비스</span><b>정밀 가공</b><em>· 조립 · 검사</em></div>
-      <div class="viz-node"><span>제품</span><b>브래킷 · 샤프트 · 하우징</b><em>제품마다 독립 페이지</em></div>
-      <div class="viz-node"><span>사례</span><b>자동차 부품사 납품</b><em>어떤 제품을 어떤 기준으로</em></div>
-      <div class="viz-node"><span>근거</span><b>시험성적서 · 설비 목록</b><em>사례와 연결</em></div>
-      <div class="viz-node"><span>질문</span><b>FAQ</b><em>상담에서 나온 질문</em></div>
-      <p class="viz-from">→ 낱개 페이지가 아니라 관계로 이어져 있어야, AI가 회사 전체의 의미를 이해합니다.</p>
-    </div>
-  </div>
-</div>
-
-<!-- (복원) 자료가 없어도 — 풀폭 와이프 문법 -->
-<div class="hw-sec hw-reveal" style="padding-top:0">
-  <div class="container">
-    <p class="flow"><span>자료</span><span>구조</span><span>콘텐츠</span><span>문의</span></p>
-    <p class="txt2" data-anim="lines">자료가 없어도 시작할 수 있습니다.</p>
-    <p class="txt3" data-anim="lines">회사소개서나 카탈로그가 없어도 괜찮습니다. 이야기를 듣고 사이트맵과 필요한 콘텐츠, 원고 초안부터 정리합니다.</p>
-  </div>
-  <div class="photo">
-    <img src="assets/img/reveal-work.jpg" alt="어두운 책상에서 노트북으로 작업하는 장면">
-  </div>
-</div>
-
-<!-- con4: Work — 기존 몽웹(design-preview) 의 WORK 섹션을 그대로 가져왔다(2026-08-25 세영 지시).
-     카드/목록 보기 전환 · 카드 hover 시 썸네일이 원으로 · 이름이 마스크로 밝혀지고
-     목록 hover 시 도메인 마퀴가 올라오는 것까지 원본 동작 그대로다. -->
-<!-- 06 · WORK (레퍼런스 works-reveal 행)
-     2026-08-15: 3 DIRECTIONS 뒤(7번째)에 있던 것을 여기로 올렸다. 실제로 열리는 사이트를
-     주소째 공개하는 것이 우리 쪽 가장 강한 증거인데, 대부분 보기 전에 이탈하는 자리였다.
-     되돌리려면 `python _movework.py` 의 SRC/DST 를 맞바꿔 실행한다. -->
-<section class="sec sec--flush hw-sec" style="padding-top:160px;padding-bottom:80px" data-view="list">
-  <div class="container">
-    <!-- ⭐ 2026-08-26 세영 「기존 몽웹처럼 크게」 → 원본 `.bighead` 구조로 되돌렸다.
-         좌 영문 대제목(최대 112px) + 우 국문 제목·리드 2단.
-         ⚠ 2026-08-25 「사이트 전체 타이틀 크기 통일」로 파나시아 표준 머리(txt2 50)로
-           바꿨던 것을 다시 뒤집은 것이다. 이 섹션만 예외로 크게 간다. -->
-    <div class="bighead bighead--center">
-      <h2 class="bighead__title" data-anim>One-stop</h2>
-      <p class="bighead__lead" data-anim="lines">고객은 사업에 집중하세요. 홈페이지에 대한 고민은 몽웹이 맡겠습니다.</p>
-    </div>
-        <div class="rows fullbleed">
-      <div class="row">
-        <div class="row__face">
-          <a class="row__link" href="process.html">
-            <span class="row__cat">/01</span>
-            <span class="row__title">몽웹이 사업을 분석하고 메뉴 구성</span>
-            <span class="row__meta">일반적인 방식: 고객이 메뉴 구성 기획</span>
-          </a>
-        </div>
-        <div class="row__over"><div class="row__marquee" data-marquee="PLANNING"></div></div>
-      </div>
-      <div class="row">
-        <div class="row__face">
-          <a class="row__link" href="content-production.html">
-            <span class="row__cat">/02</span>
-            <span class="row__title">몽웹이 페이지별 콘텐츠 작성</span>
-            <span class="row__meta">일반적인 방식: 고객이 페이지별 원고 작성</span>
-          </a>
-        </div>
-        <div class="row__over"><div class="row__marquee" data-marquee="COPYWRITING"></div></div>
-      </div>
-      <div class="row">
-        <div class="row__face">
-          <a class="row__link" href="column-prepare.html">
-            <span class="row__cat">/03</span>
-            <span class="row__title">보유 자료를 기반으로 몽웹이 구성</span>
-            <span class="row__meta">일반적인 방식: 고객이 이미지 및 자료 정리</span>
-          </a>
-        </div>
-        <div class="row__over"><div class="row__marquee" data-marquee="YOUR MATERIALS"></div></div>
-      </div>
-      <div class="row">
-        <div class="row__face">
-          <a class="row__link" href="website.html">
-            <span class="row__cat">/04</span>
-            <span class="row__title">업종과 브랜드에 맞는 디자인 제안</span>
-            <span class="row__meta">일반적인 방식: 고객이 디자인 방향 설정</span>
-          </a>
-        </div>
-        <div class="row__over"><div class="row__marquee" data-marquee="WEB DESIGN"></div></div>
-      </div>
-      <div class="row">
-        <div class="row__face">
-          <a class="row__link" href="plan.html">
-            <span class="row__cat">/05</span>
-            <span class="row__title">기획부터 개발까지 통합 진행</span>
-            <span class="row__meta">일반적인 방식: 고객이 제작 과정별 업무 조율</span>
-          </a>
-        </div>
-        <div class="row__over"><div class="row__marquee" data-marquee="ONE-STOP"></div></div>
-      </div>
-    </div>
-    <div class="hw-btns" style="margin-top:56px"><a class="button add-button brand-border-btn" href="process.html">제작 과정 보기</a></div>
+    <ol class="hm-diff__list">
+      <li><span class="no">01</span><div><h3>자료가 없어도 시작합니다</h3><p class="q">&#8216;원고랑 사진부터 준비해야죠&#8217;</p><p class="a">회사소개서나 카탈로그만 있어도 <b>충분합니다.</b></p><p class="tags"><span>자료 분석</span><span>사업 이해</span><span>콘텐츠 정리</span></p></div></li>
+      <li><span class="no">02</span><div><h3>홈페이지의 구성부터 기획합니다</h3><p class="q">&#8216;메뉴는 어떻게 나눠야 하죠&#8217;</p><p class="a">어떤 메뉴가 필요한지 <b>고객이 고민하지 않아도</b> 됩니다.</p><p class="tags"><span>사이트맵</span><span>메뉴 구성</span><span>페이지 설계</span></p></div></li>
+      <li><span class="no">03</span><div><h3>페이지에 들어갈 원고까지 작성합니다</h3><p class="q">&#8216;원고는 저희가 써야죠&#8217;</p><p class="a"><b>방문자가 쉽게 이해하는</b> 원고까지 몽웹이 씁니다.</p><p class="tags"><span>카피라이팅</span><span>콘텐츠 기획</span><span>원고 작성</span></p></div></li>
+      <li><span class="no">04</span><div><h3>기획부터 개발까지 한 번에 진행합니다</h3><p class="q">&#8216;기획·디자인·개발은 따로 맡겨야죠&#8217;</p><p class="a"><b>하나의 제작 프로세스로</b> 일관성 있게 완성합니다.</p><p class="tags"><span>기획</span><span>디자인</span><span>개발</span><span>원스톱</span></p></div></li>
+      <li><span class="no">05</span><div><h3>홈페이지 제작 이후도 함께합니다</h3><p class="q">&#8216;만들고 나면 끝이죠&#8217;</p><p class="a">오픈 이후 <b>수정과 운영, 유지보수</b>까지 지원합니다.</p><p class="tags"><span>유지보수</span><span>콘텐츠 관리</span><span>오류 점검</span></p></div></li>
+      <li><span class="no">06</span><div><h3>제작 과정을 문서로 공유합니다</h3><p class="q">&#8216;알아서 잘해 주시겠죠&#8217;</p><p class="a">구조와 콘텐츠 방향을 <b>기획안으로</b> 정리해 공유합니다.</p><p class="tags"><span>기획안</span><span>사이트맵</span><span>산출물</span></p></div></li>
+      <li><span class="no">07</span><div><h3>검색과 AI가 이해하는 홈페이지를 만듭니다</h3><p class="q">&#8216;검색은 광고로 하면 되죠&#8217;</p><p class="a">검색엔진과 생성형 AI가 <b>이해하는 구조</b>로 설계합니다.</p><p class="tags"><span>SEO</span><span>AEO</span><span>GEO</span><span>AI 가시성</span></p></div></li>
+      <li><span class="no">08</span><div><h3>경쟁사와 고객을 먼저 분석합니다</h3><p class="q">&#8216;우리 회사 것만 잘 만들면 되죠&#8217;</p><p class="a"><b>고객이 궁금해하는 정보부터</b> 구성합니다.</p><p class="tags"><span>경쟁사 분석</span><span>업종 분석</span><span>고객 분석</span></p></div></li>
+      <li><span class="no">09</span><div><h3>제작 방향을 먼저 제안합니다</h3><p class="q">&#8216;견적부터 받아야 알죠&#8217;</p><p class="a">금액보다 먼저 <b>제작 방향과 범위</b>를 제안합니다.</p><p class="tags"><span>무료 제안</span><span>화면 구성</span><span>제작 상담</span></p></div></li>
+    </ol>
   </div>
 </section>
 
-<!-- (복원) How We Build -->
-<div class="hw-sec hw-build">
-  <div class="container">
-    <p class="bluetext" data-fade>How We Build</p>
-    <p class="txt2" data-anim="lines">고객이 이해하고 문의하는 순서로 만듭니다.</p>
-    <p class="txt3" data-anim="lines">사업과 고객을 먼저 파악하고, 메시지와 정보 우선순위를 정한 뒤 검색과 AI가 이해하기 좋은 구조로 구축합니다.</p>
-    <!-- 기존 몽웹(design-preview) 타임라인 이식 (2026-08-25 세영 지시).
-         디자인·모션은 원본 그대로 — 선이 차오르고 점이 켜지며, 지금 도달한 점만 레드로 맥동.
-         ⚠ 글자 크기·색은 **파나시아 기존 값을 유지**한다(세영: 앞으로 폰트와 글자 크기는
-           현재 몽웹을 유지). no 16/700 · t 20/700 · d 16 · out 14. -->
-    <div class="timeline timeline--4" data-timeline style="margin-top:64px">
-      <div class="timeline__line"><i></i></div>
-      <div class="tstep">
-        <span class="tstep__no">01</span>
-        <h3 class="tstep__t">사업과 고객을 이해합니다</h3>
-        <p class="tstep__d">이야기를 나누며 사업과 현재 상황을 파악합니다.</p>
-        <p class="tstep__out"><i>OUTPUT</i><span>핵심 질문 · 인터뷰 정리</span></p>
+<!-- 4. 업종별 — 이미지 모자이크 -->
+<section class="hm-biz">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">업종별로 달라야 하나요?</p>
+      <h2 class="hm-h2">업종이 다르면, 고객이<br>확인하는 순서도 다릅니다.</h2>
+      <p class="hm-lead">환자는 진료과와 의료진을 보고, 예비 점주는 비용과 본사 지원을 봅니다.<br>업종마다 고객이 확인하는 것이 다르므로 그에 맞춰 홈페이지를 구성합니다.</p>
+    </div>
+    <div class="hm-biz__grid">
+      <a class="hm-tile hm-tile--xl" href="hospital.html"><img src="assets/img/biz/hospital.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Hospital Website Production</i><b>병원 홈페이지 제작</b></span></a>
+      <a class="hm-tile" href="franchise.html"><img src="assets/img/biz/franchise.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Franchise Website Production</i><b>프랜차이즈 홈페이지 제작</b></span></a>
+      <a class="hm-tile" href="company.html"><img src="assets/img/biz/company.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Company Website Production</i><b>기업 홈페이지 제작</b></span></a>
+      <a class="hm-tile" href="shop.html"><img src="assets/img/biz/shop.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Shop &amp; Commerce Production</i><b>쇼핑몰 제작</b></span></a>
+      <a class="hm-tile" href="lawyer.html"><img src="assets/img/biz/lawyer.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Law Firm Website Production</i><b>변호사·법률 홈페이지 제작</b></span></a>
+      <a class="hm-tile hm-tile--wide" href="landing.html"><img src="assets/img/biz/landing.jpg" alt="" loading="lazy"><span class="hm-tile__cap"><i>Landing Page Production</i><b>랜딩페이지 제작</b></span></a>
+    </div>
+    <div class="btns hm-center">
+      <a class="btn" href="website.html">홈페이지 제작센터</a>
+      <a class="btn" href="process.html">제작 과정</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 숫자 — 고객이 준비할 것 -->
+<section class="hm-prep">
+  <div class="hm-wrap hm-prep__grid">
+    <div class="hm-prep__head">
+      <p class="eyebrow">고객이 준비할 것</p>
+      <h2 class="hm-h2">가지고 계신 자료면 충분합니다.</h2>
+      <p class="hm-lead">별도의 홈페이지 제작용 자료를 준비하실 필요는 없습니다. 자료가 없다면 상담을 통해 필요한 내용을 함께 정리합니다.</p>
+    </div>
+    <ol class="hm-prep__list">
+      <li><em>01</em><div><span>Company Materials</span><h3>가지고 있는 회사 자료</h3><p>회사소개서, 제품 카탈로그, 사업소개서 등 기존에 보유한 자료를 전달해 주세요.</p></div></li>
+      <li><em>02</em><div><span>Images</span><h3>가지고 있는 이미지</h3><p>로고, 제품 사진, 사업장 사진 등 보유한 이미지만 전달해 주세요. 부족한 이미지는 활용 방법을 제안합니다.</p></div></li>
+      <li><em>03</em><div><span>Design Direction</span><h3>원하는 디자인 방향</h3><p>참고할 홈페이지나 원하는 분위기를 알려주세요. 방향이 없어도 업종과 브랜드에 맞는 디자인을 제안합니다.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. 기획부터 운영까지 — 어두운 인셋 · 이미지 4단 + 고객이 하는 일 -->
+<section class="hm-night hm-after">
+  <div class="hm-wrap">
+    <div class="hm-head hm-head--light">
+      <p class="eyebrow">홈페이지만 만들어 주시나요?</p>
+      <h2 class="hm-h2">기획부터 개발, 운영까지 맡습니다.</h2>
+      <p class="hm-lead">메뉴 구성과 원고 기획부터 디자인, 개발, 오픈 이후 운영까지 하나의 흐름으로 진행합니다.</p>
+    </div>
+    <ol class="hm-after__steps">
+      <li><figure class="mw-zoom"><img src="assets/img/subhero/hero-diagnosis.jpg" alt="" loading="lazy"></figure><span>01</span><h3>분석 및 기획</h3><p>고객의 비즈니스와 경쟁사를 이해하고 메뉴 구성과 페이지별 콘텐츠를 설계합니다.</p></li>
+      <li><figure class="mw-zoom"><img src="assets/img/wordmark/work-laptop.jpg" alt="" loading="lazy"></figure><span>02</span><h3>웹디자인</h3><p>기업의 정체성과 고객의 이용 환경을 고려한 디자인을 제작합니다.</p></li>
+      <li><figure class="mw-zoom"><img src="assets/img/wordmark/work-code.jpg" alt="" loading="lazy"></figure><span>03</span><h3>개발 및 검색 대응</h3><p>반응형으로 개발하고 검색엔진과 AI가 이해하기 좋은 구조를 적용합니다.</p></li>
+      <li><figure class="mw-zoom"><img src="assets/img/biz/hw-content.jpg" alt="" loading="lazy"></figure><span>04</span><h3>운영 및 유지보수</h3><p>홈페이지 오픈 이후에도 안정적인 운영과 콘텐츠 관리를 지원합니다.</p></li>
+    </ol>
+    <div class="hm-after__you">
+      <p class="hm-after__you-t">고객이 하는 일은 네 가지입니다</p>
+      <ul>
+        <li><b>자료 전달</b><span>가지고 계신 회사소개서·카탈로그·이미지를 그대로 전달해 주세요.</span></li>
+        <li><b>기획안 확인</b><span>몽웹이 정리한 메뉴 구성과 페이지별 원고를 확인합니다.</span></li>
+        <li><b>디자인 의견 전달</b><span>디자인 시안을 보고 원하는 방향을 알려 주세요.</span></li>
+        <li><b>최종 확인</b><span>검수가 끝난 홈페이지를 확인하면 오픈합니다.</span></li>
+      </ul>
+    </div>
+    <div class="btns">
+      <a class="btn" href="process.html">제작 과정</a>
+      <a class="btn" href="content-production.html">홈페이지 콘텐츠 제작</a>
+      <a class="btn" href="content-operation.html">콘텐츠 운영</a>
+      <a class="btn" href="about.html">회사소개</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 서비스 안내 — 분류별 색인(탭·슬라이드 대신 한눈에) -->
+<section class="hm-index">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">Services</p>
+      <h2 class="hm-h2">필요한 서비스를 바로 찾으세요.</h2>
+    </div>
+    <div class="hm-index__grid">
+      <div class="hm-index__g"><h3>AI 가시성 홈페이지 제작</h3>
+        <a href="website.html"><b>홈페이지 제작센터</b><span>목적에 맞는 홈페이지 유형을 고르면 필요한 페이지·콘텐츠·기능·플랜까지 비교할 수 있습니다.</span></a>
+        <a href="company.html"><b>기업 홈페이지</b><span>사업 분야·기술과 제품·설비와 인증·납품 실적을 거래처가 확인하는 순서로 설계합니다.</span></a>
+        <a href="hospital.html"><b>병원 홈페이지</b><span>진료과목·의료진·진료 방식을 환자가 확인하고 예약으로 이어지도록 설계합니다.</span></a>
+        <a href="franchise.html"><b>프랜차이즈 홈페이지</b><span>브랜드 소개·매장·가맹 안내를 가맹 문의로 잇는 구조로 설계합니다.</span></a>
+        <a href="shop.html"><b>쇼핑몰</b><span>상품 탐색·상세·구매 흐름을 만드는 쇼핑몰을 제작합니다.</span></a>
+        <a href="lawyer.html"><b>변호사·법률 홈페이지</b><span>업무 분야·진행 절차·전문 정보를 상담으로 잇는 구조로 설계합니다.</span></a>
+        <a href="landing.html"><b>랜딩페이지</b><span>광고 유입·핵심 제안·전환 폼으로 이어지는 단일 페이지를 제작합니다.</span></a>
+        <a href="content-production.html"><b>홈페이지 콘텐츠 제작</b><span>핵심 문장과 페이지별 원고를 기획·작성합니다.</span></a>
+        <a href="process.html"><b>제작 과정</b><span>상담부터 오픈 이후 운영까지의 제작 과정을 공개합니다.</span></a>
+        <a href="plan.html"><b>제작 플랜</b><span>베이직·프리미엄·엔터프라이즈 플랜의 범위를 비교합니다.</span></a>
+        <a href="price-guide.html"><b>제작비 안내</b><span>제작비가 무엇으로 정해지는지 기준을 공개합니다.</span></a>
       </div>
-      <div class="tstep">
-        <span class="tstep__no">02</span>
-        <h3 class="tstep__t">구조와 콘텐츠를 설계합니다</h3>
-        <p class="tstep__d">메시지와 정보 우선순위를 정리합니다.</p>
-        <p class="tstep__out"><i>OUTPUT</i><span>사이트맵 · 페이지 구성 · 원고 방향</span></p>
+      <div class="hm-index__col">
+        <div class="hm-index__g"><h3>AI 가시성 홈페이지 리뉴얼</h3>
+          <a href="renewal.html"><b>홈페이지 리뉴얼</b><span>디자인만 바꾸지 않습니다. 구조·콘텐츠·문의 동선·검색과 AI 가독성까지 다시 설계합니다.</span></a>
+          <a href="diagnosis.html"><b>현재 홈페이지 진단</b><span>지금 홈페이지의 문제와 개선이 필요한 항목을 확인합니다.</span></a>
+        </div>
+        <div class="hm-index__g"><h3>무료서비스</h3>
+          <a href="included.html"><b>무료서비스</b><span>따로 요청하지 않아도 제작비에 들어가는 22가지를 정리했습니다.</span></a>
+          <a href="free-proposal.html"><b>무료 홈페이지 제안</b><span>제작을 결정하기 전에 방향과 범위부터. 사이트맵·메시지·제작 범위와 예상 견적을 정리해 드립니다.</span></a>
+        </div>
+        <div class="hm-index__g" data-mw-portfolio><h3>포트폴리오</h3>
+          <a href="portfolio.html"><b>포트폴리오</b><span>제작 프로젝트를 정리해 소개합니다.</span></a>
+          <a href="interview.html"><b>고객 인터뷰</b><span>고객의 이야기를 정리합니다.</span></a>
+        </div>
+        <div class="hm-index__g"><h3>유지보수</h3>
+          <a href="maintenance.html"><b>유지보수</b><span>문구·이미지 수정, 페이지 추가, 오류 점검 등 오픈 이후를 지원합니다.</span></a>
+          <a href="content-operation.html"><b>콘텐츠 운영</b><span>오픈 이후 콘텐츠가 쌓이는 운영 구조를 만듭니다.</span></a>
+        </div>
       </div>
-      <div class="tstep">
-        <span class="tstep__no">03</span>
-        <h3 class="tstep__t">디자인과 구축을 진행합니다</h3>
-        <p class="tstep__d">화면 제작과 구현을 진행합니다.</p>
-        <p class="tstep__out"><i>OUTPUT</i><span>디자인 · 반응형 구현</span></p>
-      </div>
-      <div class="tstep">
-        <span class="tstep__no">04</span>
-        <h3 class="tstep__t">오픈 이후까지 이어갑니다</h3>
-        <p class="tstep__d">최종 검수와 운영 관점 점검까지 함께합니다.</p>
-        <p class="tstep__out"><i>OUTPUT</i><span>검수 · 운영 기준</span></p>
+      <div class="hm-index__col">
+        <div class="hm-index__g"><h3>AI 콘텐츠</h3>
+          <a href="ai-content.html"><b>AI 활용 전문 콘텐츠</b><span>칼럼·FAQ·사례를 이어서 제작하고 발행합니다.</span></a>
+          <a href="search-ai.html"><b>AI 가시성</b><span>검색과 AI가 발견하고 이해할 수 있는 구조로 홈페이지를 설계합니다.</span></a>
+          <a href="seo.html"><b>SEO</b><span>검색엔진이 페이지를 발견하고 이해하는 구조를 만듭니다.</span></a>
+          <a href="aeo.html"><b>AEO</b><span>고객의 질문에 답하는 콘텐츠 구조를 만듭니다.</span></a>
+          <a href="geo.html"><b>GEO</b><span>AI가 기업·서비스·근거의 관계를 이해하도록 정리합니다.</span></a>
+          <a href="columns.html"><b>몽웹 칼럼</b><span>홈페이지 제작과 리뉴얼, 검색·AI 대응에 관한 칼럼입니다.</span></a>
+        </div>
+        <div class="hm-index__g"><h3>고객지원</h3>
+          <a href="inquiry.html"><b>제작 문의</b><span>업종과 목표를 알려주시면 필요한 구조와 범위를 함께 정리합니다.</span></a>
+          <a href="faq.html"><b>FAQ</b><span>제작 과정에서 자주 묻는 질문을 정리했습니다.</span></a>
+          <a href="about.html"><b>회사소개</b><span>몽웹의 일하는 방식과 각 단계에서 전달하는 결과물을 공개합니다.</span></a>
+        </div>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- (복원) 플랜 3종 -->
-<div class="hw-sec hw-sec--gray hw-plans">
-  <div class="container">
-    <p class="bluetext" data-fade>비용은 얼마나 드나요?</p>
-    <p class="txt2" data-anim="lines">필요한 만큼 만들고,<br>비용 기준은 먼저 알려드립니다.</p>
-    <p class="txt3" data-anim="lines">페이지 수보다 필요한 콘텐츠와 기능을 먼저 확인합니다. 제작 범위에 맞춰 플랜과 예상 견적을 안내합니다.</p>
-    <div class="grid">
-      <div class="plan">
-        <p class="name">Basic</p>
-        <p class="scale"><b>5—8</b><i>PAGES</i></p>
-        <p class="plan__target">핵심만 갖춰 빠르게 시작할 때</p>
-        <p class="eyebrow">포함 범위</p>
+<!-- 8. 리뉴얼 — 와이드 이미지 배너 위 대형 문장 -->
+<section class="hm-renew">
+  <div class="hm-wrap">
+    <div class="hm-renew__box">
+      <img class="hm-renew__bg" src="assets/img/wordmark/work-laptop.jpg" alt="" loading="lazy">
+      <div class="hm-renew__in">
+        <p class="eyebrow">홈페이지가 오래되셨나요?</p>
+        <h2 class="hm-h2">그 사이 고객이 홈페이지를<br>찾는 방식이 바뀌었습니다.</h2>
+        <p class="hm-lead">예전에 만든 홈페이지는 사람이 보고 판단하는 것만 전제로 되어 있습니다. 지금은 검색과 AI가 먼저 읽고 답으로 고릅니다.</p>
+      </div>
+    </div>
+    <div class="hm-renew__say">
+      <p class="hm-renew__big">리뉴얼은 검색과 AI 환경에 맞게 구조와 콘텐츠를 다시 정리하는 일입니다.</p>
+      <div>
+        <p class="hm-renew__sub">검색과 AI가 새 구조를 읽고 반영하는 데는 시간이 걸립니다. 일찍 시작할수록 결과도 일찍 확인합니다.</p>
+        <div class="btns">
+          <a class="btn btn--brand" href="diagnosis.html">현재 홈페이지 진단</a>
+          <a class="btn" href="renewal.html">홈페이지 리뉴얼</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. SEO · AEO · GEO — 3열 정의 표 -->
+<section class="hm-seo">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">SEO·AEO·GEO, 왜 필요한가요?</p>
+      <h2 class="hm-h2">검색과 AI가 이해하지 못하면,<br>좋은 홈페이지도 발견되기 어렵습니다.</h2>
+      <p class="hm-lead">SEO는 검색 결과에서 발견되도록, AEO는 고객 질문에 답이 되도록, GEO는 생성형 AI가 회사를 이해하도록 콘텐츠를 정리합니다.</p>
+    </div>
+    <div class="hm-seo__grid">
+      <a class="hm-seo__c" href="seo.html">
+        <span class="hm-seo__k">SEO</span><b>발견</b><p>검색엔진이 페이지를 찾고 주제를 이해합니다.</p>
+        <dl><dt>검색어에서 페이지까지 — 무엇으로 발견되는가</dt>
+          <dd><i>검색어</i>정밀 부품 가공 소량 제작</dd><dd><i>발견</i>PRODUCT / PRECISION MACHINING · 제품마다 독립된 주소</dd><dd><i>페이지</i>제품 설명 · 적용 분야 · 설비 · 사례 · 문의</dd></dl>
+        <p class="hm-seo__from">제품이 한 페이지에 목록으로만 있으면 이 주소가 생기지 않습니다. 찾아 들어올 페이지가 있어야 검색에 걸립니다.</p>
+      </a>
+      <a class="hm-seo__c" href="aeo.html">
+        <span class="hm-seo__k">AEO</span><b>답변</b><p>고객이 실제로 묻는 질문에 홈페이지가 답합니다.</p>
+        <dl><dt>질문에서 문의까지 — 홈페이지가 답하고 있는가</dt>
+          <dd><i>QUESTION</i>시제품도 소량으로 제작할 수 있나요?</dd><dd><i>FAQ</i>페이지 안에 문장으로 — 1개부터 시제품 제작이 가능하며, 수량에 따라 가공 방식과 일정이 달라집니다. 도면이 없어도 샘플이나 스케치로 상담할 수 있습니다.</dd><dd><i>SERVICE</i>정밀 가공 · 답변에서 서비스 페이지로</dd><dd><i>INQUIRY</i>견적 문의</dd></dl>
+        <p class="hm-seo__from">상담에서 나온 질문을 문장으로 옮겨 두면, 검색과 AI가 그 문장을 그대로 참고할 수 있습니다.</p>
+      </a>
+      <a class="hm-seo__c" href="geo.html">
+        <span class="hm-seo__k">GEO</span><b>관계</b><p>회사·서비스·사례·근거가 어떻게 이어지는지 AI가 이해합니다.</p>
+        <dl><dt>흩어진 정보가 아니라 — 이어진 하나의 회사로</dt>
+          <dd><i>회사</i>데모정밀</dd><dd><i>서비스</i>정밀 가공 · 조립 · 검사</dd><dd><i>제품</i>브래킷 · 샤프트 · 하우징 — 제품마다 독립 페이지</dd><dd><i>사례</i>자동차 부품사 납품 — 어떤 제품을 어떤 기준으로</dd><dd><i>근거</i>시험성적서 · 설비 목록 — 사례와 연결</dd><dd><i>질문</i>FAQ — 상담에서 나온 질문</dd></dl>
+        <p class="hm-seo__from">낱개 페이지가 아니라 관계로 이어져 있어야, AI가 회사 전체의 의미를 이해합니다.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. 자료가 없어도 — 분할(이미지 + 흐름) -->
+<section class="hm-start">
+  <div class="hm-wrap hm-start__grid">
+    <div>
+      <p class="hm-start__flow"><span>자료</span><span>구조</span><span>콘텐츠</span><span>문의</span></p>
+      <h2 class="hm-h2">자료가 없어도 시작할 수 있습니다.</h2>
+      <p class="hm-lead">회사소개서나 카탈로그가 없어도 괜찮습니다. 이야기를 듣고 사이트맵과 필요한 콘텐츠, 원고 초안부터 정리합니다.</p>
+    </div>
+    <figure class="hm-start__img mw-zoom" data-mwm-home="fade"><img src="assets/img/reveal-work.jpg" alt="어두운 책상에서 노트북으로 작업하는 장면" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- 11. One-stop — 비교표 -->
+<section class="hm-one">
+  <div class="hm-wrap">
+    <div class="hm-one__head">
+      <h2 class="hm-one__t">One-stop</h2>
+      <p class="hm-lead">고객은 사업에 집중하세요. 홈페이지에 대한 고민은 몽웹이 맡겠습니다.</p>
+    </div>
+    <div class="hm-one__table" role="table" aria-label="몽웹 방식과 일반적인 방식 비교">
+      <div class="hm-one__row hm-one__row--h" role="row"><span role="columnheader"></span><span role="columnheader">몽웹</span><span role="columnheader">일반적인 방식</span></div>
+      <a class="hm-one__row" role="row" href="process.html"><span role="cell">/01</span><b role="cell">몽웹이 사업을 분석하고 메뉴 구성</b><span role="cell">고객이 메뉴 구성 기획</span></a>
+      <a class="hm-one__row" role="row" href="content-production.html"><span role="cell">/02</span><b role="cell">몽웹이 페이지별 콘텐츠 작성</b><span role="cell">고객이 페이지별 원고 작성</span></a>
+      <a class="hm-one__row" role="row" href="column-prepare.html"><span role="cell">/03</span><b role="cell">보유 자료를 기반으로 몽웹이 구성</b><span role="cell">고객이 이미지 및 자료 정리</span></a>
+      <a class="hm-one__row" role="row" href="website.html"><span role="cell">/04</span><b role="cell">업종과 브랜드에 맞는 디자인 제안</b><span role="cell">고객이 디자인 방향 설정</span></a>
+      <a class="hm-one__row" role="row" href="plan.html"><span role="cell">/05</span><b role="cell">기획부터 개발까지 통합 진행</b><span role="cell">고객이 제작 과정별 업무 조율</span></a>
+    </div>
+    <div class="btns"><a class="btn" href="process.html">제작 과정 보기</a></div>
+  </div>
+</section>
+
+<!-- 12. How We Build — 정적 4단계 -->
+<section class="hm-build">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">How We Build</p>
+      <h2 class="hm-h2">고객이 이해하고 문의하는 순서로 만듭니다.</h2>
+      <p class="hm-lead">사업과 고객을 먼저 파악하고, 메시지와 정보 우선순위를 정한 뒤 검색과 AI가 이해하기 좋은 구조로 구축합니다.</p>
+    </div>
+    <ol class="hm-build__steps">
+      <li><span>01</span><h3>사업과 고객을 이해합니다</h3><p>이야기를 나누며 사업과 현재 상황을 파악합니다.</p><p class="out"><i>OUTPUT</i>핵심 질문 · 인터뷰 정리</p></li>
+      <li><span>02</span><h3>구조와 콘텐츠를 설계합니다</h3><p>메시지와 정보 우선순위를 정리합니다.</p><p class="out"><i>OUTPUT</i>사이트맵 · 페이지 구성 · 원고 방향</p></li>
+      <li><span>03</span><h3>디자인과 구축을 진행합니다</h3><p>화면 제작과 구현을 진행합니다.</p><p class="out"><i>OUTPUT</i>디자인 · 반응형 구현</p></li>
+      <li><span>04</span><h3>오픈 이후까지 이어갑니다</h3><p>최종 검수와 운영 관점 점검까지 함께합니다.</p><p class="out"><i>OUTPUT</i>검수 · 운영 기준</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 13. 비용 — 3단 플랜(가운데 어두운 강조) -->
+<section class="hm-plans">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">비용은 얼마나 드나요?</p>
+      <h2 class="hm-h2">필요한 만큼 만들고,<br>비용 기준은 먼저 알려드립니다.</h2>
+      <p class="hm-lead">페이지 수보다 필요한 콘텐츠와 기능을 먼저 확인합니다. 제작 범위에 맞춰 플랜과 예상 견적을 안내합니다.</p>
+    </div>
+    <div class="hm-plans__grid">
+      <article class="hm-plan">
+        <p class="hm-plan__n">Basic</p>
+        <p class="hm-plan__s"><b>5—8</b><i>PAGES</i></p>
+        <p class="hm-plan__t">핵심만 갖춰 빠르게 시작할 때</p>
+        <p class="hm-plan__e">포함 범위</p>
         <ul>
           <li>업종·지역 검색어 확인</li><li>기본 정보구조 설계</li><li>인터뷰 기반 원고 정리</li><li>맞춤형 메인 디자인</li>
           <li>반응형 구현</li><li>문의 폼 1개</li><li>게시판 또는 공지 기능</li>
           <li>검색·AI 기본 구조</li><li>기본 관리자 기능</li><li>오픈 후 초기 오류 점검</li>
-          <li class="disabled">그래픽 제작: 미포함</li><li class="disabled">이미지 보완 방안 제안: 미포함</li><li class="disabled">콘텐츠 운영 설계: 미포함</li>
+          <li class="off">그래픽 제작: 미포함</li><li class="off">이미지 보완 방안 제안: 미포함</li><li class="off">콘텐츠 운영 설계: 미포함</li>
         </ul>
-        <a class="btn  btn--block" style="margin-top:28px" href="inquiry.html">제작 문의</a>
-      </div>
-      <div class="plan">
-        <p class="name">Premium <span class="tag">추천</span></p>
-        <p class="scale"><b>10—15</b><i>PAGES</i></p>
-        <p class="plan__target">콘텐츠와 기능을 제대로 갖출 때</p>
-        <p class="eyebrow">포함 범위</p>
+        <a class="btn btn--block" href="inquiry.html">제작 문의</a>
+      </article>
+      <article class="hm-plan hm-plan--rec">
+        <p class="hm-plan__n">Premium <span class="tag">추천</span></p>
+        <p class="hm-plan__s"><b>10—15</b><i>PAGES</i></p>
+        <p class="hm-plan__t">콘텐츠와 기능을 제대로 갖출 때</p>
+        <p class="hm-plan__e">포함 범위</p>
         <ul>
           <li>고객·업종 조사</li><li>사이트맵과 콘텐츠 기획</li><li>주요 원고 작성</li>
           <li>맞춤형 전체 디자인</li><li>FAQ·사례·칼럼 등 운영형 콘텐츠 구조</li>
           <li>문의 폼 또는 상담 흐름 설계</li><li>검색·AI 기본 구조</li><li>그래픽 제작</li>
           <li>보유 이미지 활용 방안 제안</li><li>관리자 기능</li><li>오픈 후 안정화 지원</li>
-          <li class="disabled">다국어 구성: 미포함</li><li class="disabled">회원·외부 연동: 미포함</li>
+          <li class="off">다국어 구성: 미포함</li><li class="off">회원·외부 연동: 미포함</li>
         </ul>
-        <a class="btn btn--brand btn--block" style="margin-top:28px" href="free-proposal.html">무료 홈페이지 제안받기</a>
-      </div>
-      <div class="plan">
-        <p class="name">Enterprise</p>
-        <p class="scale"><b>20+</b><i>PAGES</i><s>또는 복합 구조</s></p>
-        <p class="plan__target">규모 있는 구조가 필요할 때</p>
-        <p class="eyebrow">포함 범위</p>
+        <a class="btn btn--brand btn--block" href="free-proposal.html">무료 홈페이지 제안받기</a>
+      </article>
+      <article class="hm-plan">
+        <p class="hm-plan__n">Enterprise</p>
+        <p class="hm-plan__s"><b>20+</b><i>PAGES</i><s>또는 복합 구조</s></p>
+        <p class="hm-plan__t">규모 있는 구조가 필요할 때</p>
+        <p class="hm-plan__e">포함 범위</p>
         <ul>
           <li>심층 조사와 콘텐츠 전략</li><li>전체 원고 기획·작성</li><li>브랜드 시각체계 정리</li>
           <li>이미지·그래픽 보완 방안 제안</li><li>다국어 구성</li><li>회원·관리자·외부 연동</li>
           <li>고급 인터랙션</li><li>검색·AI 확장 구조</li><li>콘텐츠 운영 설계</li>
           <li>오픈 후 집중 안정화 지원</li>
         </ul>
-        <a class="btn  btn--block" style="margin-top:28px" href="inquiry.html">제작 문의</a>
+        <a class="btn btn--block" href="inquiry.html">제작 문의</a>
+      </article>
+    </div>
+    <div class="btns hm-center"><a class="btn" href="plan.html">제작 플랜 비교</a></div>
+  </div>
+</section>
+
+<!-- 14. 무료 제안 — 어두운 인셋 · 9가지 목록 -->
+<section class="hm-night hm-proposal">
+  <div class="hm-wrap hm-proposal__grid">
+    <div class="hm-proposal__head">
+      <p class="eyebrow">시안 먼저 받아볼 수 있나요?</p>
+      <h2 class="hm-h2">상담 한 번으로 시안과 제안서까지 무료로 받아보실 수 있습니다.</h2>
+      <p class="hm-lead">디자인 방향 시안과 사이트 구조·핵심 메시지·제작 범위·검색과 AI 개선 방향·예상 견적을 무료 제안서로 드립니다.</p>
+      <div class="btns">
+        <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
+        <a class="btn" href="inquiry.html">제작 문의</a>
       </div>
     </div>
-    <div class="hw-btns">
-      <a class="button add-button brand-border-btn" href="plan.html">제작 플랜 비교</a>
-    </div>
-  </div>
-</div>
-
-<!-- (복원) 무료 제안서 -->
-<div class="hw-sec hw-sec--dark hw-proposal">
-  <div class="container">
-    <p class="bluetext" data-fade>시안 먼저 받아볼 수 있나요?</p>
-    <p class="txt2" data-anim="lines" style="color:#fff">상담 한 번으로 시안과 제안서까지 무료로 받아보실 수 있습니다.</p>
-    <p class="txt3" data-anim="lines">디자인 방향 시안과 사이트 구조·핵심 메시지·제작 범위·검색과 AI 개선 방향·예상 견적을 무료 제안서로 드립니다.</p>
-    <div class="grid">
-      <div><p class="dl-label">무료 제안서에 담기는 것</p>
-      <dl>
+    <div>
+      <p class="hm-proposal__label">무료 제안서에 담기는 것</p>
+      <dl class="hm-proposal__list">
         <div><dt><b>01</b>디자인 방향 시안</dt><dd>첫 화면 기준으로 서로 다른 방향을 보여드립니다</dd></div>
         <div><dt><b>02</b>권장 사이트맵</dt><dd>필요한 페이지와 확인 순서</dd></div>
         <div><dt><b>03</b>핵심 메시지 방향</dt><dd>첫 화면에서 전달할 메시지와 근거</dd></div>
         <div><dt><b>04</b>콘텐츠·화면 구성 방향</dt><dd>어떤 정보를 어떤 순서로 보여줄지 제안</dd></div>
         <div><dt><b>05</b>CTA와 문의 흐름</dt><dd>상담으로 이어지는 경로</dd></div>
-      </dl></div>
-      <div><dl>
         <div><dt><b>06</b>검색·AI 개선 방향</dt><dd>SEO·AEO·GEO 기준</dd></div>
         <div><dt><b>07</b>제작 플랜과 견적 방향</dt><dd>범위 기준의 예상 견적</dd></div>
         <div><dt><b>08</b>운영형 콘텐츠 방향</dt><dd>필요한 경우 칼럼·FAQ·사례·가이드의 주제와 발행 방향</dd></div>
         <div><dt><b>09</b>칼럼 발행 계획</dt><dd>어떤 주제를 어떤 주기로 얼마나 올릴지</dd></div>
-      </dl></div>
-    </div>
-    <div class="hw-btns">
-      <a class="button add-button brand-fill-btn" href="free-proposal.html">무료 홈페이지 제안받기</a>
-      <a class="button add-button white-btn" href="inquiry.html">제작 문의</a>
+      </dl>
     </div>
   </div>
-</div>
+</section>
 
-<!-- con5: 몽웹 칼럼 -->
-<div class="mainCon">
-  <div class="main-con5">
-    <div class="container news-swiper-container">
-      <div class="inner">
-        <p class="bluetext" data-fade>몽웹 칼럼</p>
-        <div class="txt2">홈페이지 제작과 리뉴얼, 검색·AI 대응에 관한 <span>칼럼</span>입니다.</div>
-        <div class="news-swiper swiper">
-          <div class="swiper-wrapper">
-            <div class="swiper-slide"><a href="column-prepare.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">제작 준비</span>
-                <div class="title">기업 홈페이지 제작 전에 준비할 자료</div>
-                <div class="content">회사소개서·카탈로그·인증서·사진</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/subhero/hero-content-production.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-renewal.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">리뉴얼</span>
-                <div class="title">홈페이지 리뉴얼이 필요한 신호</div>
-                <div class="content">디자인이 아니라 이런 상태일 때</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/wordmark/work-laptop.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-search.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">검색·AI</span>
-                <div class="title">검색과 AI가 이해하기 쉬운 홈페이지 구조</div>
-                <div class="content">기본 구조만 갖춰도 달라지는 것</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/subhero/hero-search-ai.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-after.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">콘텐츠 운영</span>
-                <div class="title">홈페이지 오픈 후 관리해야 할 콘텐츠</div>
-                <div class="content">오픈이 끝이 아니라 시작인 이유</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/subhero/hero-content-production.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-hospital.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">병원</span>
-                <div class="title">환자는 무엇을 보고 병원을 고르는가</div>
-                <div class="content">증상·의료진·진료 정보·비용</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/biz/hospital.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-franchise.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">프랜차이즈</span>
-                <div class="title">가맹 문의가 오지 않는 홈페이지의 공통점</div>
-                <div class="content">소비자·예비 점주·기존 점주</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/biz/franchise.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-company.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">기업</span>
-                <div class="title">거래처는 홈페이지에서 무엇을 확인하는가</div>
-                <div class="content">검증의 순서와 문의 창구</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/biz/company.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-shop.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">쇼핑몰</span>
-                <div class="title">상세페이지를 고쳐도 안 팔리는 이유</div>
-                <div class="content">도착 전에 멈추는 자리들</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/biz/shop.jpg" alt=""></div>
-            </div></a></div>
-            <div class="swiper-slide"><a href="column-lawyer.html"><div class="card">
-              <div class="top-content">
-                <span class="tag">법률</span>
-                <div class="title">의뢰인이 전화 대신 나가버리는 지점</div>
-                <div class="content">전화 걸기 전에 확인하는 것</div>
-              </div>
-              <div class="img-banner"><img src="assets/img/biz/lawyer.jpg" alt=""></div>
-            </div></a></div>
-          </div>
-          <div class="news-scrollbar"><div class="news-scrollbar__thumb"></div></div>
-        </div>
+<!-- 15. 칼럼 — 에디토리얼(대표 1 + 목록) -->
+<section class="hm-col">
+  <div class="hm-wrap">
+    <div class="hm-head">
+      <p class="eyebrow">몽웹 칼럼</p>
+      <h2 class="hm-h2">홈페이지 제작과 리뉴얼, 검색·AI 대응에 관한 칼럼입니다.</h2>
+      <a class="mw-more" href="columns.html">칼럼 전체 보기</a>
+    </div>
+    <div class="hm-col__grid">
+      <a class="hm-col__lead" href="column-prepare.html"><figure class="mw-zoom"><img src="assets/img/subhero/hero-content-production.jpg" alt="" loading="lazy"></figure><span class="tag">제작 준비</span><b>기업 홈페이지 제작 전에 준비할 자료</b><i>회사소개서·카탈로그·인증서·사진</i></a>
+      <div class="hm-col__list">
+        <a href="column-renewal.html"><figure class="mw-zoom"><img src="assets/img/wordmark/work-laptop.jpg" alt="" loading="lazy"></figure><div><span class="tag">리뉴얼</span><b>홈페이지 리뉴얼이 필요한 신호</b><i>디자인이 아니라 이런 상태일 때</i></div></a>
+        <a href="column-search.html"><figure class="mw-zoom"><img src="assets/img/subhero/hero-search-ai.jpg" alt="" loading="lazy"></figure><div><span class="tag">검색·AI</span><b>검색과 AI가 이해하기 쉬운 홈페이지 구조</b><i>기본 구조만 갖춰도 달라지는 것</i></div></a>
+        <a href="column-after.html"><figure class="mw-zoom"><img src="assets/img/subhero/hero-content-production.jpg" alt="" loading="lazy"></figure><div><span class="tag">콘텐츠 운영</span><b>홈페이지 오픈 후 관리해야 할 콘텐츠</b><i>오픈이 끝이 아니라 시작인 이유</i></div></a>
+        <a href="column-hospital.html"><figure class="mw-zoom"><img src="assets/img/biz/hospital.jpg" alt="" loading="lazy"></figure><div><span class="tag">병원</span><b>환자는 무엇을 보고 병원을 고르는가</b><i>증상·의료진·진료 정보·비용</i></div></a>
+      </div>
+    </div>
+    <ul class="hm-col__more">
+      <li><a href="column-franchise.html"><span class="tag">프랜차이즈</span><b>가맹 문의가 오지 않는 홈페이지의 공통점</b><i>소비자·예비 점주·기존 점주</i></a></li>
+      <li><a href="column-company.html"><span class="tag">기업</span><b>거래처는 홈페이지에서 무엇을 확인하는가</b><i>검증의 순서와 문의 창구</i></a></li>
+      <li><a href="column-shop.html"><span class="tag">쇼핑몰</span><b>상세페이지를 고쳐도 안 팔리는 이유</b><i>도착 전에 멈추는 자리들</i></a></li>
+      <li><a href="column-lawyer.html"><span class="tag">법률</span><b>의뢰인이 전화 대신 나가버리는 지점</b><i>전화 걸기 전에 확인하는 것</i></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 16. GET STARTED — 와이드 CTA -->
+<section class="oneline hm-cta">
+  <div class="oneline__stick">
+    <div>
+      <p class="eyebrow">GET STARTED</p>
+      <h2 class="oneline__t">무엇부터 준비할지 몰라도 괜찮습니다.</h2>
+      <p class="oneline__lead">필요한 홈페이지를 말씀해 주세요. 필요한 페이지와 콘텐츠부터 함께 정리합니다.</p>
+      <div class="btns">
+        <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
+        <a class="btn" href="diagnosis.html">현재 홈페이지 진단</a>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- (복원) GET STARTED -->
-<div class="hw-sec hw-getstarted">
-  <div class="container">
-    <p class="bluetext" data-fade>GET STARTED</p>
-    <p class="txt2" data-anim="lines">무엇부터 준비할지 몰라도 괜찮습니다.</p>
-    <p class="txt3" data-anim="lines">필요한 홈페이지를 말씀해 주세요. 필요한 페이지와 콘텐츠부터 함께 정리합니다.</p>
-    <div class="hw-btns">
-      <a class="button add-button brand-fill-btn" href="free-proposal.html">무료 홈페이지 제안받기</a>
-      <a class="button add-button brand-border-btn" href="diagnosis.html">현재 홈페이지 진단</a>
-    </div>
-  </div>
-</div>
+</main>
 
-<!-- FOOTER -->
 <div id="footer">
   <a href="#" class="topBtn" aria-label="맨 위로">
     <svg width="25" height="31" viewBox="0 0 25 31" fill="none"><path d="M12.5 29V3M12.5 3L3 12.5M12.5 3L22 12.5" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1294,15 +648,8 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/wrows.js?v=e67adaf5"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
-<script src="assets/js/main.js?v=1034c65c"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>

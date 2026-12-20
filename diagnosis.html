@@ -14,13 +14,13 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body class="sub">
+<body class="sub pg-diagnosis cat-help">
 <div id="wrap">
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
 <div class="chatbotbox">
@@ -39,7 +39,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -108,6 +108,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -146,20 +147,14 @@
 </div>
 <main>
 <div class="subMainWrap">
-  <section class="subhero subhero--full">
-  <img class="subhero__img" src="assets/img/subhero/hero-diagnosis.jpg" alt="자료를 펼쳐 놓고 점검하는 모습" fetchpriority="high">
-<div class="subhero__scrim" aria-hidden="true"></div>
-  <div class="subhero__dots" aria-hidden="true"></div>
-  <div class="subhero__inner">
-    <p class="subhero__title" data-anim data-anim-hero>Diagnosis</p>
-    <h1 class="h1__ko" data-fade data-anim-hero data-delay=".06">현재 홈페이지 진단</h1>
-    <p class="subhero__kr" data-fade data-anim-hero>지금 홈페이지가 검색과 AI에 어떻게 보이는지 확인합니다. SEO·AEO·GEO 노출 상태를 항목별로 진단해 드립니다.</p>
-    <p class="subhero__aside" data-fade data-anim-hero data-delay=".16">진단은 디자인 품평이 아닙니다. 검색과 AI가 지금 홈페이지를 어떻게 읽는지, SEO·AEO·GEO 관점에서 확인합니다.</p>
-<div class="biz-herocta" data-fade data-anim-hero data-delay=".12">
-      <div class="btns">
-        <a class="btn btn--brand" href="#dg-apply">무료 진단 신청하기</a>
-        <a class="btn" href="free-proposal.html">무료 홈페이지 제안받기</a>
-      </div>
+  <section class="mph mph--plain" data-mph>
+  <div class="mph__wrap">
+    <nav class="mph__crumb" aria-label="현재 위치"><a href="index.html">홈</a><i aria-hidden="true"></i><span>AI 가시성 홈페이지 리뉴얼</span><i aria-hidden="true"></i><b>현재 홈페이지 진단</b></nav>
+    <div class="mph__txt">
+      <p class="mph__en">Diagnosis</p>
+      <h1 class="mph__title">현재 홈페이지 진단</h1>
+      <p class="mph__lead">지금 홈페이지가 검색과 AI에 어떻게 보이는지 확인합니다. SEO·AEO·GEO 노출 상태를 항목별로 진단해 드립니다.</p>
+      <p class="mph__aside">진단은 디자인 품평이 아닙니다. 검색과 AI가 지금 홈페이지를 어떻게 읽는지, SEO·AEO·GEO 관점에서 확인합니다.</p>
     </div>
   </div>
 </section>
@@ -170,11 +165,11 @@
 <section class="sec invert">
   <div class="container">
     <div class="sechead">
-      <h2 class="sechead__title" data-anim="lines">1분 자가 점검 — 몇 개나 답할 수 있나요?</h2>
-      <p class="sechead__lead" data-anim="lines">지금 홈페이지를 열고 아래 질문에 답해 보세요. 막히는 항목이 진단 포인트입니다.</p>
+      <h2 class="sechead__title">1분 자가 점검 — 몇 개나 답할 수 있나요?</h2>
+      <p class="sechead__lead">지금 홈페이지를 열고 아래 질문에 답해 보세요. 막히는 항목이 진단 포인트입니다.</p>
     </div>
     <div class="panels panels--even">
-      <div class="panel" data-fade>
+      <div class="panel">
         <p class="panel__label">메시지 · 구조</p>
         <dl class="deflist">
           <div><dt>첫 화면이 무엇을 하는 회사인지 말하고 있나요?</dt><dd>방문자가 3초 안에 사업을 이해할 수 있는지</dd></div>
@@ -182,7 +177,7 @@
           <div><dt>고객이 자주 묻는 질문에 답하고 있나요?</dt><dd>실제 상담에서 나오는 질문이 페이지에 있는지</dd></div>
         </dl>
       </div>
-      <div class="panel panel--fill" data-fade data-delay=".08">
+      <div class="panel panel--fill">
         <p class="panel__label">사용 · 문의</p>
         <dl class="deflist">
           <div><dt>모바일에서 불편한 화면이 있나요?</dt><dd>글자 크기, 메뉴, 표와 이미지가 읽히는지</dd></div>
@@ -197,36 +192,36 @@
 <section class="sec">
   <div class="container">
     <div class="bighead">
-      <h2 class="bighead__title" data-anim>What We Check</h2>
-      <p class="bighead__lead" data-anim="lines">몽웹이 점검하는 6가지 영역입니다. 항목마다 지금 무엇을 보는지와 개선 방향을 함께 정리합니다.</p>
+      <h2 class="bighead__title">What We Check</h2>
+      <p class="bighead__lead">몽웹이 점검하는 6가지 영역입니다. 항목마다 지금 무엇을 보는지와 개선 방향을 함께 정리합니다.</p>
     </div>
     <div class="cols cols--card" style="margin-top:96px">
-      <div class="col" data-fade>
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>핵심 메시지</span></div>
         <p class="col__body">첫 화면이 회사와 서비스를 말하고 있는지, 방문자가 무엇을 먼저 이해하게 되는지 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".06">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>정보구조</span></div>
         <p class="col__body">메뉴와 페이지가 방문자가 찾는 순서대로 놓여 있는지, 필요한 정보를 바로 찾을 수 있는지 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".12">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>콘텐츠</span></div>
         <p class="col__body">방문자가 확인하고 싶은 내용이 채워져 있는지, 지금 사업과 어긋난 설명은 없는지 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".18">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>모바일 사용성</span></div>
         <p class="col__body">모바일에서 읽고 조작하기 쉬운지, 가로 스크롤이나 깨지는 화면이 없는지 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".24">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>문의 동선</span></div>
         <p class="col__body">어느 페이지에서든 문의·상담으로 이어지는 경로가 있는지, 그 경로가 분명한지 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".3">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>검색·AI 구조</span></div>
         <p class="col__body">페이지 제목·주소·내부 링크와 정보의 관계가 검색과 AI에 읽힐 수 있는 상태인지 확인합니다.</p>
@@ -239,13 +234,13 @@
   <div class="container">
     <p class="eyebrow">진단 결과 예시</p>
     <div class="sechead sechead--stack" style="margin-top:28px">
-      <h2 class="sechead__title" data-anim="lines">결과는 이렇게 나옵니다.</h2>
-      <p class="sechead__lead" data-anim="lines">여섯 항목을 <b>양호 · 개선 필요 · 우선 개선</b> 으로 정리합니다. 아래는 가상의 예시이며 점수는 만들지 않습니다.</p>
+      <h2 class="sechead__title">결과는 이렇게 나옵니다.</h2>
+      <p class="sechead__lead">여섯 항목을 <b>양호 · 개선 필요 · 우선 개선</b> 으로 정리합니다. 아래는 가상의 예시이며 점수는 만들지 않습니다.</p>
     </div>
 
     <p class="ba__tag" style="margin-top:64px"><b>진단 결과 예시</b> <span>DEMO</span></p>
     <div class="dgr">
-      <div class="dgr__row" data-fade>
+      <div class="dgr__row">
         <span class="dgr__no">01</span>
         <div class="dgr__body">
           <p class="dgr__en">Core Message</p>
@@ -254,7 +249,7 @@
         </div>
         <span class="dgr__badge dgr__badge--warn">우선 개선</span>
       </div>
-      <div class="dgr__row" data-fade data-delay=".04">
+      <div class="dgr__row">
         <span class="dgr__no">02</span>
         <div class="dgr__body">
           <p class="dgr__en">Information Structure</p>
@@ -263,7 +258,7 @@
         </div>
         <span class="dgr__badge dgr__badge--warn">우선 개선</span>
       </div>
-      <div class="dgr__row" data-fade data-delay=".08">
+      <div class="dgr__row">
         <span class="dgr__no">03</span>
         <div class="dgr__body">
           <p class="dgr__en">Content</p>
@@ -272,7 +267,7 @@
         </div>
         <span class="dgr__badge">개선 필요</span>
       </div>
-      <div class="dgr__row" data-fade data-delay=".12">
+      <div class="dgr__row">
         <span class="dgr__no">04</span>
         <div class="dgr__body">
           <p class="dgr__en">Mobile Usability</p>
@@ -281,7 +276,7 @@
         </div>
         <span class="dgr__badge dgr__badge--ok">양호</span>
       </div>
-      <div class="dgr__row" data-fade data-delay=".16">
+      <div class="dgr__row">
         <span class="dgr__no">05</span>
         <div class="dgr__body">
           <p class="dgr__en">Inquiry Flow</p>
@@ -290,7 +285,7 @@
         </div>
         <span class="dgr__badge">개선 필요</span>
       </div>
-      <div class="dgr__row" data-fade data-delay=".2">
+      <div class="dgr__row">
         <span class="dgr__no">06</span>
         <div class="dgr__body">
           <p class="dgr__en">Search &amp; AI Structure</p>
@@ -309,9 +304,9 @@
       <div>
         <!-- ⚠ var(--t-display) 는 이 프로젝트에 없는 토큰(이식 원본 잔재) — calc 가 무효가
              되며 16px(본문보다 작게)로 무너져 있었다. 인라인을 걷어 25px 기본값으로. -->
-        <h2 class="split__title" data-anim>Apply.</h2>
-        <p class="split__quote" data-anim="lines" style="color:color-mix(in srgb,var(--on) 55%,transparent)">주소만 알려주시면 됩니다.</p>
-        <p class="split__body" data-anim="lines">신청 → 점검 → 정리 → 다음 단계 순서로 진행합니다. 지금 홈페이지 주소와 연락처만 남겨주시면, 점검 결과와 개선이 필요한 항목을 정리해 안내합니다.</p>
+        <h2 class="split__title">Apply.</h2>
+        <p class="split__quote" style="color:color-mix(in srgb,var(--on) 55%,transparent)">주소만 알려주시면 됩니다.</p>
+        <p class="split__body">신청 → 점검 → 정리 → 다음 단계 순서로 진행합니다. 지금 홈페이지 주소와 연락처만 남겨주시면, 점검 결과와 개선이 필요한 항목을 정리해 안내합니다.</p>
       </div>
       <form data-form novalidate>
         <p class="form__step" style="color:color-mix(in srgb,var(--on) 55%,transparent)">STEP 01 / 01</p>
@@ -337,7 +332,7 @@
   <div class="oneline__stick">
     <div style="text-align:center">
       <p class="eyebrow" style="margin-bottom:24px">GET STARTED</p>
-      <p class="oneline__t" data-anim>바꾸기 전에, 먼저 진단부터.</p>
+      <p class="oneline__t">바꾸기 전에, 먼저 진단부터.</p>
       <div class="btns" style="justify-content:center;margin-top:48px">
         <a class="btn" href="renewal.html">홈페이지 리뉴얼</a>
         <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
@@ -415,13 +410,9 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>

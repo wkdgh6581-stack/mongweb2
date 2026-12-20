@@ -14,13 +14,13 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body class="sub">
+<body class="sub pg-process cat-price">
 <div id="wrap">
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
 <div class="chatbotbox">
@@ -39,7 +39,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -108,6 +108,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -146,15 +147,16 @@
 </div>
 <main>
 <div class="subMainWrap">
-  <section class="subhero subhero--full">
-  <img class="subhero__img" src="assets/img/subhero/hero-process.jpg" alt="화면을 보며 구축을 진행하는 모습" fetchpriority="high">
-<div class="subhero__scrim" aria-hidden="true"></div>
-  <div class="subhero__dots" aria-hidden="true"></div>
-  <div class="subhero__inner">
-    <p class="subhero__title" data-anim data-anim-hero>Process</p>
-    <h1 class="h1__ko" data-fade data-anim-hero data-delay=".06">제작 과정</h1>
-    <p class="subhero__kr" data-fade data-anim-hero>From consulting to operation — 상담부터 오픈 이후 운영까지의 제작 과정을 공개합니다.</p>
-    <p class="subhero__aside" data-fade data-anim-hero data-delay=".16">화면을 먼저 그리지 않습니다. 이해하고, 정하고, 만들고, 오픈 이후에도 함께 운영합니다. 단계마다 무엇을 확인하고 무엇이 남는지 미리 아실 수 있습니다.</p>
+  <section class="mph mph--band" data-mph>
+  <div class="mph__wrap">
+    <nav class="mph__crumb" aria-label="현재 위치"><a href="index.html">홈</a><i aria-hidden="true"></i><span>AI 가시성 홈페이지 제작</span><i aria-hidden="true"></i><b>제작 과정</b></nav>
+    <div class="mph__txt">
+      <p class="mph__en">Process</p>
+      <h1 class="mph__title">제작 과정</h1>
+      <p class="mph__lead">From consulting to operation — 상담부터 오픈 이후 운영까지의 제작 과정을 공개합니다.</p>
+      <p class="mph__aside">화면을 먼저 그리지 않습니다. 이해하고, 정하고, 만들고, 오픈 이후에도 함께 운영합니다. 단계마다 무엇을 확인하고 무엇이 남는지 미리 아실 수 있습니다.</p>
+    </div>
+    <figure class="mph__img"><img src="assets/img/subhero/hero-process.jpg" alt="화면을 보며 구축을 진행하는 모습" fetchpriority="high"></figure>
   </div>
 </section>
 </div>
@@ -165,8 +167,8 @@
 <section class="sec invert sec--wide">
   <div class="container">
     <div class="bighead">
-      <h2 class="bighead__title" data-anim>Six Steps</h2>
-      <p class="bighead__lead" data-anim="lines">고객이 하실 일은 자료 전달 · 기획안 확인 · 디자인 의견 전달 · 최종 확인 네 가지입니다. 나머지는 몽웹이 진행합니다.</p>
+      <h2 class="bighead__title">Six Steps</h2>
+      <p class="bighead__lead">고객이 하실 일은 자료 전달 · 기획안 확인 · 디자인 의견 전달 · 최종 확인 네 가지입니다. 나머지는 몽웹이 진행합니다.</p>
     </div>
     <!-- 8단계 — 옛 몽웹(haoweb) 프로세스 스파이 이식(2026-08-27 세영 지시).
          타임라인 2단(4+4)이던 것을 세로 목록+좌측 현재 단계 표시로. 타임라인 컴포넌트는
@@ -248,26 +250,26 @@
   <div class="container">
     <p class="eyebrow">오픈 전 검수</p>
     <div class="sechead sechead--stack" style="margin-top:28px">
-      <h2 class="sechead__title" data-anim="lines">화면에 보이지 않는 것까지 확인하고 넘깁니다.</h2>
-      <p class="sechead__lead" data-anim="lines">화면에서는 보이지 않는 오류도 오픈 전에 함께 점검합니다.</p>
+      <h2 class="sechead__title">화면에 보이지 않는 것까지 확인하고 넘깁니다.</h2>
+      <p class="sechead__lead">화면에서는 보이지 않는 오류도 오픈 전에 함께 점검합니다.</p>
     </div>
     <div class="cols cols--4 cols--card" style="margin-top:64px">
-      <div class="col" data-fade>
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>콘솔 오류</span></div>
         <p class="col__body">브라우저에서 발생하는 오류를 확인합니다. 화면에는 보이지 않지만 기능이 멈추는 원인이 됩니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".08">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>가로 넘침</span></div>
         <p class="col__body">요소가 화면 밖으로 나가면 좌우로 밀립니다. 좁은 화면에서 특히 자주 생깁니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".16">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>깨진 이미지</span></div>
         <p class="col__body">경로가 어긋난 이미지가 한 장이라도 남아 있는지 페이지마다 확인합니다.</p>
       </div>
-      <div class="col" data-fade data-delay=".24">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>좁은 화면</span></div>
         <p class="col__body">폭을 390px까지 줄여 글자가 겹치거나 눌리는 곳이 없는지 확인합니다.</p>
@@ -279,8 +281,8 @@
 <section class="sec">
   <div class="container">
     <div class="sechead sechead--center">
-      <h2 class="sechead__title" data-anim="lines">기간은 무엇에 따라 달라지나.</h2>
-      <p class="sechead__lead" data-anim="lines">페이지 수·기능·자료 준비 상태에 따라 다릅니다. 범위를 정한 뒤 일정을 안내합니다.</p>
+      <h2 class="sechead__title">기간은 무엇에 따라 달라지나.</h2>
+      <p class="sechead__lead">페이지 수·기능·자료 준비 상태에 따라 다릅니다. 범위를 정한 뒤 일정을 안내합니다.</p>
     </div>
     <div class="btns" style="margin-top:48px">
       <a class="btn" href="price-guide.html">제작비 안내 보기</a>
@@ -293,7 +295,7 @@
   <div class="oneline__stick">
     <div style="text-align:center">
       <p class="eyebrow" style="margin-bottom:24px">GET STARTED</p>
-      <p class="oneline__t" data-anim>제작 상담 신청</p>
+      <p class="oneline__t">제작 상담 신청</p>
       <div class="btns" style="justify-content:center;margin-top:48px">
         <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
         <a class="btn" href="inquiry.html">제작 문의</a>
@@ -371,13 +373,9 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>

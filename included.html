@@ -14,13 +14,13 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:image" content="assets/img/og-mongweb.png">
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261220">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
-<body class="sub">
+<body class="sub pg-included cat-svc">
 <div id="wrap">
 <!-- 플로팅 CTA (원본 chatbotbox 자리) -->
 <div class="chatbotbox">
@@ -39,7 +39,7 @@
 <nav class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="index.html" aria-label="몽웹 홈">
-      <img src="assets/img/logo-header-on-dark.png" alt="몽웹 MongWeb" width="92" height="19">
+      <img src="assets/img/logo-header.png" alt="몽웹 MongWeb" width="92" height="19">
     </a>
     <div class="nav__links">
     <div class="nav__group" data-navgroup>
@@ -108,6 +108,7 @@
       </div>
     </div>
     </div>
+    <a class="nav__cta" href="free-proposal.html">무료 제안받기</a>
     <button class="nav__burger" data-burger aria-expanded="false" aria-label="메뉴 열기"><span class="line"></span><span class="line"></span></button>
   </div>
 </nav>
@@ -146,17 +147,17 @@
 </div>
 <main>
 <div class="subMainWrap">
-  <section class="subhero subhero--full">
-  <img class="subhero__img" src="assets/img/subhero/hero-included.jpg" alt="제작 과정을 함께 살피는 모습" fetchpriority="high">
-<div class="subhero__scrim" aria-hidden="true"></div>
-  <div class="subhero__dots" aria-hidden="true"></div>
-  <div class="subhero__inner">
-    <p class="subhero__title" data-anim data-anim-hero>Included</p>
-    <h1 class="h1__ko" data-fade data-anim-hero data-delay=".06">무료서비스</h1>
-    <div class="subhero__row">
-      <p class="subhero__kr" data-fade data-anim-hero>All included — 따로 요청하지 않으셔도, 추가 비용 없이 들어가는 것들입니다.</p>
-      <p class="subhero__aside" data-fade data-anim-hero data-delay=".16">옵션으로 빼두었다가 나중에 청구하지 않습니다. 아래는 제작비 안에 이미 들어 있습니다.</p>
-    </div>  </div>
+  <section class="mph mph--split" data-mph>
+  <div class="mph__wrap">
+    <nav class="mph__crumb" aria-label="현재 위치"><a href="index.html">홈</a><i aria-hidden="true"></i><b>무료서비스</b></nav>
+    <div class="mph__txt">
+      <p class="mph__en">Included</p>
+      <h1 class="mph__title">무료서비스</h1>
+      <p class="mph__lead">All included — 따로 요청하지 않으셔도, 추가 비용 없이 들어가는 것들입니다.</p>
+      <p class="mph__aside">옵션으로 빼두었다가 나중에 청구하지 않습니다. 아래는 제작비 안에 이미 들어 있습니다.</p>
+    </div>
+    <figure class="mph__img"><img src="assets/img/subhero/hero-included.jpg" alt="제작 과정을 함께 살피는 모습" fetchpriority="high"></figure>
+  </div>
 </section>
 </div>
 <div class="subBody">
@@ -167,10 +168,10 @@
   <div class="container">
     <p class="eyebrow">기본 제공</p>
     <div class="sechead sechead--stack" style="margin-top:28px">
-      <h2 class="sechead__title" data-anim="lines">22가지가 제작비에 포함됩니다.</h2>
+      <h2 class="sechead__title">22가지가 제작비에 포함됩니다.</h2>
       <!-- 기능 포함 범위 정리(2026-08-27 세영 확정: 필요한 프로젝트만 기본 제공) —
            plan.html Premium 「회원·외부 연동: 미포함」과의 충돌을 이 구분으로 해소. -->
-      <p class="sechead__lead" data-anim="lines">홈페이지 운영에 필요한 기본 항목입니다. 관리자 화면·게시판·알림톡·간편 로그인 같은 기능 항목은 그 기능이 필요한 프로젝트에서 기본으로 함께 만들며, 플랜별 포함 범위는 제작 플랜 기준을 따릅니다.</p>
+      <p class="sechead__lead">홈페이지 운영에 필요한 기본 항목입니다. 관리자 화면·게시판·알림톡·간편 로그인 같은 기능 항목은 그 기능이 필요한 프로젝트에서 기본으로 함께 만들며, 플랜별 포함 범위는 제작 플랜 기준을 따릅니다.</p>
     </div>
 
     <div class="biz-incl" data-hin>
@@ -291,31 +292,31 @@
 <section class="sec">
   <div class="container">
     <div class="sechead sechead--stack">
-      <h2 class="sechead__title" data-anim="lines">업종에 따라 더 들어갑니다.</h2>
-      <p class="sechead__lead" data-anim="lines">업종마다 반드시 필요한 기능이 다릅니다. 해당 업종에 필요한 항목은 기본에 함께 넣습니다.</p>
+      <h2 class="sechead__title">업종에 따라 더 들어갑니다.</h2>
+      <p class="sechead__lead">업종마다 반드시 필요한 기능이 다릅니다. 해당 업종에 필요한 항목은 기본에 함께 넣습니다.</p>
     </div>
     <div class="cols cols--5 cols--card" style="margin-top:64px">
-      <div class="col" data-fade>
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>병원</span></div>
         <p class="col__body">예약 연결, 진료시간·휴진 직접 관리, 비급여 정보 정리.</p>
       </div>
-      <div class="col" data-fade data-delay=".06">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>프랜차이즈</span></div>
         <p class="col__body">가맹 문의 통합 접수, 매장 찾기 지도, 점주 전용 자료실.</p>
       </div>
-      <div class="col" data-fade data-delay=".12">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>쇼핑몰</span></div>
         <p class="col__body">결제·배송 설정, 회원·장바구니·주문, 쿠폰·등급·알림.</p>
       </div>
-      <div class="col" data-fade data-delay=".18">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>법률</span></div>
         <p class="col__body">분야별 페이지 구조, 지역 검색 대응, 상담 신청 폼.</p>
       </div>
-      <div class="col" data-fade data-delay=".24">
+      <div class="col">
         <div class="rule"></div>
         <div class="col__label"><span>기업</span></div>
         <p class="col__body">제품·실적 관리자, 자료 다운로드, 부서별 문의 분리.</p>
@@ -333,8 +334,8 @@
   <div class="oneline__stick">
     <div style="text-align:center">
       <p class="eyebrow" style="margin-bottom:24px">GET STARTED</p>
-      <p class="oneline__t" data-anim>기본 포함 범위 확인하기</p>
-      <p class="oneline__lead" data-fade>필요한 홈페이지를 말씀해 주세요. 필요한 페이지와 콘텐츠부터 함께 정리합니다.</p>
+      <p class="oneline__t">기본 포함 범위 확인하기</p>
+      <p class="oneline__lead">필요한 홈페이지를 말씀해 주세요. 필요한 페이지와 콘텐츠부터 함께 정리합니다.</p>
       <div class="btns" style="justify-content:center;margin-top:48px">
         <a class="btn btn--brand" href="free-proposal.html">무료 홈페이지 제안받기</a>
         <a class="btn" href="inquiry.html">제작 문의</a>
@@ -412,13 +413,9 @@
 
 </div><!-- /#wrap -->
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
-<script src="assets/js/marquee.js?v=ebdbe98a"></script>
-<script src="assets/js/anim.js?v=2960704d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>
