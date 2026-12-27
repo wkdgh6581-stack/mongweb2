@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>몽웹 관리자</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- 스크립트는 이 사이트 파일만, 데이터 연결은 Supabase 만 허용 (인라인 스크립트 금지) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; base-uri 'none'; form-action 'self'; object-src 'none'">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="assets/admin.css?v=20261227">
+</head>
+<body>
+<div id="app" aria-live="polite">
+  <noscript><p class="boot">관리자 화면은 JavaScript 가 필요합니다.</p></noscript>
+  <p class="boot">불러오는 중…</p>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="confirm" class="confirm">
+  <form method="dialog">
+    <p class="confirm__t" id="confirm-title"></p>
+    <p class="confirm__d" id="confirm-desc"></p>
+    <div class="confirm__btns">
+      <button value="cancel" class="btn">취소</button>
+      <button value="ok" class="btn btn--danger" id="confirm-ok">확인</button>
+    </div>
+  </form>
+</dialog>
+<script src="../assets/js/supabase-config.js?v=20261227"></script>
+<script src="vendor/supabase-js-2.121.0.js"></script>
+<script src="assets/admin.js?v=20261227"></script>
+</body>
+</html>

@@ -856,3 +856,18 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
   .hm-proposal__list > div{ grid-template-columns:1fr; gap:6px; }
   .hm-diff__list li{ grid-template-columns:40px 1fr; }
 }
+
+/* 문의 양식 — 스팸 봇용 숨김 칸(사람에게는 보이지 않음) */
+.mw-hp{ position:absolute !important; left:-10000px !important; top:auto !important; width:1px !important; height:1px !important; overflow:hidden !important; }
+form[data-form]{ position:relative; }
+.opt a{ color:inherit; text-decoration:underline; text-underline-offset:3px; }
+
+/* 개인정보처리방침 */
+.policy{ max-width:860px !important; }
+.policy h2{ margin:56px 0 14px; font-size:var(--fs-h4, 22px); font-weight:600; letter-spacing:-.03em; color:var(--mw-ink); }
+.policy p,.policy li{ font-size:var(--fs-body, 16px); line-height:1.85; color:var(--mw-text); }
+.policy ul{ margin:0; padding-left:1.1em; }
+.policy li + li{ margin-top:6px; }
+.policy b{ color:var(--mw-ink); font-weight:600; }
+.policy__draft{ margin-bottom:40px !important; padding:16px 20px; border-radius:14px; background:#fff6e5; border:1px solid #f1d39a; color:#6b4a07 !important; }
+.policy__draft b{ display:inline-block; margin-right:8px; padding:2px 8px; border-radius:999px; background:#6b4a07; color:#fff !important; font-size:12px; }

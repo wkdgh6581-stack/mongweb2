@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
-<link rel="stylesheet" href="assets/css/mw2.css?v=20261229">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20261230">
 <script src="assets/js/mongweb-config.js?v=2"></script>
 </head>
 <body class="sub pg-inquiry cat-help">
@@ -176,7 +176,8 @@
           </dl>
         </div>
       </div>
-      <form data-form novalidate>
+      <form data-form="inquiry" method="post" action="#" novalidate>
+        <div class="mw-hp" aria-hidden="true"><label>홈페이지 주소 확인<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>
         <p class="form__step">STEP 01 / 02</p>
         <p class="form__q">어떤 상담이 필요하신가요?</p>
 
@@ -184,13 +185,13 @@
           <p class="form__label">문의 유형 <span style="color:var(--brand-text)">*</span></p>
           <p class="form__hint">해당하는 항목을 선택해 주세요.</p>
           <div style="margin-top:14px">
-            <label class="opt"><input type="radio" name="kind" required>
+            <label class="opt"><input type="radio" name="kind" value="신규 홈페이지 제작" required>
               <span><span class="opt__t">신규 홈페이지 제작</span><span class="opt__d">처음부터 사업·콘텐츠·문의 구조를 설계해야 하는 경우</span></span></label>
-            <label class="opt"><input type="radio" name="kind">
+            <label class="opt"><input type="radio" name="kind" value="홈페이지 리뉴얼">
               <span><span class="opt__t">홈페이지 리뉴얼</span><span class="opt__d">구조·콘텐츠·검색·문의 흐름을 다시 설계해야 하는 경우</span></span></label>
-            <label class="opt"><input type="radio" name="kind">
+            <label class="opt"><input type="radio" name="kind" value="AI 가시성 개선">
               <span><span class="opt__t">AI 가시성 개선</span><span class="opt__d">검색과 AI가 읽을 수 있는 구조로 정비하려는 경우</span></span></label>
-            <label class="opt"><input type="radio" name="kind">
+            <label class="opt"><input type="radio" name="kind" value="콘텐츠 제작·운영">
               <span><span class="opt__t">콘텐츠 제작·운영</span><span class="opt__d">원고·사진·그래픽 또는 오픈 이후 콘텐츠 운영이 필요한 경우</span></span></label>
           </div>
         </div>
@@ -204,9 +205,9 @@
           <div class="field field--wide"><label for="iq-goal">홈페이지로 이루고 싶은 목표</label><textarea id="iq-goal" name="goal" placeholder="문의·예약·견적·가맹·구매 등 원하는 고객 행동을 적어주세요."></textarea></div>
         </div>
 
-        <label class="opt" style="margin-top:12px"><input type="checkbox" required>
+        <label class="opt" style="margin-top:12px"><input type="checkbox" name="privacy" value="yes" required>
           <span><span class="opt__t">개인정보 수집·이용에 동의합니다. <span style="color:var(--brand-text)">*</span></span>
-          <span class="opt__d">상담 회신 목적으로만 사용하며, 자세한 내용은 개인정보처리방침에서 확인하실 수 있습니다.</span></span></label>
+          <span class="opt__d">상담 회신 목적으로만 사용하며, 자세한 내용은 <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침</a>에서 확인하실 수 있습니다.</span></span></label>
 
         <button class="btn btn--brand btn--block" type="submit" style="margin-top:32px">제작 문의 보내기</button>
         <p class="form__note">* 표시는 필수 항목입니다.</p>
@@ -299,6 +300,8 @@
 <script src="assets/js/nav.js?v=2dc8d42d"></script>
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
+<script src="assets/js/supabase-config.js?v=20261227"></script>
+<script src="assets/js/mw-forms.js?v=20261227"></script>
 <script src="assets/js/mw2.js?v=20261220"></script>
 </body>
 </html>
