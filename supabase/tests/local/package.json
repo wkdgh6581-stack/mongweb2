@@ -1,0 +1,8 @@
+{
+  "name": "mongweb-db-local-test",
+  "private": true,
+  "type": "module",
+  "description": "Supabase 없이 PGlite 로 마이그레이션과 보안 테스트를 돌린다 (npm install 후 npm test)",
+  "scripts": { "test": "node run.mjs ../.." },
+  "dependencies": { "@electric-sql/pglite": "0.6.4" }
+}
