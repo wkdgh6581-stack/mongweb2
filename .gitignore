@@ -1,0 +1,15 @@
+# 비밀값 — 절대 커밋 금지
+.env
+.env.local
+.env.production
+.env.*.local
+!.env.example
+
+# Supabase CLI 로컬 상태
+supabase/.temp/
+supabase/.branches/
+
+# 기타
+node_modules/
+.DS_Store
+Thumbs.db
