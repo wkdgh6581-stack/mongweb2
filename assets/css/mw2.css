@@ -592,7 +592,7 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm .tag{ display:inline-block; font-size:var(--fs-micro); font-weight:600; color:var(--brand-text,var(--brand)); background:var(--brand-tint); padding:5px 10px; border-radius:999px; }
 
 /* 1. HERO — 정적 비대칭 배너 */
-.hm-hero{ position:relative; isolation:isolate; overflow:hidden; min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:space-between; padding:calc(66px + 14px + clamp(48px,7vw,110px)) 0 0; background:var(--mw-night); color:#fff; }
+.hm-hero{ position:relative; isolation:isolate; overflow:hidden; min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:center; padding:calc(66px + 14px + clamp(48px,7vw,110px)) 0 0; background:var(--mw-night); color:#fff; }
 .hm-hero__grid{ display:block; }
 .hm-hero__txt{ max-width:min(760px,100%); }
 .hm-label{ font-size:var(--fs-cap); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--brand-text,var(--brand)); }
@@ -604,15 +604,6 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-hero__img{ position:absolute; inset:0; z-index:-1; margin:0; }
 .hm-hero__img img{ width:100%; height:100%; object-fit:cover; display:block; }
 .hm-hero__img::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(23,25,54,.9) 0%,rgba(23,25,54,.66) 42%,rgba(23,25,54,.18) 100%),linear-gradient(0deg,rgba(23,25,54,.9) 0%,rgba(23,25,54,0) 42%); }
-.hm-hero__badge{ position:absolute; z-index:1; right:calc((100% - min(var(--mw-max), 100% - var(--mw-pad)*2)) / 2); top:calc(66px + 14px + clamp(48px,7vw,110px)); padding:18px 24px; border:1px solid rgba(255,255,255,.22); border-radius:var(--mw-r-lg); background:rgba(23,25,54,.42); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); display:flex; flex-direction:column; gap:4px; }
-.hm-hero__badge b{ font-size:22px; font-weight:600; color:#fff; letter-spacing:-.02em; }
-.hm-hero__badge span{ font-size:var(--fs-sub); color:rgba(255,255,255,.78); }
-.hm-hero__strip{ list-style:none; margin:0; padding:clamp(28px,3vw,44px) 0 clamp(36px,4vw,56px); border-top:1px solid rgba(255,255,255,.22); display:grid; grid-template-columns:repeat(3,1fr); }
-.hm-hero__strip li{ padding:0 clamp(16px,2.4vw,40px); border-left:1px solid rgba(255,255,255,.18); display:grid; grid-template-columns:auto 1fr; column-gap:16px; row-gap:6px; }
-.hm-hero__strip li:first-child{ padding-left:0; border-left:0; }
-.hm-hero__strip span{ grid-row:span 2; font-size:var(--fs-cap); font-weight:600; color:var(--brand-sky); padding-top:4px; }
-.hm-hero__strip b{ font-size:var(--fs-lg); color:#fff; letter-spacing:-.03em; }
-.hm-hero__strip i{ font-style:normal; font-size:var(--fs-sub); color:rgba(255,255,255,.72); line-height:1.6; }
 
 /* 2. WHY — 좌 이미지 / 우 텍스트 */
 .hm-why{ padding:var(--mw-sp-l) 0; }
@@ -842,9 +833,6 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
   .hm-head .hm-lead,.hm-head .mw-more{ grid-column:1; justify-self:start; margin-top:20px; }
   .hm-hero__btns{ padding-bottom:40px; }
   .hm-hero__img::after{ background:linear-gradient(0deg,rgba(23,25,54,.94) 0%,rgba(23,25,54,.72) 55%,rgba(23,25,54,.4) 100%); }
-  .hm-hero__badge{ display:none; }
-  .hm-hero__strip{ grid-template-columns:1fr; gap:22px; }
-  .hm-hero__strip li{ padding:0; border-left:0; }
   .hm-diff__head,.hm-proposal__head{ position:static; }
   .hm-why__img{ aspect-ratio:4/3; }
   .hm-biz__grid{ grid-template-columns:1fr 1fr; grid-auto-rows:clamp(150px,34vw,240px); }
