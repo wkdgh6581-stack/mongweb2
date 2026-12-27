@@ -11,6 +11,6 @@
  * 값이 비어 있으면 문의 양식은 「준비 중」 안내만 표시하고, 관리자 화면은 설정 안내를 보여줍니다.
  */
 window.MONGWEB_SUPABASE = {
-  url: '',
-  publishableKey: ''
+  url: 'https://drmeygshbpdrzujznttx.supabase.co',
+  publishableKey: 'sb_publishable_3piPTvP0VogCuzI2C_ocdA_5ERMCUuo'
 };
