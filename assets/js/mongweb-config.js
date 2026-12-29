@@ -10,7 +10,7 @@ window.MONGWEB_CONFIG = {
   ceo: '',              // 대표자명
   address: '',          // 사업장 주소
   bizNo: '',            // 사업자등록번호
-  tel: '',              // 대표 전화번호
+  tel: '070-8098-6993', // 대표 전화번호(문의)
   email: '',            // 대표 이메일
   // 문의 폼 전송 주소(POST). 비워 두면 폼은 실제로 전송되지 않고 '준비 중' 안내만 표시합니다.
   // 예: Formspree·Google Apps Script·자체 API 등 실제 수신처를 연결한 뒤 입력하세요.
