@@ -13,6 +13,49 @@
   if (!v || !window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   v.removeAttribute('autoplay'); v.pause(); v.preload = 'none'; v.hidden = true;
 })();
+/* HOW WE BUILD — Staggered Mask Reveal
+   - 영역이 20% 이상 보이면 한 번만 실행(다시 스크롤해도 재실행하지 않음)
+   - 단계마다 1,000ms 간격, 단계 안의 숫자→제목→설명→OUTPUT 은 90ms 간격, 각 850ms
+   - 한 줄로 쌓이는 모바일에서는 각 단계가 실제로 화면에 들어올 때 시작하되, 앞 단계와 최소 1초 간격을 지킨다
+   - '동작 줄이기' 설정이거나 IntersectionObserver 가 없으면 아무것도 하지 않는다(콘텐츠는 그대로 보임) */
+(function () {
+  try {
+    var ol = document.querySelector('.hm-build__steps');
+    if (!ol || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var items = [].slice.call(ol.children);
+    items.forEach(function (li) {
+      [].slice.call(li.children).forEach(function (el, j) {
+        var m = document.createElement('div');
+        m.className = 'hm-mask';
+        li.insertBefore(m, el);
+        m.appendChild(el);
+        el.style.setProperty('--mk-d', (j * 90) + 'ms');
+      });
+    });
+    ol.classList.add('is-armed');
+    var STEP = 1000, last = -Infinity;
+    function play(li) {
+      if (li.classList.contains('is-in') || li.hasAttribute('data-mk-q')) return;
+      li.setAttribute('data-mk-q', '');
+      var now = Date.now(), at = Math.max(now, last + STEP);
+      last = at;
+      setTimeout(function () { li.classList.add('is-in'); }, at - now);
+    }
+    var stacked = window.matchMedia('(max-width:900px)').matches;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        if (e.target === ol) items.forEach(play); else play(e.target);
+      });
+    }, { threshold: 0.2 });
+    if (stacked) items.forEach(function (li) { io.observe(li); }); else io.observe(ol);
+  } catch (err) {
+    var o = document.querySelector('.hm-build__steps');
+    if (o) o.classList.remove('is-armed');
+  }
+})();
 (function () {
   'use strict';
   var doc = document.documentElement;

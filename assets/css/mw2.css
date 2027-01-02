@@ -754,10 +754,20 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
 .hm-build__steps li{ padding:28px clamp(14px,2vw,30px) 0 0; position:relative; }
 .hm-build__steps li + li{ padding-left:clamp(14px,2vw,30px); border-left:1px solid var(--mw-line2); }
 .hm-build__steps span{ font-size:clamp(36px,3.4vw,52px); font-weight:500; color:var(--brand); letter-spacing:-.03em; line-height:1; }
-.hm-build__steps h3{ margin:22px 0 0; font-size:var(--fs-card); font-weight:600; letter-spacing:-.03em; line-height:1.4; }
+.hm-build__steps h3{ margin:22px 0 0; font-size:calc(var(--fs-card) * 1.2); font-weight:800; letter-spacing:-.04em; line-height:1.5; color:var(--brand-dark,#23254d); word-break:keep-all; overflow-wrap:break-word; } /* 로고 딥 네이비, 기존 대비 약 20% 확대 */
 .hm-build__steps p{ margin-top:10px; font-size:var(--fs-body); line-height:1.7; color:var(--mw-text); }
 .hm-build__steps .out{ margin-top:22px; padding-top:14px; border-top:1px solid var(--mw-line2); font-size:var(--fs-sub); color:var(--mw-ink); }
 .hm-build__steps .out i{ display:block; font-style:normal; font-size:var(--fs-micro); letter-spacing:.14em; color:var(--mw-mute); margin-bottom:6px; }
+/* HOW WE BUILD — Staggered Mask Reveal
+   mw2.js 가 각 단계의 숫자·제목·설명·OUTPUT 을 .hm-mask 로 감싸고, 감싸기에 성공했을 때만 .is-armed 를 붙인다.
+   (스크립트가 실패하면 .is-armed 가 없어 콘텐츠는 그대로 보인다) 투명도 변화 없이 가림막 뒤에서 올라온다. */
+.hm-build__steps .hm-mask{ display:block; overflow:hidden; }
+.hm-build__steps .hm-mask > span{ display:inline-block; vertical-align:top; } /* transform 적용용(크기 변화 없음) */
+.hm-build__steps.is-armed .hm-mask > *{ transform:translateY(110%); }
+.hm-build__steps.is-armed li.is-in .hm-mask > *{ transform:translateY(0); transition:transform 850ms cubic-bezier(.22,1,.36,1); transition-delay:var(--mk-d,0ms); }
+@media (prefers-reduced-motion: reduce){
+  .hm-build__steps.is-armed .hm-mask > *{ transform:none !important; transition:none !important; }
+}
 
 /* 13. PLANS */
 .hm-plans{ padding:var(--mw-sp-l) 0; }
