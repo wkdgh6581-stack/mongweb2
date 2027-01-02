@@ -1046,11 +1046,44 @@ img:where([width][height]){ height:auto; }
 .pg-inquiry .iq-select select option{ color:var(--mw-ink); }
 .pg-inquiry .iq-select::after{ content:""; position:absolute; right:20px; top:50%; width:8px; height:8px; margin-top:-6px; border-right:1.5px solid var(--mw-mute); border-bottom:1.5px solid var(--mw-mute); transform:rotate(45deg); pointer-events:none; }
 
-/* ───────── AI 가시성 홈페이지 제작 하위 7개 페이지 히어로 — 사진 없이 1열 가운데 정렬 ─────────
-   company·hospital·franchise·shop·lawyer·landing·plan 의 .mph--center 에만 적용(다른 메뉴·메인 영향 없음) */
-.mph--center{ padding:clamp(108px,9vw,128px) 0 clamp(40px,4vw,56px); }
-.mph--center .mph__wrap{ display:block; text-align:center; }
-.mph--center .mph__crumb{ justify-content:center; margin-bottom:clamp(24px,3vw,36px); }
-.mph--center .mph__title{ margin-top:14px; }
-.mph--center .mph__lead{ margin:clamp(18px,2vw,24px) auto 0; max-width:52ch; }
-.mph--center .mph__aside{ margin:12px auto 0; max-width:62ch; }
+/* ─────── 공통 서브 배너 — AI 가시성 홈페이지 제작 하위 7개 페이지(.mph--banner) ─────────
+   색·높이·글자 크기는 아래 변수만 바꾸면 7개 페이지에 한꺼번에 반영됩니다. 사진·이미지 없이 CSS 그라데이션만 사용 */
+.mph--banner{
+  --mph-navy:#171936;     /* 딥네이비 — 사이트 --mw-night */
+  --mph-mid:#27295d;      /* 네이비→퍼플 사이 */
+  --mph-purple:#484c98;   /* 브랜드 퍼플 — 로고 --brand */
+  --mph-sky:#5e86b6;      /* 스카이블루 — 로고 하늘색(#7dbece)을 흰 글자에 맞게 낮춤 */
+  --mph-h:380px;          /* PC 배너 높이 */
+  padding:96px 0 0;       /* 떠 있는 헤더(아래 끝 80px) 아래에서 시작 */
+}
+.mph--banner .mph__band{
+  min-height:var(--mph-h); display:flex; align-items:center;
+  background:linear-gradient(100deg, var(--mph-navy) 0%, var(--mph-mid) 30%, var(--mph-purple) 62%, var(--mph-sky) 100%);
+}
+.mph--banner .mph__wrap{ display:flex; flex-direction:column; align-items:center; text-align:center; padding:56px 0; }
+.mph--banner .mph__en{ font-size:clamp(13px,1.05vw,15px); letter-spacing:.2em; color:rgba(255,255,255,.72); }
+.mph--banner .mph__title{ margin-top:clamp(12px,1.2vw,16px); font-size:clamp(32px,calc(2.9vw + 18px),60px); font-weight:700; line-height:1.18; letter-spacing:-.035em; color:#fff; }
+.mph--banner .mph__core{ margin-top:clamp(14px,1.4vw,20px); font-size:clamp(15px,1.3vw,19px); line-height:1.6; letter-spacing:-.02em; color:rgba(255,255,255,.88); max-width:44ch; word-break:keep-all; }
+.mph--banner .mph__crumb{ justify-content:center; margin:clamp(22px,2.4vw,30px) 0 0; font-size:13px; color:rgba(255,255,255,.62); }
+.mph--banner .mph__crumb i{ background:rgba(255,255,255,.5); }
+.mph--banner .mph__crumb b{ color:#fff; font-weight:500; }
+.mph--banner .mph__crumb a:hover{ color:#fff; }
+/* 배너 아래 흰 배경 도입부 — 기존 설명 문구 */
+.mph--banner .mph__intro{ width:min(var(--mw-max), calc(100% - var(--mw-pad)*2)); margin:0 auto; padding-top:clamp(56px,6vw,88px); text-align:center; }
+.mph--banner .mph__lead{ margin:0 auto; max-width:44ch; }
+.mph--banner .mph__aside{ margin:14px auto 0; max-width:60ch; }
+.mph--banner .mph__lead + .mph__aside{ margin-top:14px; }
+/* 등장: 영문 → 제목 → 설명 → 경로, 한 번만. 배경은 고정 */
+@keyframes mphUp{ from{ opacity:0; transform:translateY(18px); } to{ opacity:1; transform:none; } }
+.mph--banner .mph__wrap > *{ animation:mphUp .8s cubic-bezier(.22,1,.36,1) both; }
+.mph--banner .mph__title{ animation-delay:.1s; }
+.mph--banner .mph__core{ animation-delay:.2s; }
+.mph--banner .mph__crumb{ animation-delay:.3s; }
+@media (prefers-reduced-motion:reduce){ .mph--banner .mph__wrap > *{ animation:none; } }
+@media (max-width:1024px){ .mph--banner{ --mph-h:340px; } }
+@media (max-width:900px){ .mph--banner{ padding-top:80px; } }   /* 모바일 헤더 아래 끝 68px */
+@media (max-width:640px){
+  .mph--banner{ --mph-h:280px; }
+  .mph--banner .mph__wrap{ padding:44px 0; }
+  .mph--banner .mph__crumb{ font-size:12px; }
+}
