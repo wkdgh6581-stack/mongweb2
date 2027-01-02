@@ -243,4 +243,19 @@
     if (el.getBoundingClientRect().top < vh * 0.9) el.classList.add('is-in');
     else io.observe(el);
   });
+
+  // 안전장치(QA): 아주 빠르게 스크롤해 관찰 시점을 건너뛰어도, 이미 지나간 요소가 투명하게 남지 않게 한다
+  var pending = els.filter(function (el) { return !el.classList.contains('is-in'); });
+  var ticking = false;
+  function sweep() {
+    ticking = false;
+    var h = window.innerHeight;
+    pending = pending.filter(function (el) {
+      if (el.getBoundingClientRect().top < h * 0.92) { el.classList.add('is-in'); io.unobserve(el); return false; }
+      return true;
+    });
+    if (!pending.length) window.removeEventListener('scroll', onScroll);
+  }
+  function onScroll() { if (!ticking) { ticking = true; window.requestAnimationFrame(sweep); } }
+  if (pending.length) window.addEventListener('scroll', onScroll, { passive: true });
 })();
