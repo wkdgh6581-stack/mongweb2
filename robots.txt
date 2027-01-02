@@ -1,2 +1,12 @@
+# 몽웹 robots.txt
+# 공개 페이지는 수집을 허용합니다. 아래는 검색 결과에 필요 없는 경로입니다.
+# 관리자 화면 보안은 robots.txt가 아니라 로그인과 DB 권한 검사로 지킵니다.
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /admin/
+Disallow: /docs/
+Disallow: /supabase/
+Disallow: /_qa
+Disallow: /*.md$
+
+Sitemap: https://mongweb.co.kr/sitemap.xml

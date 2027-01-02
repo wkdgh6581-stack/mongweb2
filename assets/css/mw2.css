@@ -871,3 +871,6 @@ form[data-form]{ position:relative; }
 .policy b{ color:var(--mw-ink); font-weight:600; }
 .policy__draft{ margin-bottom:40px !important; padding:16px 20px; border-radius:14px; background:#fff6e5; border:1px solid #f1d39a; color:#6b4a07 !important; }
 .policy__draft b{ display:inline-block; margin-right:8px; padding:2px 8px; border-radius:999px; background:#6b4a07; color:#fff !important; font-size:12px; }
+
+/* 이미지 width·height 속성으로 공간을 미리 잡되, 표시 비율은 그대로 유지 (CLS 방지) */
+img:where([width][height]){ height:auto; }
