@@ -711,20 +711,22 @@ html:not(.mw-portfolio-on) [data-mw-portfolio]{ display:none !important; }
 /* 9. SEO — 3열 정의 표 */
 .hm-seo{ padding:var(--mw-sp-l) 0; background:var(--mw-soft); }
 .hm-seo__grid{ display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--mw-ink); }
-.hm-seo__c{ display:flex; flex-direction:column; padding:32px clamp(18px,2.4vw,36px) 36px; border-right:1px solid var(--mw-line2); transition:background .35s; }
+.hm-seo__c{ display:flex; flex-direction:column; padding:36px clamp(18px,2.4vw,36px) 44px; border-right:1px solid var(--mw-line2); transition:background-color 450ms ease; }
 .hm-seo__c:first-child{ padding-left:0; }
 .hm-seo__c:last-child{ border-right:0; padding-right:0; }
-.hm-seo__c:hover{ background:linear-gradient(180deg,#fff,transparent); }
-/* 가변 폰트의 겹친 획이 외곽선에 드러나지 않게 — 선을 두 배로 칠하고 그 위에 배경색으로 채운다 */
-.hm-seo__k{ font-size:clamp(48px,5vw,84px); font-weight:700; letter-spacing:-.02em; line-height:1; color:var(--brand); -webkit-text-stroke:3px var(--brand); paint-order:stroke fill; } /* 평소에도 네이비로 채움 */
-.hm-seo__c > b{ margin-top:20px; font-size:var(--fs-card); color:var(--mw-ink); }
-.hm-seo__c > p{ margin-top:8px; font-size:var(--fs-body); line-height:1.7; color:var(--mw-text); }
-.hm-seo__c dl{ margin:24px 0 0; padding:18px 0 0; border-top:1px dashed var(--mw-line2); }
-.hm-seo__c dt{ font-size:var(--fs-cap); font-weight:600; color:var(--mw-ink); margin-bottom:10px; }
-.hm-seo__c dd{ margin:0; padding:7px 0; font-size:var(--fs-sub); line-height:1.6; color:var(--mw-text); display:grid; grid-template-columns:72px 1fr; gap:10px; }
-.hm-seo__c dd i{ font-style:normal; font-size:var(--fs-micro); letter-spacing:.04em; color:var(--mw-mute); padding-top:2px; }
-.hm-seo__from{ margin-top:auto !important; padding-top:20px; font-size:var(--fs-sub) !important; color:var(--brand-text,var(--brand)) !important; }
-.hm-seo__from::before{ content:"→ "; }
+/* 영문 제목: 평소에는 #4E539A 로 채움, 호버하면 속만 비고 1.4px 외곽선은 그대로 (크기·위치·굵기·자간 변화 없음)
+   가변 폰트는 획이 겹친 자리(A 가로획 등)가 외곽선에 드러나므로, 선을 두 배(2.8px)로 칠하고 그 위를 바탕색으로 채워
+   바깥쪽 1.4px 외곽선만 보이게 한다. 호버 바탕색 = #F5F6FA 위 흰색 60% = #FBFBFD */
+.hm-seo__k{ font-size:clamp(55px,5.75vw,96px); font-weight:800; letter-spacing:.025em; line-height:1.1; color:#4E539A; -webkit-text-stroke:2.8px #4E539A; paint-order:stroke fill; transition:color 450ms ease; }
+.hm-seo__c > b{ display:block; margin-top:22px; font-size:clamp(22px,calc(1.2vw + 12px),30px); font-weight:800; letter-spacing:-.04em; line-height:1.35; color:var(--brand-dark,#23254d); }
+.hm-seo__c > p{ margin-top:12px; font-size:clamp(16px,calc(.4vw + 13px),20px); font-weight:400; line-height:1.8; letter-spacing:-.035em; color:#454B59; word-break:keep-all; overflow-wrap:break-word; }
+@media (hover:hover) and (pointer:fine){
+  .hm-seo__c:hover{ background-color:rgba(255,255,255,.6); }
+  .hm-seo__c:hover .hm-seo__k{ color:#FBFBFD; } /* 속만 비워 보이게(외곽선 1.4px 유지) */
+}
+@media (prefers-reduced-motion: reduce){
+  .hm-seo__c,.hm-seo__k{ transition-duration:1ms; }
+}
 
 /* 10. START — 분할 */
 .hm-start{ padding:var(--mw-sp-l) 0 var(--mw-sp-m); }
