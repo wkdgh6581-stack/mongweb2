@@ -599,7 +599,7 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-hero .hm-label{ color:var(--brand-sky); }
 .hm-hero__t{ margin:0; font-size:clamp(40px,5.2vw,88px); font-weight:600; line-height:1.12; letter-spacing:-.04em; color:#fff; }
 .hm-hero__t em{ font-style:normal; color:#6d9dc8; background:linear-gradient(120deg,#7ebeca 0%,#6d9dc8 50%,#6475bc 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; } /* 로고 O의 그라데이션(청록→블루→블루 바이올렛) */
-.hm-hero__d{ margin-top:32px; font-size:clamp(18px,1.7vw,26px); font-weight:500; line-height:1.6; letter-spacing:-.025em; color:rgba(255,255,255,.88); word-break:keep-all; }
+.hm-hero__d{ margin-top:32px; font-size:clamp(17px,1.55vw,23px); font-weight:500; line-height:1.6; letter-spacing:-.025em; color:rgba(255,255,255,.88); word-break:keep-all; }
 @media (min-width:1024px){ .hm-hero__d{ white-space:nowrap; } }   /* PC는 한 줄 */
 .hm-hero__btns{ margin-top:40px !important; padding-bottom:clamp(48px,6vw,88px); }
 .hm-hero__img{ position:absolute; inset:0; z-index:-1; margin:0; }
