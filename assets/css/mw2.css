@@ -611,7 +611,7 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-why{ padding:var(--mw-sp-l) 0; }
 .hm-why__grid{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1fr); gap:clamp(40px,7vw,130px); align-items:center; }
 .hm-why__img{ margin:0; border-radius:var(--mw-r-lg); aspect-ratio:4/5; }
-.hm-why__img img{ width:100%; height:100%; object-fit:cover; display:block; }
+.hm-why__img img{ width:100%; height:100%; object-fit:cover; object-position:72% 50%; display:block; }  /* 사진 속 인물(오른쪽)이 세로 칸에 들어오게 */
 
 /* 3. DIFF — sticky 제목 + 번호 목록 */
 .hm-diff{ padding:var(--mw-sp-l) 0; border-top:1px solid var(--mw-line); }
