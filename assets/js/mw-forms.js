@@ -148,4 +148,24 @@
       }
     }).then(function () { if (btn) btn.disabled = false; });
   }, true);
+
+  /* 제작 비용 안내(plan.html)의 버튼으로 들어오면 문의 유형과 목표 칸을 미리 채운다.
+     정해 둔 값만 받고(주소에 적힌 임의 문구는 쓰지 않음), 이미 입력·선택된 값은 건드리지 않는다. */
+  var PRESET = {
+    basic: ['신규 홈페이지 제작', '희망 플랜: Basic (5~8페이지 · 250만원부터)'],
+    premium: ['신규 홈페이지 제작', '희망 플랜: Premium (10~15페이지 · 600만원부터)'],
+    enterprise: ['신규 홈페이지 제작', '희망 플랜: Enterprise (20페이지 이상 · 1,200만원부터)'],
+    proposal: ['', '무료 홈페이지 제안을 받고 싶습니다.']
+  };
+  function preset() {
+    var form = document.querySelector('form[data-form="inquiry"]');
+    if (!form || !window.URLSearchParams) return;
+    var key = new URLSearchParams(location.search).get('plan');
+    var v = key && Object.prototype.hasOwnProperty.call(PRESET, key) ? PRESET[key] : null;
+    if (!v) return;
+    var kind = form.elements.kind, goal = form.elements.goal;
+    if (v[0] && kind && kind.tagName === 'SELECT' && !kind.value) kind.value = v[0];
+    if (goal && !goal.value.trim()) goal.value = v[1] + '\n';
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', preset); else preset();
 })();
