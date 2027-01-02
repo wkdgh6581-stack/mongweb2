@@ -598,7 +598,7 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-label{ font-size:var(--fs-cap); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--brand-text,var(--brand)); }
 .hm-hero .hm-label{ color:var(--brand-sky); }
 .hm-hero__t{ margin:28px 0 0; font-size:clamp(40px,5.2vw,88px); font-weight:600; line-height:1.12; letter-spacing:-.04em; color:#fff; }
-.hm-hero__t em{ font-style:normal; color:var(--brand-sky); }
+.hm-hero__t em{ font-style:normal; color:#6475bc; } /* 로고 O의 블루 */
 .hm-hero__d{ margin-top:32px; font-size:var(--fs-lead); line-height:1.8; color:rgba(255,255,255,.82); max-width:44ch; }
 .hm-hero__btns{ margin-top:40px !important; padding-bottom:clamp(48px,6vw,88px); }
 .hm-hero__img{ position:absolute; inset:0; z-index:-1; margin:0; }
