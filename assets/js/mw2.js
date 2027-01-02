@@ -7,6 +7,12 @@
      work   : 등장 없음(갤러리 호버만)
      help   : 모션 없음
    - prefers-reduced-motion 이면 아무것도 하지 않는다(CSS 에서도 강제로 꺼진다). */
+/* 메인 히어로 배경 영상: '동작 줄이기' 설정이면 재생을 멈추고 정지 이미지만 보여 준다 */
+(function () {
+  var v = document.querySelector('.hm-hero__vid');
+  if (!v || !window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.removeAttribute('autoplay'); v.pause(); v.preload = 'none'; v.hidden = true;
+})();
 (function () {
   'use strict';
   var doc = document.documentElement;
