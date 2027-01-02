@@ -619,9 +619,25 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-diff__head{ position:sticky; top:120px; }
 .hm-diff__head .mw-more{ margin-top:36px; }
 .hm-diff__list{ list-style:none; margin:0; padding:0; border-top:1px solid var(--mw-ink); }
-.hm-diff__list li{ display:grid; grid-template-columns:64px 1fr; gap:20px; padding:30px 0; border-bottom:1px solid var(--mw-line2); transition:padding .35s var(--mw-ease); }
-.hm-diff__list li:hover{ padding-left:12px; }
-.hm-diff__list .no{ font-size:var(--fs-sub); font-weight:600; color:var(--brand); padding-top:6px; }
+.hm-diff__list{ --df-e:cubic-bezier(.22,1,.36,1); }
+/* 숫자는 제목~태그 전체 높이의 세로 가운데. 칸(72px)은 125% 확대된 숫자보다 넉넉하다 */
+.hm-diff__list li{ display:grid; grid-template-columns:72px minmax(0,1fr); gap:20px; align-items:center; padding:30px 0; border-bottom:1px solid var(--mw-line2); }
+.hm-diff__list .no{ font-size:26px; font-weight:600; line-height:1; color:var(--brand); transform-origin:left center; }
+/* Hover Bold Zoom + Focus Effect — 크기는 transform, 굵기는 가변 글꼴 font-weight, 흐림은 li 안쪽 내용의 opacity만(구분선은 그대로) */
+.hm-diff__list li > *{ transition:opacity 500ms var(--df-e); }
+.hm-diff__list .no,.hm-diff__list h3,.hm-diff__list .a{ transition:transform 550ms var(--df-e), font-weight 550ms var(--df-e), color 550ms var(--df-e); }
+.hm-diff__list h3{ transform-origin:left center; }
+.hm-diff__list .a{ transform-origin:left center; }
+@media (hover:hover) and (pointer:fine){
+  .hm-diff__list:has(> li:hover) > li:not(:hover) > *{ opacity:.35; }
+  .hm-diff__list li:hover .no{ transform:scale(1.25); font-weight:800; }
+  .hm-diff__list li:hover h3{ transform:scale(1.15); font-weight:800; }
+  .hm-diff__list li:hover .a{ transform:scale(1.04); font-weight:450; color:var(--mw-ink); }
+}
+@media (prefers-reduced-motion: reduce){
+  .hm-diff__list li > *,.hm-diff__list .no,.hm-diff__list h3,.hm-diff__list .a{ transition:none; }
+  .hm-diff__list li:hover .no,.hm-diff__list li:hover h3,.hm-diff__list li:hover .a{ transform:none; }
+}
 .hm-diff__list h3{ margin:0; font-size:var(--fs-card); font-weight:600; letter-spacing:-.035em; line-height:1.4; }
 .hm-diff__list .q{ margin-top:10px; font-size:var(--fs-sub); color:var(--mw-mute); text-decoration:line-through; text-decoration-color:var(--mw-faint); }
 .hm-diff__list .a{ margin-top:6px; font-size:var(--fs-body); color:var(--mw-text); line-height:1.7; }
@@ -913,7 +929,7 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
   .hm-col__more li + li{ border-left:0; }
   .hm-col__more a{ padding-left:0; }
   .hm-proposal__list > div{ grid-template-columns:1fr; gap:6px; }
-  .hm-diff__list li{ grid-template-columns:40px 1fr; }
+  .hm-diff__list li{ grid-template-columns:48px minmax(0,1fr); gap:14px; }
 }
 
 /* 문의 양식 — 스팸 봇용 숨김 칸(사람에게는 보이지 않음) */
