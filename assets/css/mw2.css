@@ -1087,3 +1087,8 @@ img:where([width][height]){ height:auto; }
   .mph--banner .mph__wrap{ padding:44px 0; }
   .mph--banner .mph__crumb{ font-size:12px; }
 }
+
+/* ─────── 접근성: 키보드 포커스 표시 (QA 2027-01-02) ─────────
+   main.css 의 *{outline:none !important} 때문에 키보드로 이동할 때 위치가 보이지 않았음.
+   마우스 클릭에는 나타나지 않고(:focus-visible) 키보드 이동에만 보입니다. 입력칸은 기존 테두리 강조를 그대로 씁니다. */
+:focus-visible:not(input):not(select):not(textarea){ outline:2px solid var(--brand-secondary,#6778c2) !important; outline-offset:3px; }
