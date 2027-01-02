@@ -44,6 +44,12 @@
         });
       });
 
+      /* 드롭다운이 없는 단독 메뉴(몽웹 칼럼 등)에 올라가면 열려 있던 드롭다운을 닫는다 */
+      Array.prototype.slice.call(nav.querySelectorAll('.nav__links > .nav__link, .nav__cta')).forEach(function (a) {
+        a.addEventListener('mouseenter', function () { clearTimeout(openT); setOpen(null); });
+        a.addEventListener('focus', function () { setOpen(null); });
+      });
+
       nav.addEventListener('mouseleave', function () {
         clearTimeout(openT);
         closeT = setTimeout(function () { setOpen(null); }, 180);
