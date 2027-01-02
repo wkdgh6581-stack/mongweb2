@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="assets/css/main.css?v=95841616-mw5">
 <link rel="stylesheet" href="assets/css/sub.css?v=f956e104-mw5">
 <link rel="stylesheet" href="assets/css/mongweb.css?v=9">
-<link rel="stylesheet" href="assets/css/mw2.css?v=20270102j">
+<link rel="stylesheet" href="assets/css/mw2.css?v=20270102k">
 <script src="assets/js/mongweb-config.js?v=5"></script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mongweb.co.kr/#organization", "name": "몽웹", "alternateName": "MongWeb", "url": "https://mongweb.co.kr/", "logo": {"@type": "ImageObject", "url": "https://mongweb.co.kr/assets/img/logo-on-light.png", "width": 1396, "height": 480}, "legalName": "몽크리에이티브", "telephone": "+82-70-8098-6993", "email": "jjh931023@naver.com", "taxID": "825-69-00823", "address": {"@type": "PostalAddress", "addressCountry": "KR", "addressRegion": "대구광역시", "addressLocality": "달서구", "streetAddress": "달구벌대로 1657, 5018호(감삼동)"}}, {"@type": "WebSite", "@id": "https://mongweb.co.kr/#website", "url": "https://mongweb.co.kr/", "name": "몽웹", "alternateName": "MongWeb", "inLanguage": "ko-KR", "publisher": {"@id": "https://mongweb.co.kr/#organization"}}, {"@type": "CollectionPage", "@id": "https://mongweb.co.kr/columns.html#webpage", "url": "https://mongweb.co.kr/columns.html", "name": "몽웹 칼럼 — 홈페이지 제작과 검색·AI", "description": "홈페이지 제작과 리뉴얼, 검색·AI 환경, 콘텐츠 운영 과정에서 정리한 몽웹의 경험과 기준을 칼럼으로 발행합니다.", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://mongweb.co.kr/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://mongweb.co.kr/assets/img/subhero/hero-default.jpg"}, "breadcrumb": {"@id": "https://mongweb.co.kr/columns.html#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://mongweb.co.kr/columns.html#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://mongweb.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "몽웹 칼럼", "item": "https://mongweb.co.kr/columns.html"}]}]}
@@ -162,111 +162,115 @@
       <p class="mph__lead">Content that search engines and AI understand. — 홈페이지 제작과 리뉴얼, 검색·AI 대응에 관한 칼럼입니다.</p>
       <p class="mph__aside">홈페이지 제작과 리뉴얼, 검색·AI 환경, 콘텐츠 운영 과정에서 정리한 몽웹의 경험과 기준을 칼럼으로 발행합니다.</p>
     </div>
-    <figure class="mph__img"><img width="2000" height="1333" src="assets/img/subhero/hero-default.jpg" alt="키보드 위에서 타자를 치는 손" fetchpriority="high"></figure>
   </div>
 </section>
 </div>
 <div class="subBody">
-<section class="sec sec--flush" style="padding-top:160px;padding-bottom:80px">
+<section class="colhub">
   <div class="container">
-    <div class="bighead">
-      <h2 class="bighead__title">Columns</h2>
-      <p class="bighead__lead">지금까지 쌓은 글. 본문이 완성된 글만 공개하며, 새 글은 순차적으로 발행됩니다.</p>
+    <div class="colhub__bar" data-colbar hidden>
+      <div class="colhub__tabs" role="group" aria-label="칼럼 분류">
+        <button type="button" aria-pressed="true" data-colcat="all">전체</button>
+        <button type="button" aria-pressed="false" data-colcat="guide">제작·운영 가이드</button>
+        <button type="button" aria-pressed="false" data-colcat="industry">업종별 인사이트</button>
+      </div>
+      <label class="colhub__search">
+        <span class="sr-only">칼럼 검색</span>
+        <input type="search" placeholder="궁금한 주제를 입력하세요" maxlength="40" autocomplete="off" data-colsearch>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </label>
     </div>
+    <section class="colhub__sec" data-colsec="guide" aria-labelledby="colsec-guide">
+      <div class="colhub__h">
+        <h2 id="colsec-guide"><span class="colhub__en">Guide</span>제작·운영 가이드</h2>
+        <button class="colhub__all" type="button" data-colgo="guide">전체 보기 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="colhub__grid">
+        <article class="colcard" data-coltext="제작 준비 기업 홈페이지 제작 전에 준비할 자료 회사소개서·카탈로그·인증서·사진 자료가 완벽해야 제작을 시작할 수 있는 것은 아닙니다. 기업 홈페이지 제작 전에 준비하면 좋은 자료와 자료 점검 방법을 정리했습니다.">
+          <a class="colcard__a" href="column-prepare.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-prepare.jpg" alt="" loading="lazy" data-col-thumb="column-prepare"><span class="colcard__tag">제작 준비</span></figure>
+            <h3 class="colcard__t">기업 홈페이지 제작 전에 준비할 자료</h3>
+            <p class="colcard__d">자료가 완벽해야 제작을 시작할 수 있는 것은 아닙니다. 기업 홈페이지 제작 전에 준비하면 좋은 자료와 자료 점검 방법을 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.01</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="리뉴얼 홈페이지 리뉴얼이 필요한 신호 디자인이 아니라 이런 상태일 때 판단 기준은 겉모습이 아니라 홈페이지가 지금 제 역할을 하는가입니다. 디자인 교체가 아니라 구조와 콘텐츠를 함께 점검해야 하는 리뉴얼 신호를 정리했습니다.">
+          <a class="colcard__a" href="column-renewal.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-renewal.jpg" alt="" loading="lazy" data-col-thumb="column-renewal"><span class="colcard__tag">리뉴얼</span></figure>
+            <h3 class="colcard__t">홈페이지 리뉴얼이 필요한 신호</h3>
+            <p class="colcard__d">판단 기준은 겉모습이 아니라 홈페이지가 지금 제 역할을 하는가입니다. 디자인 교체가 아니라 구조와 콘텐츠를 함께 점검해야 하는 리뉴얼 신호를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.02</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="검색·AI 검색과 AI가 이해하기 쉬운 홈페이지 구조 기본 구조만 갖춰도 달라지는 것 검색엔진과 일부 생성형 AI는 공개된 정보를 수집하거나 참고합니다. 검색과 AI가 이해하기 쉬운 홈페이지의 기본 구조 네 가지를 정리했습니다.">
+          <a class="colcard__a" href="column-search.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-search.jpg" alt="" loading="lazy" data-col-thumb="column-search"><span class="colcard__tag">검색·AI</span></figure>
+            <h3 class="colcard__t">검색과 AI가 이해하기 쉬운 홈페이지 구조</h3>
+            <p class="colcard__d">검색엔진과 일부 생성형 AI는 공개된 정보를 수집하거나 참고합니다. 검색과 AI가 이해하기 쉬운 홈페이지의 기본 구조 네 가지를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.03</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="콘텐츠 운영 홈페이지 오픈 후 관리해야 할 콘텐츠 오픈이 끝이 아니라 시작인 이유 홈페이지는 오픈한 날의 회사를 담고 있습니다. 문의 폼·링크·모바일 화면 초기 점검부터 서비스와 사례 반영까지, 오픈 이후 관리해야 할 콘텐츠를 정리했습니다.">
+          <a class="colcard__a" href="column-after.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-after.jpg" alt="" loading="lazy" data-col-thumb="column-after"><span class="colcard__tag">콘텐츠 운영</span></figure>
+            <h3 class="colcard__t">홈페이지 오픈 후 관리해야 할 콘텐츠</h3>
+            <p class="colcard__d">홈페이지는 오픈한 날의 회사를 담고 있습니다. 문의 폼·링크·모바일 화면 초기 점검부터 서비스와 사례 반영까지, 오픈 이후 관리해야 할 콘텐츠를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.04</p>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="colhub__sec" data-colsec="industry" aria-labelledby="colsec-industry">
+      <div class="colhub__h">
+        <h2 id="colsec-industry"><span class="colhub__en">Industry</span>업종별 인사이트</h2>
+        <button class="colhub__all" type="button" data-colgo="industry">전체 보기 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="colhub__grid">
+        <article class="colcard" data-coltext="병원 환자는 무엇을 보고 병원을 고르는가 증상·의료진·진료 정보·비용 환자는 증상이나 지역으로 검색해 하위 페이지로 먼저 들어옵니다. 환자가 병원을 고를 때 홈페이지에서 확인하는 것과 병원 홈페이지가 갖춰야 할 정보를 정리했습니다.">
+          <a class="colcard__a" href="column-hospital.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-hospital.jpg" alt="" loading="lazy" data-col-thumb="column-hospital"><span class="colcard__tag">병원</span></figure>
+            <h3 class="colcard__t">환자는 무엇을 보고 병원을 고르는가</h3>
+            <p class="colcard__d">환자는 증상이나 지역으로 검색해 하위 페이지로 먼저 들어옵니다. 환자가 병원을 고를 때 홈페이지에서 확인하는 것과 병원 홈페이지가 갖춰야 할 정보를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.05</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="프랜차이즈 가맹 문의가 오지 않는 홈페이지의 공통점 소비자·예비 점주·기존 점주 브랜드는 알려졌는데 가맹 문의가 본사로 오지 않는 이유를 정리했습니다. 소비자·예비 점주·기존 점주가 찾는 정보를 나누는 프랜차이즈 홈페이지 구조를 다룹니다.">
+          <a class="colcard__a" href="column-franchise.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-franchise.jpg" alt="" loading="lazy" data-col-thumb="column-franchise"><span class="colcard__tag">프랜차이즈</span></figure>
+            <h3 class="colcard__t">가맹 문의가 오지 않는 홈페이지의 공통점</h3>
+            <p class="colcard__d">브랜드는 알려졌는데 가맹 문의가 본사로 오지 않는 이유를 정리했습니다. 소비자·예비 점주·기존 점주가 찾는 정보를 나누는 프랜차이즈 홈페이지 구조를 다룹니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.06</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="기업 거래처는 홈페이지에서 무엇을 확인하는가 검증의 순서와 문의 창구 거래처는 확인하려고 홈페이지에 들어옵니다. 기업 간 거래에서 담당자가 무엇을 어떤 순서로 확인하는지, 기업 홈페이지가 갖춰야 할 정보를 정리했습니다.">
+          <a class="colcard__a" href="column-company.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-company.jpg" alt="" loading="lazy" data-col-thumb="column-company"><span class="colcard__tag">기업</span></figure>
+            <h3 class="colcard__t">거래처는 홈페이지에서 무엇을 확인하는가</h3>
+            <p class="colcard__d">거래처는 확인하려고 홈페이지에 들어옵니다. 기업 간 거래에서 담당자가 무엇을 어떤 순서로 확인하는지, 기업 홈페이지가 갖춰야 할 정보를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.07</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="쇼핑몰 상세페이지를 고쳐도 안 팔리는 이유 도착 전에 멈추는 자리들 상세페이지까지 도달한 사람 자체가 적은 경우가 많습니다. 검색·목록·상세로 이어지는 쇼핑몰 구매 흐름에서 이탈이 생기는 자리를 정리했습니다.">
+          <a class="colcard__a" href="column-shop.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-shop.jpg" alt="" loading="lazy" data-col-thumb="column-shop"><span class="colcard__tag">쇼핑몰</span></figure>
+            <h3 class="colcard__t">상세페이지를 고쳐도 안 팔리는 이유</h3>
+            <p class="colcard__d">상세페이지까지 도달한 사람 자체가 적은 경우가 많습니다. 검색·목록·상세로 이어지는 쇼핑몰 구매 흐름에서 이탈이 생기는 자리를 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.08</p>
+          </a>
+        </article>
+        <article class="colcard" data-coltext="법률 의뢰인이 전화 대신 나가버리는 지점 전화 걸기 전에 확인하는 것 법률 홈페이지에서 전화는 마지막 단계입니다. 의뢰인이 상담 전화 전에 확인하는 것과, 확신이 서지 않아 나가는 지점을 정리했습니다.">
+          <a class="colcard__a" href="column-lawyer.html">
+            <figure class="colcard__img"><img width="960" height="600" src="assets/img/columns/column-lawyer.jpg" alt="" loading="lazy" data-col-thumb="column-lawyer"><span class="colcard__tag">법률</span></figure>
+            <h3 class="colcard__t">의뢰인이 전화 대신 나가버리는 지점</h3>
+            <p class="colcard__d">법률 홈페이지에서 전화는 마지막 단계입니다. 의뢰인이 상담 전화 전에 확인하는 것과, 확신이 서지 않아 나가는 지점을 정리했습니다.</p>
+            <p class="colcard__by">by. 몽웹 칼럼 <span aria-hidden="true">·</span> No.09</p>
+          </a>
+        </article>
+      </div>
+    </section>
+    <p class="colhub__empty" data-colempty hidden>검색 결과가 없습니다. 다른 단어로 찾아보세요.</p>
   </div>
 </section>
-<div class="rows">
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-prepare.html">
-        <span class="row__cat">/01 · 제작 준비</span>
-        <span class="row__title">기업 홈페이지 제작 전에 준비할 자료</span>
-        <span class="row__meta">회사소개서·카탈로그·인증서·사진</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="BEFORE YOU START"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-renewal.html">
-        <span class="row__cat">/02 · 리뉴얼</span>
-        <span class="row__title">홈페이지 리뉴얼이 필요한 신호</span>
-        <span class="row__meta">디자인이 아니라 이런 상태일 때</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="SIGNALS FOR RENEWAL"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-search.html">
-        <span class="row__cat">/03 · 검색·AI</span>
-        <span class="row__title">검색과 AI가 이해하기 쉬운 홈페이지 구조</span>
-        <span class="row__meta">기본 구조만 갖춰도 달라지는 것</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="STRUCTURE FOR SEARCH AND AI"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-after.html">
-        <span class="row__cat">/04 · 콘텐츠 운영</span>
-        <span class="row__title">홈페이지 오픈 후 관리해야 할 콘텐츠</span>
-        <span class="row__meta">오픈이 끝이 아니라 시작인 이유</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="AFTER THE LAUNCH"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-hospital.html">
-        <span class="row__cat">/05 · 병원</span>
-        <span class="row__title">환자는 무엇을 보고 병원을 고르는가</span>
-        <span class="row__meta">증상·의료진·진료 정보·비용</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="HOW PATIENTS DECIDE"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-franchise.html">
-        <span class="row__cat">/06 · 프랜차이즈</span>
-        <span class="row__title">가맹 문의가 오지 않는 홈페이지의 공통점</span>
-        <span class="row__meta">소비자·예비 점주·기존 점주</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="WHY INQUIRIES STOP"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-company.html">
-        <span class="row__cat">/07 · 기업</span>
-        <span class="row__title">거래처는 홈페이지에서 무엇을 확인하는가</span>
-        <span class="row__meta">검증의 순서와 문의 창구</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="HOW BUYERS VERIFY"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-shop.html">
-        <span class="row__cat">/08 · 쇼핑몰</span>
-        <span class="row__title">상세페이지를 고쳐도 안 팔리는 이유</span>
-        <span class="row__meta">도착 전에 멈추는 자리들</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="BEFORE THE DETAIL PAGE"></div></div>
-  </div>
-  <div class="row">
-    <div class="row__face">
-      <a class="row__link" href="column-lawyer.html">
-        <span class="row__cat">/09 · 법률</span>
-        <span class="row__title">의뢰인이 전화 대신 나가버리는 지점</span>
-        <span class="row__meta">전화 걸기 전에 확인하는 것</span>
-      </a>
-    </div>
-    <div class="row__over"><div class="row__marquee" data-marquee="BEFORE THE CALL"></div></div>
-  </div>
-</div>
 
 <section class="sec invert">
   <div class="container">
@@ -377,5 +381,7 @@
 <script src="assets/js/sub.js?v=e3eb3ddd"></script>
 <script src="assets/js/mongweb.js?v=2"></script>
 <script src="assets/js/mw2.js?v=20270102d"></script>
+<script src="assets/js/supabase-config.js?v=20261228"></script>
+<script src="assets/js/mw-columns.js?v=20270102"></script>
 </body>
 </html>

@@ -287,7 +287,10 @@ begin
   if public.is_valid_media_name('notices/../../etc/passwd.png')
      or public.is_valid_media_name('notices/11111111-1111-4111-8111-111111111111.svg')
      or public.is_valid_media_name('evil/11111111-1111-4111-8111-111111111111.png')
-     or not public.is_valid_media_name('notices/11111111-1111-4111-8111-111111111111.webp') then
+     or not public.is_valid_media_name('notices/11111111-1111-4111-8111-111111111111.webp')
+     or not public.is_valid_media_name('columns/11111111-1111-4111-8111-111111111111.jpg')
+     or public.is_valid_media_name('columns/../11111111-1111-4111-8111-111111111111.jpg')
+     or public.is_valid_media_name('columns/11111111-1111-4111-8111-111111111111.svg') then
     raise exception 'FAIL 29: 업로드 파일명 검증 오류';
   end if;
 

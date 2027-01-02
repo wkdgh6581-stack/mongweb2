@@ -907,3 +907,39 @@ form[data-form]{ position:relative; }
 
 /* 이미지 width·height 속성으로 공간을 미리 잡되, 표시 비율은 그대로 유지 (CLS 방지) */
 img:where([width][height]){ height:auto; }
+
+/* ── 몽웹 칼럼 목록 (columns.html) — 블로그형 카드 목록 ── */
+.colhub{ padding:clamp(28px,3vw,48px) 0 clamp(80px,8vw,140px); }
+.colhub__bar{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 24px; padding-bottom:28px; border-bottom:1px solid var(--mw-line2); }
+.colhub__bar[hidden]{ display:none; }
+.colhub__tabs{ display:flex; flex-wrap:wrap; gap:8px; }
+.colhub__tabs button{ padding:10px 18px; border:1px solid var(--mw-line2); border-radius:999px; background:#fff; font:inherit; font-size:15px; font-weight:600; color:var(--mw-ink); letter-spacing:-.02em; cursor:pointer; transition:background-color .25s, color .25s, border-color .25s; }
+.colhub__tabs button:hover{ border-color:var(--brand-dark,#23254d); }
+.colhub__tabs button[aria-pressed="true"]{ background:var(--brand-dark,#23254d); border-color:var(--brand-dark,#23254d); color:#fff; }
+.colhub__search{ position:relative; display:block; width:min(100%,340px); }
+.colhub__search input{ width:100%; height:46px; padding:0 46px 0 20px; border:1px solid var(--mw-line2); border-radius:999px; background:#fff; font:inherit; font-size:15px; color:var(--mw-ink); }
+.colhub__search input:focus{ outline:none; border-color:var(--brand,#484c98); box-shadow:0 0 0 3px color-mix(in srgb,var(--brand,#484c98) 18%,transparent); }
+.colhub__search svg{ position:absolute; right:18px; top:50%; transform:translateY(-50%); color:var(--mw-mute); pointer-events:none; }
+.colhub__sec{ margin-top:clamp(44px,5vw,72px); }
+.colhub__sec[hidden]{ display:none; }
+.colhub__h{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:24px; }
+.colhub__h h2{ display:flex; flex-direction:column; gap:6px; font-size:clamp(22px,2vw,28px); font-weight:800; letter-spacing:-.04em; color:var(--brand-dark,#23254d); }
+.colhub__en{ font-size:var(--fs-micro); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--brand,#484c98); }
+.colhub__all{ padding:6px 0; border:0; background:none; font:inherit; font-size:14px; font-weight:600; color:var(--mw-mute); cursor:pointer; white-space:nowrap; }
+.colhub__all:hover{ color:var(--brand-dark,#23254d); }
+.colhub__grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(28px,2.6vw,40px) clamp(18px,1.8vw,28px); }
+.colcard[hidden]{ display:none; }
+.colcard__a{ display:flex; flex-direction:column; height:100%; color:inherit; }
+.colcard__img{ position:relative; margin:0 0 18px; aspect-ratio:16 / 10; border-radius:var(--mw-r); overflow:hidden; background:var(--mw-soft); }
+.colcard__img img{ width:100%; height:100%; object-fit:cover; transition:transform .8s var(--mw-ease); }
+.colcard__tag{ position:absolute; left:14px; top:14px; padding:6px 12px; border-radius:999px; background:rgba(23,25,54,.78); font-size:12px; font-weight:600; color:#fff; letter-spacing:-.01em; }
+.colcard__t{ font-size:clamp(18px,1.35vw,20px); font-weight:700; line-height:1.45; letter-spacing:-.035em; color:var(--mw-ink); word-break:keep-all; transition:color .25s; }
+.colcard__d{ margin-top:10px; font-size:15px; line-height:1.7; letter-spacing:-.02em; color:#5b6070; word-break:keep-all; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; line-clamp:3; overflow:hidden; }
+.colcard__by{ margin-top:auto; padding-top:16px; font-size:13px; color:var(--mw-mute); }
+.colcard__a:hover .colcard__img img{ transform:scale(1.04); }
+.colcard__a:hover .colcard__t{ color:var(--brand,#484c98); }
+.colcard__a:focus-visible{ outline:2px solid var(--brand,#484c98); outline-offset:6px; border-radius:var(--mw-r); }
+.colhub__empty{ margin-top:56px; padding:48px 0; text-align:center; font-size:16px; color:var(--mw-mute); }
+@media (max-width:900px){ .colhub__grid{ grid-template-columns:repeat(2,minmax(0,1fr)); } .colhub__search{ width:100%; } }
+@media (max-width:560px){ .colhub__grid{ grid-template-columns:1fr; } .colhub__tabs button{ padding:9px 14px; font-size:14px; } }
+@media (prefers-reduced-motion: reduce){ .colcard__img img{ transition:none; } .colcard__a:hover .colcard__img img{ transform:none; } }

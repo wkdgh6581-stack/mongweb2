@@ -74,7 +74,7 @@
   function isUuid(s) { return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(s || ''); }
   function safeHttp(u) { return /^https?:\/\/[^\s<>"]+$/i.test(u || '') ? u : null; }
   function mediaUrl(path) {
-    if (!path || !/^(banners|company|services|portfolios|notices)\/[0-9a-f-]{36}\.(jpg|jpeg|png|webp)$/i.test(path)) return null;
+    if (!path || !/^(banners|company|services|portfolios|notices|columns)\/[0-9a-f-]{36}\.(jpg|jpeg|png|webp)$/i.test(path)) return null;
     return CFG.url.replace(/\/+$/, '') + '/storage/v1/object/public/' + BUCKET + '/' + path;
   }
 
@@ -357,7 +357,7 @@
 
   var MENU = [
     ['dashboard', '대시보드'], ['inquiries', '고객 문의 관리'], ['home', '메인 화면 관리'], ['company', '회사소개 관리'],
-    ['services', '서비스 관리'], ['portfolios', '포트폴리오 관리'], ['notices', '공지사항 관리'], ['settings', '관리자 설정']
+    ['services', '서비스 관리'], ['portfolios', '포트폴리오 관리'], ['notices', '공지사항 관리'], ['columns', '칼럼 썸네일'], ['settings', '관리자 설정']
   ];
 
   function shell(key, title, body) {
@@ -396,7 +396,7 @@
     var key = parts[0], arg = parts[1];
     var fn = {
       dashboard: viewDashboard, inquiries: arg ? function () { viewInquiry(arg); } : viewInquiries,
-      home: viewHome, company: viewCompany, settings: viewSettings,
+      home: viewHome, company: viewCompany, settings: viewSettings, columns: viewColumns,
       services: arg ? function () { viewItem('services', arg); } : function () { viewList('services'); },
       portfolios: arg ? function () { viewItem('portfolios', arg); } : function () { viewList('portfolios'); },
       notices: arg ? function () { viewItem('notices', arg); } : function () { viewList('notices'); }
@@ -1155,6 +1155,60 @@
           inputs[c[0]] = h('input', { type: 'text', id: 'ci-' + c[0], maxlength: c[2], value: v[c[0]] || '' });
           return h('div', { class: 'field' }, h('label', { for: 'ci-' + c[0], text: c[1] }), inputs[c[0]]);
         })), h('div', { class: 'form-actions' }, save))));
+    });
+  }
+
+  // ───────────────────────── 칼럼 썸네일 ─────────────────────────
+
+  /* 칼럼 글은 페이지 파일(column-*.html)로 만들어져 있다. 여기서는 목록 카드의 썸네일 사진만 바꾼다.
+     사진 경로는 site_settings 의 column_thumbs(공개)에 { 글주소: 'columns/무작위이름.확장자' } 로 저장하고,
+     비워 둔 글은 홈페이지 파일에 들어 있는 기본 사진이 보인다. */
+  var COLUMNS = [
+    ['column-prepare', '기업 홈페이지 제작 전에 준비할 자료'], ['column-renewal', '홈페이지 리뉴얼이 필요한 신호'],
+    ['column-search', '검색과 AI가 이해하기 쉬운 홈페이지 구조'], ['column-after', '홈페이지 오픈 후 관리해야 할 콘텐츠'],
+    ['column-hospital', '환자는 무엇을 보고 병원을 고르는가'], ['column-franchise', '가맹 문의가 오지 않는 홈페이지의 공통점'],
+    ['column-company', '거래처는 홈페이지에서 무엇을 확인하는가'], ['column-shop', '상세페이지를 고쳐도 안 팔리는 이유'],
+    ['column-lawyer', '의뢰인이 전화 대신 나가버리는 지점']
+  ];
+
+  function viewColumns() {
+    var body = h('div', {}, loading());
+    shell('columns', '칼럼 썸네일', body);
+    sb.from('site_settings').select('key, value').eq('key', 'column_thumbs').maybeSingle().then(function (r) {
+      clear(body);
+      if (r.error) return add(body, h('p', { class: 'empty', text: errText(r.error) }));
+      var cur = (r.data && r.data.value) || {};
+      var fields = {};
+      var save = h('button', { class: 'btn btn--brand', type: 'submit', text: '저장' });
+      var items = COLUMNS.map(function (c, i) {
+        var path = typeof cur[c[0]] === 'string' && mediaUrl(cur[c[0]]) && /^columns\//.test(cur[c[0]]) ? cur[c[0]] : null;
+        fields[c[0]] = imageField('No.' + String(i + 1).padStart(2, '0') + ' ' + c[1], 'columns', path);
+        return h('div', { class: 'card' },
+          h('div', { class: 'card__h' }, h('h2', { text: c[1] }),
+            h('a', { class: 'btn btn--sm btn--ghost', href: '../' + c[0] + '.html', target: '_blank', rel: 'noopener', text: '글 보기 ↗' })),
+          fields[c[0]].el,
+          h('p', { class: 'hint', text: '비워 두면 기본 사진이 보입니다. 목록에서는 가로:세로 16:10 비율로 잘려 보입니다.' }));
+      });
+      add(body, h('form', { novalidate: true, onsubmit: function (e) {
+        e.preventDefault();
+        save.disabled = true;
+        var keys = COLUMNS.map(function (c) { return c[0]; });
+        Promise.all(keys.map(function (k) { return fields[k].commit(); })).then(function (paths) {
+          var out = {};
+          keys.forEach(function (k, i) { if (paths[i]) out[k] = paths[i]; });
+          return sb.from('site_settings').upsert({ key: 'column_thumbs', value: out, is_public: true }).select('key').then(function (x) {
+            if (x.error) throw x.error;
+            /* 바뀌거나 뺀 예전 사진은 저장이 끝난 뒤 지운다 */
+            keys.forEach(function (k, i) { var old = fields[k].original(); if (old && old !== paths[i]) removeImage(old); });
+            toast('저장했습니다. 칼럼 목록에 바로 반영됩니다.');
+            viewColumns();
+          });
+        }).catch(formError).then(function () { save.disabled = false; });
+      } },
+        h('div', { class: 'card' }, h('div', { class: 'card__h' }, h('h2', { text: '칼럼 목록 썸네일' })),
+          h('p', { class: 'help', text: '홈페이지 「몽웹 칼럼」 목록 카드에 보이는 사진입니다. 사진을 고른 뒤 맨 아래 저장을 눌러야 반영됩니다.' })),
+        items,
+        h('div', { class: 'form-actions' }, save)));
     });
   }
 
