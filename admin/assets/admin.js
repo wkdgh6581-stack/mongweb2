@@ -1021,7 +1021,7 @@
           { k: 'image_path', l: '메인 이미지', t: 'image' },
           { k: 'image_alt', l: '이미지 설명(대체 텍스트)', t: 'text', max: 120 },
           { k: 'btn1_text', l: '첫 번째 버튼 문구', t: 'text', max: 40 },
-          { k: 'btn1_url', l: '첫 번째 버튼 링크', t: 'url', max: 300, ph: 'free-proposal.html' },
+          { k: 'btn1_url', l: '첫 번째 버튼 링크', t: 'url', max: 300, ph: 'inquiry.html' },
           { k: 'btn2_text', l: '두 번째 버튼 문구', t: 'text', max: 40 },
           { k: 'btn2_url', l: '두 번째 버튼 링크', t: 'url', max: 300, ph: 'homepage.html' },
           { k: 'is_published', l: '이 내용을 홈페이지에 적용', t: 'bool', def: true, hint: '끄면 홈페이지는 원래(파일에 있는) 메인 화면을 보여줍니다.' }
