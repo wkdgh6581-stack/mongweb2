@@ -597,9 +597,10 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 .hm-hero__txt{ max-width:min(760px,100%); }
 .hm-label{ font-size:var(--fs-cap); font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--brand-text,var(--brand)); }
 .hm-hero .hm-label{ color:var(--brand-sky); }
-.hm-hero__t{ margin:28px 0 0; font-size:clamp(40px,5.2vw,88px); font-weight:600; line-height:1.12; letter-spacing:-.04em; color:#fff; }
-.hm-hero__t em{ font-style:normal; color:#6475bc; } /* 로고 O의 블루 */
-.hm-hero__d{ margin-top:32px; font-size:var(--fs-lead); line-height:1.8; color:rgba(255,255,255,.82); max-width:44ch; }
+.hm-hero__t{ margin:0; font-size:clamp(40px,5.2vw,88px); font-weight:600; line-height:1.12; letter-spacing:-.04em; color:#fff; }
+.hm-hero__t em{ font-style:normal; color:#6d9dc8; background:linear-gradient(120deg,#7ebeca 0%,#6d9dc8 50%,#6475bc 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; } /* 로고 O의 그라데이션(청록→블루→블루 바이올렛) */
+.hm-hero__d{ margin-top:32px; font-size:clamp(18px,1.7vw,26px); font-weight:500; line-height:1.6; letter-spacing:-.025em; color:rgba(255,255,255,.88); word-break:keep-all; }
+@media (min-width:1024px){ .hm-hero__d{ white-space:nowrap; } }   /* PC는 한 줄 */
 .hm-hero__btns{ margin-top:40px !important; padding-bottom:clamp(48px,6vw,88px); }
 .hm-hero__img{ position:absolute; inset:0; z-index:-1; margin:0; }
 .hm-hero__img img{ width:100%; height:100%; object-fit:cover; display:block; }
@@ -610,8 +611,8 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 /* 2. WHY — 좌 이미지 / 우 텍스트 */
 .hm-why{ padding:var(--mw-sp-l) 0; }
 .hm-why__grid{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1fr); gap:clamp(40px,7vw,130px); align-items:center; }
-.hm-why__img{ margin:0; border-radius:var(--mw-r-lg); aspect-ratio:4/5; }
-.hm-why__img img{ width:100%; height:100%; object-fit:cover; object-position:72% 50%; display:block; }  /* 사진 속 인물(오른쪽)이 세로 칸에 들어오게 */
+.hm-why__img{ margin:0; border-radius:var(--mw-r-lg); aspect-ratio:1400/943; }   /* 사진 원본 비율 — 잘림 없이 전체 표시 */
+.hm-why__img img{ width:100%; height:100%; object-fit:cover; display:block; }
 
 /* 3. DIFF — sticky 제목 + 번호 목록 */
 .hm-diff{ padding:var(--mw-sp-l) 0; border-top:1px solid var(--mw-line); }
@@ -910,7 +911,6 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
   .hm-hero__btns{ padding-bottom:40px; }
   .hm-hero__img::after{ background:linear-gradient(0deg,rgba(23,25,54,.3) 0%,rgba(23,25,54,.42) 50%,rgba(23,25,54,.22) 100%); }
   .hm-diff__head,.hm-proposal__head{ position:static; }
-  .hm-why__img{ aspect-ratio:4/3; }
   .hm-biz__grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
   .hm-after__steps{ grid-template-columns:1fr 1fr; }
   .hm-after__steps li:nth-child(even){ margin-top:0; }
