@@ -56,6 +56,125 @@
     if (o) o.classList.remove('is-armed');
   }
 })();
+/* 업종별 카드 — Full Grid Expansion
+   마우스를 한 카드에 180ms 올려 두면 그 카드가 그리드 전체(6칸+간격)로 넓어지고,
+   나머지 5장은 선택한 카드 반대쪽 바깥으로 밀려나며 흐려진다. 그리드를 벗어나면 제자리로 돌아온다.
+   PC·마우스 환경에서만 켜고, 동작 줄이기·터치·오류 시에는 평범한 3열×2행 카드(링크 그대로)로 남는다. */
+(function () {
+  var grid = document.querySelector('.hm-biz__grid');
+  if (!grid || !window.matchMedia) return;
+  var tiles = [].slice.call(grid.children).filter(function (el) { return el.classList.contains('hm-tile'); });
+  if (tiles.length !== 6) return;
+  var mq = window.matchMedia('(hover:hover) and (pointer:fine) and (min-width:901px)');
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var DUR = 800, WAIT = 180, COLS = 3, ROWS = 2;
+  var on = false, state = 'idle', cur = null, home = null, armT = 0, doneT = 0, inside = false, lx = -1, ly = -1;
+
+  function sign(n) { return n > 0 ? 1 : n < 0 ? -1 : 0; }
+  function box(el, b) {
+    el.style.left = b.l + 'px'; el.style.top = b.t + 'px';
+    el.style.width = b.w + 'px'; el.style.height = b.h + 'px';
+  }
+  function unbox(el) { el.style.left = el.style.top = el.style.width = el.style.height = ''; }
+  /* 카드 한 칸의 자리 — 변형(transform)과 무관하게 그리드 크기와 간격으로 계산 */
+  function cell(i) {
+    var cs = getComputedStyle(grid);
+    var gx = parseFloat(cs.columnGap) || 0, gy = parseFloat(cs.rowGap) || 0;
+    var w = (grid.clientWidth - gx * (COLS - 1)) / COLS, h = (grid.clientHeight - gy * (ROWS - 1)) / ROWS;
+    var c = i % COLS, r = Math.floor(i / COLS);
+    return { c: c, r: r, l: c * (w + gx), t: r * (h + gy), w: w, h: h };
+  }
+  function clearArm() { clearTimeout(armT); armT = 0; }
+
+  function expand(t) {
+    if (!on) return;
+    if (state === 'collapsing' && t !== cur) return;   /* 다른 카드가 돌아오는 중이면 끝난 뒤에 이어받는다 */
+    if (state === 'open') return;
+    clearTimeout(doneT);
+    var gw = grid.clientWidth, gh = grid.clientHeight, idx = tiles.indexOf(t), me = cell(idx);
+    if (state === 'idle') {
+      cur = t; home = { l: me.l, t: me.t, w: me.w, h: me.h };
+      t.classList.add('is-full');
+      box(t, home);
+      void t.offsetWidth;   /* 제자리 크기를 먼저 확정한 뒤 넓힌다 */
+    }
+    state = 'open';
+    t.classList.add('is-open');
+    box(t, { l: 0, t: 0, w: gw, h: gh });
+    tiles.forEach(function (o, i) {
+      if (o === t) return;
+      var q = cell(i), dx = sign(q.c - me.c), dy = sign(q.r - me.r);
+      var tx = dx > 0 ? gw - q.l : dx < 0 ? -(q.l + q.w) : 0;
+      var ty = dy > 0 ? gh - q.t : dy < 0 ? -(q.t + q.h) : 0;
+      o.classList.add('is-out', 'is-pushed');
+      o.style.transform = 'translate(' + tx + 'px,' + ty + 'px)';
+      o.style.opacity = '0';
+    });
+  }
+
+  function collapse() {
+    clearArm();
+    if (state !== 'open' || !cur) return;
+    state = 'collapsing';
+    cur.classList.remove('is-open');
+    box(cur, home);
+    tiles.forEach(function (o) { if (o !== cur) { o.classList.remove('is-pushed'); o.style.transform = ''; o.style.opacity = ''; } });
+    doneT = setTimeout(finish, DUR + 40);
+  }
+
+  function finish() {
+    clearTimeout(doneT);
+    if (cur) { cur.classList.remove('is-full', 'is-open'); unbox(cur); }
+    tiles.forEach(function (o) { o.classList.remove('is-out', 'is-pushed'); o.style.transform = ''; o.style.opacity = ''; });
+    cur = null; home = null; state = 'idle';
+    /* 복귀하는 동안 커서가 다른 카드 위에 와 있었다면 이어서 그 카드를 연다 */
+    if (on && inside && lx >= 0) {
+      var el = document.elementFromPoint(lx, ly);
+      var h = el && el.closest ? el.closest('.hm-tile') : null;
+      if (h && h.parentNode === grid) arm(h);
+    }
+  }
+
+  function arm(t) {
+    clearArm();
+    if (!on || state === 'open') return;              /* 열려 있는 동안에는 그리드 안에서 그대로 유지 */
+    if (state === 'collapsing' && t !== cur) return;
+    armT = setTimeout(function () { armT = 0; if (inside) expand(t); }, WAIT);
+  }
+
+  function reset() {
+    clearArm(); clearTimeout(doneT);
+    if (cur) { cur.classList.remove('is-full', 'is-open'); unbox(cur); }
+    tiles.forEach(function (o) { o.classList.remove('is-out', 'is-pushed'); o.style.transform = ''; o.style.opacity = ''; });
+    cur = null; home = null; state = 'idle';
+  }
+
+  function sync() {
+    var want = mq.matches && !rm.matches;
+    if (want === on) return;
+    reset();
+    on = want;
+    grid.classList.toggle('is-xg', on);
+  }
+
+  try {
+    tiles.forEach(function (t) {
+      t.addEventListener('mouseenter', function () { arm(t); });
+    });
+    grid.addEventListener('mouseenter', function (e) { inside = true; lx = e.clientX; ly = e.clientY; });
+    grid.addEventListener('mousemove', function (e) { inside = true; lx = e.clientX; ly = e.clientY; });
+    grid.addEventListener('mouseleave', function () { inside = false; clearArm(); collapse(); });
+    /* 키보드로 다른 카드에 초점이 가면 펼친 카드를 접어 가려진 카드가 없게 한다 */
+    grid.addEventListener('focusin', function (e) { if (state === 'open' && e.target !== cur) collapse(); });
+    window.addEventListener('resize', function () { if (state !== 'idle') reset(); });
+    if (mq.addEventListener) { mq.addEventListener('change', sync); rm.addEventListener('change', sync); }
+    else if (mq.addListener) { mq.addListener(sync); rm.addListener(sync); }
+    sync();
+  } catch (err) {
+    try { reset(); } catch (e2) {}
+    grid.classList.remove('is-xg');
+  }
+})();
 (function () {
   'use strict';
   var doc = document.documentElement;

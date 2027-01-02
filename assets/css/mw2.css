@@ -631,21 +631,42 @@ a:hover .mw-zoom img,.mw-zoom:hover img{ transform:scale(1.04); }
 
 /* 4. BIZ — 이미지 모자이크 */
 .hm-biz{ padding:var(--mw-sp-l) 0; background:var(--mw-soft); }
-.hm-biz__grid{ display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:clamp(180px,17vw,260px); gap:14px; }
-.hm-tile{ position:relative; display:block; border-radius:var(--mw-r); overflow:hidden; color:#fff; isolation:isolate; }
-.hm-tile img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .9s var(--mw-ease); z-index:-2; }
+.hm-biz__grid{ position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }   /* 6개 카드 동일 크기 3열×2행 */
+.hm-tile{ position:relative; display:block; aspect-ratio:1.23 / 1; border-radius:var(--mw-r); overflow:hidden; color:#fff; isolation:isolate; }
+.hm-tile img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 30%; transition:transform .9s var(--mw-ease); z-index:-2; }
 /* 사진 위 라벨이 묻히지 않게 하단을 더 짙게 */
 .hm-tile::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(18,19,42,0) 30%,rgba(18,19,42,.55) 62%,rgba(18,19,42,.88)); z-index:-1; transition:background .4s; }
 .hm-tile:hover img{ transform:scale(1.05); }
 .hm-tile:hover::after{ background:linear-gradient(180deg,rgba(35,37,77,.15) 0%,rgba(35,37,77,.82)); }
-.hm-tile--xl{ grid-column:span 2; grid-row:span 2; }
-.hm-tile--wide{ grid-column:1/-1; }
 .hm-tile__cap{ position:absolute; left:22px; right:22px; bottom:20px; display:flex; flex-direction:column; gap:6px; }
 .hm-tile__cap i{ font-style:normal; font-size:var(--fs-micro); font-weight:600; letter-spacing:.06em; text-transform:uppercase; opacity:.9; }
 .hm-tile__cap b{ font-size:var(--fs-card); font-weight:600; letter-spacing:-.03em; }
-.hm-tile--xl .hm-tile__cap b{ font-size:var(--fs-h4); }
 .hm-biz .btns{ margin-top:48px; }
-
+/* 업종별 카드 — Full Grid Expansion (PC·마우스 환경에서만, mw2.js가 .is-xg를 붙인다)
+   선택한 카드가 그리드 전체(6칸+간격)를 채우고, 나머지 5장은 선택한 카드 반대쪽 바깥으로 밀려난다 */
+@media (hover:hover) and (pointer:fine) and (min-width:901px){
+  .hm-biz__grid.is-xg{ --xg-e:cubic-bezier(.22,1,.36,1); overflow:hidden; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(1){ grid-area:1 / 1; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(2){ grid-area:1 / 2; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(3){ grid-area:1 / 3; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(4){ grid-area:2 / 1; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(5){ grid-area:2 / 2; }
+  .hm-biz__grid.is-xg > .hm-tile:nth-child(6){ grid-area:2 / 3; }
+  .hm-biz__grid.is-xg > .hm-tile{ transition:transform 800ms var(--xg-e), opacity 800ms var(--xg-e); }
+  /* 단순 확대(호버 스케일) 대신 확장 모션을 쓰므로 사진 확대·오버레이 변화는 끈다 */
+  .hm-biz__grid.is-xg > .hm-tile:hover img{ transform:none; }
+  .hm-biz__grid.is-xg > .hm-tile:hover::after{ background:linear-gradient(180deg,rgba(18,19,42,0) 30%,rgba(18,19,42,.55) 62%,rgba(18,19,42,.88)); }
+  .hm-biz__grid.is-xg > .hm-tile.is-full{ position:absolute; grid-area:auto; z-index:2;
+    transition:left 800ms var(--xg-e), top 800ms var(--xg-e), width 800ms var(--xg-e), height 800ms var(--xg-e); }
+  .hm-biz__grid.is-xg > .hm-tile.is-out{ pointer-events:none; }
+  /* 밀려나는 동안에는 이동이 먼저 보이고 흐려짐은 뒤따르게, 돌아올 때는 바로 선명해지게 */
+  .hm-biz__grid.is-xg > .hm-tile.is-pushed{ transition:transform 800ms var(--xg-e), opacity 800ms cubic-bezier(.5,0,.75,.35); }
+  .hm-biz__grid.is-xg .hm-tile__cap{ transition:left 800ms var(--xg-e), right 800ms var(--xg-e), bottom 800ms var(--xg-e), gap 800ms var(--xg-e); }
+  .hm-biz__grid.is-xg .hm-tile__cap i,.hm-biz__grid.is-xg .hm-tile__cap b{ transition:font-size 800ms var(--xg-e); }
+  .hm-biz__grid.is-xg > .hm-tile.is-open .hm-tile__cap{ left:clamp(32px,3.4vw,52px); right:clamp(32px,3.4vw,52px); bottom:clamp(30px,3.2vw,48px); gap:12px; }
+  .hm-biz__grid.is-xg > .hm-tile.is-open .hm-tile__cap i{ font-size:14px; }
+  .hm-biz__grid.is-xg > .hm-tile.is-open .hm-tile__cap b{ font-size:var(--fs-h2); }
+}
 /* 5. PREP — 큰 숫자 */
 .hm-prep{ padding:var(--mw-sp-l) 0; }
 .hm-prep__grid{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:clamp(40px,6vw,110px); }
@@ -848,7 +869,7 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
   .hm-hero__img::after{ background:linear-gradient(0deg,rgba(23,25,54,.3) 0%,rgba(23,25,54,.42) 50%,rgba(23,25,54,.22) 100%); }
   .hm-diff__head,.hm-proposal__head{ position:static; }
   .hm-why__img{ aspect-ratio:4/3; }
-  .hm-biz__grid{ grid-template-columns:1fr 1fr; grid-auto-rows:clamp(150px,34vw,240px); }
+  .hm-biz__grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
   .hm-after__steps{ grid-template-columns:1fr 1fr; }
   .hm-after__steps li:nth-child(even){ margin-top:0; }
   .hm-seo__grid,.hm-build__steps,.hm-plans__grid{ grid-template-columns:1fr; }
@@ -862,7 +883,6 @@ a.hm-one__row:hover{ background:var(--mw-soft); padding-left:14px; }
 @media (max-width:560px){
   .hm-h2 br{ display:none; }   /* 고정 줄바꿈 + 자동 줄바꿈으로 3~4줄로 쪼개지던 제목 — 균형 줄바꿈에 맡긴다 */
   .hm-biz__grid{ grid-template-columns:1fr; }
-  .hm-tile--xl,.hm-tile--wide{ grid-column:auto; grid-row:auto; }
   .hm-after__steps,.hm-after__you ul,.hm-index__grid,.hm-col__more{ grid-template-columns:1fr; }
   .hm-col__more li + li{ border-left:0; }
   .hm-col__more a{ padding-left:0; }
